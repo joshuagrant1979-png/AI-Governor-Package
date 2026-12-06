@@ -2,6 +2,15 @@
 
 A portable, model-agnostic governance and context-control baseline for experiments with AI-assisted work.
 
+## Public routes
+
+- **Contextual Thinking Solutions (Hugging Face):** <https://huggingface.co/Contextualjosh79>
+- **Operator's GitHub profile:** <https://github.com/joshuagrant1979-png>
+
+The public package is this repository: use `AI-GOVERNOR PACKAGE.md` as the fresh-start document, and clone or download it from this repository.
+
+Independent examination, comparison, testing, and failure reporting are welcome — see **Break it on purpose**, **Contributions**, and the suggested experiment report below.
+
 ## Why this repository exists
 
 This package grew out of practical model-use experiments focused on a simple question:
