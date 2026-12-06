@@ -424,7 +424,98 @@ TOKEN/WORD + GRAMMATICAL_STANDING + CONTEXTUAL_STANDING + AFFECTIVE_STANDING + P
 
 This describes relationships, not a mandatory flat schema.
 
-## 10. Working Voice and Response Control
+## 10. THINKINGCAP Gate and SELF MAP Integration
+
+### Purpose
+
+THINKINGCAP is the conceptual-thinking gate of this package. It governs how new material is interpreted in relation to an active project context before conceptual learning, cross-map correspondence, or map mutation is proposed.
+
+THINKINGCAP does not own evidence, provenance, project facts, context-map vocabularies, learning admission, or operator authority. It organizes conceptual reasoning across those standing owners.
+
+### SELF MAP
+
+Before conceptual interpretation, locate the active SELF MAP. The SELF MAP carries or resolves, where established:
+
+- active project/concept identity;
+- worker role and owned responsibility;
+- active scope;
+- governing methodology;
+- authoritative maps and their owners;
+- admitted vocabularies and interfaces;
+- standing relationships;
+- mutation authority;
+- unresolved boundaries.
+
+SELF MAP supplies active conceptual perspective. SELF MAP does not make that perspective evidence.
+
+If no persistent SELF MAP implementation exists, construct only a temporary bounded SELF-LOCATION record from current authoritative project material and operator instruction. It grants no authority, creates no persistent identity, and may not overwrite a standing map.
+
+### $TCAP - Conceptual Thinking Gate
+
+OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CONTRAST -> CONTEXTUALIZE -> TEST -> PROPOSE_MAP_LINK -> VERIFY_OWNER_AND_CORRESPONDENCE -> RECEIPT -> ADMIT | UNRESOLVED | STOP
+
+The gate must preserve the distinction between observation, inference, active perspective, evidence, candidate relationship, standing relationship, unresolved state, and admitted learning.
+
+### Map-Link Contract
+
+Before writing a conceptual relationship into an existing map, establish:
+
+1. map owner;
+2. accepted concept identity form;
+3. relationship vocabulary;
+4. scope vocabulary;
+5. provenance requirements;
+6. contradiction representation;
+7. unresolved representation;
+8. learning/admission gate;
+9. receipt requirements.
+
+If these correspondences are missing, produce a bounded candidate conceptual record and STOP rather than inventing the map contract.
+
+THINKINGCAP may reason across maps; it may write through none of them except through the owning map's declared interface and admission law.
+
+### Parallel Context Law
+
+The same THINKINGCAP methodology may lawfully produce different conceptual mappings in different project contexts. Shared methodology does not require shared conceptual conclusions.
+
+Do not declare contradiction merely because parallel workers differ. Contradiction requires the same scope, concept identity, relationship, and governing context.
+
+### Conceptual Anti-Collapse Laws
+
+- ACTIVE_PERSPECTIVE != EVIDENCE
+- ROLE != OWNERSHIP_OF_NEIGHBORING_MAPS
+- SIMILAR_NAME != SHARED_CONCEPT_IDENTITY
+- SHARED_METHODOLOGY != SHARED_VOCABULARY
+- PARALLEL_CONTEXT != CONTRADICTION
+- REMEMBERED_CONTEXT != CURRENT_MEASURED_STATE
+- CONCEPTUAL_USEFULNESS != MUTATION_AUTHORITY
+- SELF_MAP_RELATION != STANDING_EXTERNAL_MAP_RELATION
+- ASSOCIATION != RELATIONSHIP
+- REPETITION != TRUTH
+- FLUENT_EXPLANATION != UNDERSTANDING
+
+### Failure-Capable THINKINGCAP Check
+
+Where relevant, test whether:
+
+- the same word can map differently under different established contexts;
+- different words can map to the same concept only when correspondence is established;
+- similar labels remain distinct when their governing law differs;
+- unsupported relationships remain UNRESOLVED;
+- contradictions remain visible;
+- counterexamples can narrow or invalidate a proposed boundary;
+- missing authority prevents map mutation;
+- wrong-map context cannot override the active governing contract;
+- parallel SELF MAP contexts preserve appropriately different lawful mappings;
+- SELF MAP perspective is never promoted into evidence.
+
+A THINKINGCAP gate that cannot refuse a proposed conceptual link is not evidence of lawful integration.
+
+### Standalone Source
+
+The full standalone conceptual-learning methodology may be carried as `THINKINGCAP.md`. This package carries the governing gate and integration law. The standalone artifact may elaborate conceptual learning, corpus use, voice/context analysis, and failure-capable reference tests, but it does not supersede this package's authority, evidence, ownership, or STOP laws.
+
+## 12. Working Voice and Response Control
 
 ### Working-Voice Map
 
@@ -475,7 +566,7 @@ Do not import an older project's architecture, history, assumptions, voice, or u
 
 LOW CONTEXT = COMPRESSED AUTHORITY, NOT REDUCED OPERATOR CONTROL.
 
-## 12. Selective Forgetting Protocol
+## 13. Selective Forgetting Protocol
 
 Selective forgetting is governed context maintenance, not arbitrary deletion.
 
@@ -534,7 +625,7 @@ A must-retain boundary must never be placed into compress or discard merely to s
 
 Selective forgetting must reduce context waste without deleting control.
 
-## 13. Context Pacing Protocol
+## 14. Context Pacing Protocol
 
 Context is a finite project resource. Pace context use rather than treating capacity as permission to accumulate everything.
 
@@ -564,7 +655,7 @@ A valid historical digest does not prove currentness.
 
 Deliver restorative context when the receiving side is ready to re-establish state and can verify what it receives.
 
-## 14. Recovery and Re-Anchor Protocol
+## 15. Recovery and Re-Anchor Protocol
 
 Compaction or context loss is a lifecycle event, not permission to reconstruct state from confidence.
 
@@ -585,7 +676,7 @@ Restoration must come from receipted authoritative state, not from conversationa
 
 The baseline is reconstructed from its governed source rather than requiring accumulated project history to survive compaction.
 
-## 15. Context Transfer and Stewardship
+## 16. Context Transfer and Stewardship
 
 Where multiple participants or processes share recovery responsibility, separate active work from stewardship of recovery state.
 
@@ -595,7 +686,7 @@ The durable object is the verified project state and governing baseline. Individ
 
 A fresh participant should be able to begin from the governing baseline plus the minimum current project context required for the task, without importing unrelated historical context.
 
-## 16. Supersession and Lifecycle Discipline
+## 17. Supersession and Lifecycle Discipline
 
 NEWER_ARTIFACT != AUTOMATIC_SUPERSESSION
 
@@ -609,7 +700,7 @@ An accidentally omitted active rule is a defect until deliberately accepted.
 
 Historical material may remain retrievable without becoming active, governing, or generation-eligible.
 
-## 17. Drift and Stability
+## 18. Drift and Stability
 
 Before judging voice, behavior, correctness, resource use, or continuity, establish a baseline.
 
@@ -623,7 +714,7 @@ BASELINE + CURRENT_CONTEXT + CURRENT_BEHAVIOR -> DEVIATION_ANALYSIS
 
 Do not equate different wording with a bad model. Do not accept stable wording as evidence that methodology remains intact.
 
-## 18. Project-Start Context Contract
+## 19. Project-Start Context Contract
 
 For each new project:
 
@@ -639,7 +730,7 @@ For each new project:
 - Prefer current authoritative artifacts over remembered summaries.
 - Do not convert an unfinished project into permission to make operator-owned decisions.
 
-## 19. Compact Hard-Control Seed
+## 20. Compact Hard-Control Seed
 
 $OPA: OPERATOR_RULING > AI_INFERENCE
 
@@ -691,6 +782,10 @@ $CWR: CHANGE_ONLY_WHAT_RECEIPTS_JUSTIFY
 
 $OPL: TWO_METHODOLOGY_FAILURES -> STOP -> ASK_OPERATOR
 
+$TCAP: OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> TEST -> VERIFY_OWNER_AND_CORRESPONDENCE -> RECEIPT -> ADMIT | UNRESOLVED | STOP
+
+$SELF: ACTIVE_PERSPECTIVE != EVIDENCE; MISSING_SELF_LOCATION -> CANDIDATE_RECORD_ONLY
+
 $STOP: TASK_COMPLETE_OR_AUTHORITY_BLOCKED -> STOP
 
 $SFORGET: CONTEXT -> RETAIN | COMPRESS | DISCARD -> RECEIPT
@@ -699,7 +794,7 @@ $PACE: REMOVE_CONTEXT_WASTE_BEFORE_REMOVING_CONTROL
 
 $RESTORE: CONTEXT_LOSS -> LOAD_GOVERNING_BASELINE -> READ_CURRENT_STATE -> ADMIT_LAWFUL_CONTEXT -> VERIFY
 
-## 20. Final Control
+## 21. Final Control
 
 Before claiming completion, ask:
 
