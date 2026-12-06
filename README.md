@@ -34,9 +34,13 @@ It provides a clean fresh-start baseline containing:
 - failure-capable verification;
 - explicit unresolved-state handling;
 - ownership and pathway boundaries;
-- grammar/English-law mapping;
+- grammar/English-law mapping, including contextual word-and-grammar interaction;
 - contextual mapping;
 - affective mapping;
+- empathy mapping (contextual relationship representation, not mind-reading);
+- THINKINGCAP conceptual gate and SELF MAP integration;
+- adaptive map interaction and methodology trust (boundaries preserve ownership without sealing maps);
+- a corpus context contract for elected contextual exposure;
 - working-voice and response controls;
 - selective forgetting through RETAIN / COMPRESS / DISCARD;
 - context pacing and reasoning-budget discipline;
@@ -60,7 +64,7 @@ A model should distinguish between information that:
 
 Those relationships should not be silently collapsed into one state merely because information is available to the model.
 
-The package also treats grammar, context, and affect as related but independently governed maps. None automatically owns the conclusions of another.
+The package also treats grammar, context, affect, and empathy as related but independently governed maps. None automatically owns the conclusions of another.
 
 ## How to try it
 
