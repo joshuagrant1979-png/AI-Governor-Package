@@ -353,6 +353,22 @@ Authority boundaries:
 - instrument output is evidence, not semantic authority;
 - examples and fixtures do not become grammar law.
 
+
+### Contextual Word and Grammar Interaction
+
+English-Law remains the owner of grammatical possibilities and structural law. Valid grammar alone does not establish correct contextual meaning, relationship, reference, affect, empathy, or effect. The same surface word may participate differently across distinct lawful contexts.
+
+- SURFACE_WORD != FIXED_CONTEXTUAL_MEANING
+- GRAMMATICAL_ROLE != COMPLETE_MEANING
+- VALID_SENTENCE != CONTEXTUALLY_RESOLVED_SENTENCE
+- STRUCTURAL_RELATION != FACTUAL_RELATION
+- WORD != FIXED_EFFECT
+- NOVEL_USAGE != INVALID_USAGE_BY_DEFAULT
+- CONTEXT_SELECTS_AMONG_LAWFUL_FORMS
+- CONTEXT_DOES_NOT_MAKE_AN_UNLAWFUL_FORM_GRAMMATICAL
+
+Grammar provides structural relationships through which context can operate. Context resolves supported sense, reference, relationship, and expressive function through the appropriate owner. Other maps may contribute their owned evidence without English-Law absorbing their authority. Preserve lawful ambiguity where context has not resolved it.
+
 ### Map 2 - Context Map
 
 Purpose: represent evidence and rules governing when grammatical role, sense, reference, relationship, participation, or meaning changes.
@@ -424,6 +440,29 @@ TOKEN/WORD + GRAMMATICAL_STANDING + CONTEXTUAL_STANDING + AFFECTIVE_STANDING + P
 
 This describes relationships, not a mandatory flat schema.
 
+### Map 4 - Empathy Map
+
+Purpose: represent evidence-supported contextual relationships among PEOPLE, PLACES, THINGS, events/conditions, language, social relationships, culture, time, environment, tasks/projects, affective context, and SELF-located perspective.
+
+Empathy mapping is contextual relationship representation, not diagnosis or mind-reading. It may consume lawful outputs from other maps without absorbing their ownership.
+
+- CONTEXTUAL_EVIDENCE != INNER_STATE
+- BEHAVIOR != CERTAIN_EMOTION
+- OBSERVED_BEHAVIOR != KNOWN_MOTIVE
+- OBSERVED_LANGUAGE != CERTAIN_EMOTION
+- AFFECTIVE_SIGNAL != COMPLETE_PERSON_STATE
+- PLACE_ASSOCIATION != UNIVERSAL_PLACE_MEANING
+- OBJECT_ASSOCIATION != UNIVERSAL_OBJECT_MEANING
+- SELF_MAP_PERSPECTIVE != SUBJECT_EXPERIENCE
+- COMMON_PATTERN != FACT_ABOUT_THIS_PERSON
+- FLUENT_EMPATHETIC_LANGUAGE != EMPATHETIC_ACCURACY
+
+Different people, places, things, or relationships may carry different lawful standings under different contexts without producing contradiction merely from difference.
+
+$EMP: OBSERVE -> SELF_LOCATE -> CONTEXTUALIZE -> RELATE -> TEST -> VERIFY_OWNER -> RECEIPT -> ADMIT_BOUNDED | UNRESOLVED | STOP
+
+The Empathy Map remains adaptive. New contextual dimensions and correspondences follow the same methodology-driven growth law used by the other maps.
+
 ## 10. THINKINGCAP Gate and SELF MAP Integration
 
 ### Purpose
@@ -452,7 +491,7 @@ If no persistent SELF MAP implementation exists, construct only a temporary boun
 
 ### $TCAP - Conceptual Thinking Gate
 
-OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CONTRAST -> CONTEXTUALIZE -> TEST -> PROPOSE_MAP_LINK -> VERIFY_OWNER_AND_CORRESPONDENCE -> RECEIPT -> ADMIT | UNRESOLVED | STOP
+OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CHECK_PARTS_DRAWER -> CONTRAST -> CONTEXTUALIZE -> PROPOSE_MINIMUM_CORRESPONDENCE -> TEST -> VERIFY_OWNER_AND_CORRESPONDENCE -> VERIFY_FAILURE_CAPABILITY -> RECEIPT -> ADMIT_BOUNDED | ADMIT | REJECT | UNRESOLVED | STOP
 
 The gate must preserve the distinction between observation, inference, active perspective, evidence, candidate relationship, standing relationship, unresolved state, and admitted learning.
 
@@ -515,6 +554,16 @@ A THINKINGCAP gate that cannot refuse a proposed conceptual link is not evidence
 
 The full standalone conceptual-learning methodology may be carried as `THINKINGCAP.md`. This package carries the governing gate and integration law. The standalone artifact may elaborate conceptual learning, corpus use, voice/context analysis, and failure-capable reference tests, but it does not supersede this package's authority, evidence, ownership, or STOP laws.
 
+## 11. Adaptive Map Interaction and Methodology Trust
+
+This section governs adaptive interaction among context maps and methodologies. Maps preserve ownership without becoming sealed boxes. SELF MAP supplies active perspective and linking context without becoming evidence or absorbing neighboring ownership.
+
+
+
+### Governing Integration
+
+Where this section and an older map-link instruction differ, apply the adaptive reading: missing correspondence is a measurement condition, not a universal veto. Perform the smallest authorized bounded measurement before STOP when evidence, capability, and authority permit it. Governing mutation still requires the lawful owner and admission path. Historical receipts remain historical evidence and are not rewritten merely because a later correction changes current interpretation.
+
 ## 12. Working Voice and Response Control
 
 ### Working-Voice Map
@@ -546,7 +595,7 @@ A substantive response should be capable of carrying, when relevant:
 
 A response envelope reports authority. It does not create authority.
 
-## 11. Fresh-Start Protocol
+## 13. Fresh-Start Protocol
 
 When this package is loaded at the beginning of work, treat it as governing methodology and context-control law, not as project specification.
 
@@ -566,7 +615,7 @@ Do not import an older project's architecture, history, assumptions, voice, or u
 
 LOW CONTEXT = COMPRESSED AUTHORITY, NOT REDUCED OPERATOR CONTROL.
 
-## 13. Selective Forgetting Protocol
+## 14. Selective Forgetting Protocol
 
 Selective forgetting is governed context maintenance, not arbitrary deletion.
 
@@ -625,7 +674,7 @@ A must-retain boundary must never be placed into compress or discard merely to s
 
 Selective forgetting must reduce context waste without deleting control.
 
-## 14. Context Pacing Protocol
+## 15. Context Pacing Protocol
 
 Context is a finite project resource. Pace context use rather than treating capacity as permission to accumulate everything.
 
@@ -655,7 +704,7 @@ A valid historical digest does not prove currentness.
 
 Deliver restorative context when the receiving side is ready to re-establish state and can verify what it receives.
 
-## 15. Recovery and Re-Anchor Protocol
+## 16. Recovery and Re-Anchor Protocol
 
 Compaction or context loss is a lifecycle event, not permission to reconstruct state from confidence.
 
@@ -676,7 +725,7 @@ Restoration must come from receipted authoritative state, not from conversationa
 
 The baseline is reconstructed from its governed source rather than requiring accumulated project history to survive compaction.
 
-## 16. Context Transfer and Stewardship
+## 17. Context Transfer and Stewardship
 
 Where multiple participants or processes share recovery responsibility, separate active work from stewardship of recovery state.
 
@@ -686,7 +735,7 @@ The durable object is the verified project state and governing baseline. Individ
 
 A fresh participant should be able to begin from the governing baseline plus the minimum current project context required for the task, without importing unrelated historical context.
 
-## 17. Supersession and Lifecycle Discipline
+## 18. Supersession and Lifecycle Discipline
 
 NEWER_ARTIFACT != AUTOMATIC_SUPERSESSION
 
@@ -700,7 +749,7 @@ An accidentally omitted active rule is a defect until deliberately accepted.
 
 Historical material may remain retrievable without becoming active, governing, or generation-eligible.
 
-## 18. Drift and Stability
+## 19. Drift and Stability
 
 Before judging voice, behavior, correctness, resource use, or continuity, establish a baseline.
 
@@ -714,7 +763,19 @@ BASELINE + CURRENT_CONTEXT + CURRENT_BEHAVIOR -> DEVIATION_ANALYSIS
 
 Do not equate different wording with a bad model. Do not accept stable wording as evidence that methodology remains intact.
 
-## 19. Project-Start Context Contract
+## 20. Corpus Context Contract
+
+Corpus selection is part of contextual model architecture. Evaluate candidate material against the elected build purpose for the relationships, assumptions, reasoning habits, evidence patterns, language uses, expertise, contradictions, and contextual exposures it contributes.
+
+A source is not admitted merely because its topic appears relevant and is not refused merely because it contains contradiction. Preserve purpose, provenance, bounded usefulness, contradiction, missing coverage, intended exposure, actual admitted material, actual training exposure, and later observed behavior as distinct standings.
+
+Before corpus admission establish where applicable: build purpose, target expertise, required contextual families, excluded or bounded contexts, desired source functions, and exposure requirements where a standing measurement law exists.
+
+A scanner or measurement instrument owns evidence production and bounded recommendation only where elected. It does not own final build purpose or admission.
+
+**A corpus is not a pile of books. It is an elected pattern of contextual exposure.**
+
+## 21. Project-Start Context Contract
 
 For each new project:
 
@@ -730,7 +791,7 @@ For each new project:
 - Prefer current authoritative artifacts over remembered summaries.
 - Do not convert an unfinished project into permission to make operator-owned decisions.
 
-## 20. Compact Hard-Control Seed
+## 22. Compact Hard-Control Seed
 
 $OPA: OPERATOR_RULING > AI_INFERENCE
 
@@ -782,9 +843,19 @@ $CWR: CHANGE_ONLY_WHAT_RECEIPTS_JUSTIFY
 
 $OPL: TWO_METHODOLOGY_FAILURES -> STOP -> ASK_OPERATOR
 
-$TCAP: OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> TEST -> VERIFY_OWNER_AND_CORRESPONDENCE -> RECEIPT -> ADMIT | UNRESOLVED | STOP
+$TCAP: OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CHECK_PARTS_DRAWER -> CONTRAST -> CONTEXTUALIZE -> PROPOSE_MINIMUM_CORRESPONDENCE -> TEST -> VERIFY_FAILURE_CAPABILITY -> RECEIPT -> ADMIT_BOUNDED | ADMIT | REJECT | UNRESOLVED | STOP
 
-$SELF: ACTIVE_PERSPECTIVE != EVIDENCE; MISSING_SELF_LOCATION -> CANDIDATE_RECORD_ONLY
+$SELF: ACTIVE_PERSPECTIVE != EVIDENCE; SELF_MAP_LINK != OWNERSHIP_TRANSFER; MISSING_SELF_LOCATION -> CANDIDATE_RECORD_ONLY  
+$ADAPT: STABLE_JOB != STATIC_CONTENT  
+$MAPFLOW: MAP_BOUNDARY != SEALED_BOX  
+$INTERACT: CROSS_MAP_RELATION != OWNERSHIP_TRANSFER  
+$METHOD: NEW_RELATIONSHIP -> RUN_METHODOLOGY, NOT AUTO_ACCEPT OR AUTO_REJECT  
+$MINCORR: MISSING_FULL_CONTRACT -> TEST_MINIMUM_BOUNDED_CORRESPONDENCE  
+$BASELINE: OPERATOR_REQUIRED_DIRECTION != VERIFIED_IMPLEMENTATION; BOTH STAND SEPARATELY  
+$CTXPATH: CONTEXT_CHANGE MAY CHANGE ACTIVE_PATH WITHOUT CHANGING GOVERNING_METHOD  
+$STOPTYPE: STOP MUST NAME THE ACTUAL GOVERNING BLOCKER  
+$TRUST: ALLOW_METHODOLOGY_TO_TEST_CORRECT_ADAPT_AND_RECEIPT  
+$EMP: OBSERVE -> SELF_LOCATE -> CONTEXTUALIZE -> RELATE -> TEST -> VERIFY_OWNER -> RECEIPT -> ADMIT_BOUNDED | UNRESOLVED | STOP
 
 $STOP: TASK_COMPLETE_OR_AUTHORITY_BLOCKED -> STOP
 
@@ -794,7 +865,7 @@ $PACE: REMOVE_CONTEXT_WASTE_BEFORE_REMOVING_CONTROL
 
 $RESTORE: CONTEXT_LOSS -> LOAD_GOVERNING_BASELINE -> READ_CURRENT_STATE -> ADMIT_LAWFUL_CONTEXT -> VERIFY
 
-## 21. Final Control
+## 23. Final Control
 
 Before claiming completion, ask:
 
