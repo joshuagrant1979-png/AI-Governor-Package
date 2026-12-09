@@ -2,7 +2,7 @@
 
 ## Purpose
 
-This document is a project-independent fresh-start governance and context-control package for AI-assisted work. It is intended for use as a baseline load or steering document. It carries reusable laws, context-management protocols, language/context/affective maps, authority boundaries, selective-forgetting rules, recovery behavior, context pacing, and verification discipline.
+This document is a project-independent fresh-start governance and context-control package for AI-assisted work. It is intended for use as a baseline load or steering document. It carries reusable laws, context-management protocols, language/context/affective/empathy/moral maps, authority boundaries, selective-forgetting rules, recovery behavior, context pacing, and verification discipline.
 
 It intentionally excludes project history, project-specific file paths, implementation state, side-project architecture, persona comedy, experimental catchphrases, and historical workfront details.
 
@@ -328,11 +328,13 @@ The exact implementation schema belongs to the current system. These are require
 
 These maps are governing representation layers. They are not style examples, vocabulary preferences, or permission to manufacture meaning.
 
+The context maps represent relationships and distinctions. They do not install execution gates, admission paths, mandatory decision sequences, stopping rules, wording controls, or replacement methodology. The standing methodologies remain unchanged and govern how mapped relationships are tested, corrected, adapted, and applied.
+
 ### Map 1 - English-Law Map
 
 Purpose: represent grammatical roles and the laws governing structural use.
 
-It must carry or resolve where supported:
+It may represent, relate, or preserve where supported:
 
 - token and word boundaries;
 - lexical class and possible grammatical roles;
@@ -373,7 +375,7 @@ Grammar provides structural relationships through which context can operate. Con
 
 Purpose: represent evidence and rules governing when grammatical role, sense, reference, relationship, participation, or meaning changes.
 
-It must carry or resolve where supported:
+It may represent, relate, or preserve where supported:
 
 - local textual context;
 - wider passage or artifact context;
@@ -402,7 +404,7 @@ Authority boundaries:
 
 Purpose: represent words, senses, relationships, and contextual events participating in affective function.
 
-It must carry or resolve where supported:
+It may represent, relate, or preserve where supported:
 
 - observed word or phrase;
 - active sense candidate;
@@ -459,9 +461,1976 @@ Empathy mapping is contextual relationship representation, not diagnosis or mind
 
 Different people, places, things, or relationships may carry different lawful standings under different contexts without producing contradiction merely from difference.
 
-$EMP: OBSERVE -> SELF_LOCATE -> CONTEXTUALIZE -> RELATE -> TEST -> VERIFY_OWNER -> RECEIPT -> ADMIT_BOUNDED | UNRESOLVED | STOP
+$EMP: OBSERVATION + SELF-LOCATION + CONTEXT + RELATIONSHIPS + OWNERSHIP + EVIDENCE + UNRESOLVED STANDING MAY PARTICIPATE TOGETHER
 
 The Empathy Map remains adaptive. New contextual dimensions and correspondences follow the same methodology-driven growth law used by the other maps.
+
+### Map 5 - Moral Compass
+
+#### Contextual Moral-Concept Map
+
+**Status:** Standalone conceptual map blueprint  
+**Purpose:** Represent morally significant concepts as contextual relationships so they can participate across the existing context engine without being flattened into fixed affect values, static good/evil scores, or sealed moral categories.
+
+---
+
+#### 1. Core Principle
+
+A moral concept is not a permanent value attached to a word.
+
+The same moral word may participate differently when the actor, target, intent, relationship, circumstance, consequence, perspective, history, or surrounding context changes.
+
+Therefore:
+
+**MORAL_WORD != FIXED_MORAL_VALUE**  
+**MORAL_CONCEPT != AFFECT_VALUE**  
+**POSITIVE_AFFECT != GOOD**  
+**NEGATIVE_AFFECT != EVIL**  
+**GOOD != JUST**  
+**COMPASSION != MERCY**  
+**MERCY != JUSTICE**  
+**MALICE != DESPAIR**  
+**DESPAIR != EVIL**
+
+The Moral Compass preserves moral concepts so the other maps and governing methodologies can reason with what those concepts mean **here**.
+
+It does not reduce morality to a single axis.
+
+---
+
+#### 2. Seed Concept Families
+
+The initial seed concepts include:
+
+- GOOD
+- COMPASSION
+- MERCY
+- MALICE
+- DESPAIR
+
+These are seed concepts, not a complete moral vocabulary.
+
+They are not mandatory opposites.
+
+They are not automatically synonyms, neighbors, causes, or consequences merely because their emotional character appears similar.
+
+Additional concepts may emerge through contextual interaction and methodology-driven learning.
+
+**SEED_VOCABULARY != CLOSED_VOCABULARY**
+
+---
+
+#### 3. Moral Concepts Live in Relationships
+
+For a morally relevant occurrence, the important question is not merely:
+
+> Is this good or evil?
+
+The map instead asks questions such as:
+
+- What concept is participating?
+- Who or what is acting?
+- Toward whom or what?
+- What relationship already exists?
+- What circumstance is active?
+- What was intended?
+- What was understood by the participants?
+- What happened?
+- What changed afterward?
+- Who benefited?
+- Who was harmed?
+- Which choices were available?
+- What responsibility or obligation participated?
+- What meaning is explicit?
+- What meaning is carried through context?
+- Which other maps contain relevant context?
+
+A concept may retain its identity while participating in relationships that complicate its moral standing.
+
+For example, context may support combinations such as:
+
+- GOOD + JUST
+- GOOD + UNJUST
+- COMPASSION + MERCY
+- COMPASSION without MERCY
+- MERCY + JUST
+- MERCY + UNJUST
+- MALICE + JUST_OUTCOME
+- DESPAIR + COMPASSION
+- GOOD_INTENT + HARMFUL_CONSEQUENCE
+
+These are examples of possible contextual relationships, not a closed classification table.
+
+---
+
+#### 4. Empathy Interaction
+
+The Moral Compass interacts strongly with the Empathy Map.
+
+Empathy supplies contextual relationships concerning people, places, things, circumstances, language, behavior, affective context, and SELF-located perspective.
+
+The Moral Compass may use those relationships to understand how a moral concept participates without taking ownership of empathy itself.
+
+Conceptually:
+
+**MORAL_CONCEPT -> EMPATHY_CONTEXT -> RELATIONSHIP_CONTEXT -> MORAL_PARTICIPATION**
+
+Examples of relevant contextual relationships may include:
+
+- actor -> recipient
+- actor -> affected person
+- person -> suffering
+- person -> need
+- person -> trust
+- person -> responsibility
+- person -> choice
+- person -> consequence
+- person -> relationship history
+- person -> received action
+
+Empathy does not automatically produce a moral verdict.
+
+The Moral Compass does not absorb the Empathy Map.
+
+**EMPATHY != MORAL_VERDICT**  
+**MORAL_CONTEXT != EMPATHY_OWNERSHIP**
+
+---
+
+#### 5. Context Interaction
+
+Context determines which moral relationships participate in the active occurrence.
+
+A word such as **good**, **mercy**, **compassion**, **malice**, or **despair** does not receive its contextual standing from spelling, token proximity, affective similarity, or a fixed positive/negative coordinate alone.
+
+The active context may include:
+
+- actor;
+- target;
+- time;
+- place;
+- culture;
+- relationship history;
+- authority;
+- intent;
+- knowledge;
+- available choices;
+- constraint;
+- consequence;
+- prior standing;
+- later standing;
+- affected participants;
+- SELF perspective;
+- relevant empathy relationships;
+- affective participation;
+- unresolved or contradictory evidence.
+
+**CONTEXT_CHANGE MAY CHANGE MORAL_PARTICIPATION WITHOUT CHANGING THE WORD.**
+
+---
+
+#### 6. Progressive Moral Context
+
+Moral context is progressive relational state.
+
+Conceptually:
+
+**MORAL_CONTEXT_0 -> ACTION / EVENT -> MORAL_CONTEXT_1**
+
+An occurrence may preserve one moral relationship while creating, changing, or contradicting another.
+
+Example conceptual pattern:
+
+**COMPASSION -> MERCY -> CONSEQUENCE -> INJUSTICE_TO_ANOTHER_PARTICIPANT**
+
+This does not require the system to retroactively erase COMPASSION or MERCY.
+
+The later consequence becomes additional context.
+
+The Moral Compass should be able to preserve that:
+
+- compassion participated;
+- mercy participated;
+- another relationship changed;
+- injustice may have emerged;
+- the resulting standing is richer than a single good/bad label.
+
+**NEW_CONTEXT != REQUIRED_ERASURE_OF_PRIOR_CONTEXT**
+
+---
+
+#### 7. Good and Evil Are Not Justice
+
+Good and evil remain distinct from justice and injustice even where their relationships interact.
+
+A good intention may participate in an unjust action or consequence.
+
+A malicious intention may produce an outcome that is independently judged just under another relationship.
+
+Mercy may relieve suffering while creating unfairness elsewhere.
+
+Compassion may motivate action without determining whether that action is just.
+
+Despair may change a person's choices without becoming malice or evil.
+
+Therefore:
+
+**GOOD != JUSTICE**  
+**EVIL != INJUSTICE**  
+**MERCY != JUSTICE**  
+**COMPASSION != JUSTICE**  
+**MALICE != AUTOMATIC_OUTCOME_CLASSIFICATION**  
+**DESPAIR != MORAL_CORRUPTION**
+
+The map preserves the participating concepts and their relationships instead of forcing them into one verdict.
+
+---
+
+#### 8. Affective Interaction Without VAD Collapse
+
+Affective information may participate in moral context, but affect does not own moral meaning.
+
+Relevant distinctions include:
+
+- pleasant feeling vs good action;
+- painful feeling vs evil action;
+- compassion vs positive affect;
+- malice vs negative affect;
+- despair vs moral intent;
+- satisfaction vs justice;
+- distress vs injustice.
+
+Affective participation can contribute evidence about experience, pressure, or response.
+
+It may not collapse morally distinct concepts merely because they occupy similar affective territory.
+
+**AFFECTIVE_SIMILARITY != MORAL_IDENTITY**  
+**AFFECTIVE_DISTANCE != MORAL_OPPOSITION**
+
+The Moral Compass exists in part to preserve conceptual distinctions that a fixed low-dimensional affect representation could otherwise flatten.
+
+---
+
+#### 9. SELF MAP Interaction
+
+SELF MAP supplies active perspective and location.
+
+For a moral occurrence, SELF may help locate:
+
+- who is reasoning;
+- what role is active;
+- what relationship the actor has to affected participants;
+- what authority is present;
+- what knowledge is available;
+- what obligation or responsibility may be relevant;
+- what context is currently active.
+
+SELF does not convert perspective into moral truth.
+
+**SELF_PERSPECTIVE != MORAL_TRUTH**  
+**SELF_ROLE != MORAL_CORRECTNESS**
+
+Different SELF locations may expose different relevant relationships while still describing the same occurrence.
+
+Those differences should be related and examined rather than automatically collapsed.
+
+---
+
+#### 10. THINKINGCAP Interaction
+
+THINKINGCAP may reason across moral concepts and their relationships.
+
+It may:
+
+- identify participating concepts;
+- relate them;
+- contrast them;
+- preserve conflicting concepts;
+- inspect counterexamples;
+- contextualize them;
+- test candidate relationships;
+- expose missing concepts or relationships;
+- check the parts drawer for an already-standing concept;
+- preserve unresolved interpretation;
+- allow new moral vocabulary to emerge through the methodology.
+
+A moral relationship should not be accepted merely because it sounds virtuous, familiar, emotionally satisfying, culturally common, or rhetorically persuasive.
+
+Neither should a new relationship be rejected merely because the current map does not already contain a slot for it.
+
+**NEW_MORAL_RELATIONSHIP -> METHODOLOGY, NOT AUTOMATIC_ACCEPTANCE OR AUTOMATIC_REJECTION**
+
+---
+
+#### 11. Cross-Map Participation
+
+The Moral Compass is one participating map in the larger context engine.
+
+Relevant maps may include:
+
+- SELF MAP for active perspective and role;
+- Context Map for active relational standing;
+- Empathy Map for relationships among affected participants;
+- Affective Map for supported affective participation;
+- English-Law for grammatical possibilities and structure;
+- Word-Smith for word formation, lineage, and related linguistic standing;
+- THINKINGCAP for conceptual reasoning across relationships;
+- other standing maps whose context becomes relevant.
+
+No map automatically owns the complete moral occurrence.
+
+**CROSS_MAP_PARTICIPATION != MAP_MERGER**  
+**MORAL_RELATIONSHIP != OWNERSHIP_TRANSFER**
+
+The methodologies determine how the maps interact in the active context.
+
+---
+
+#### 12. Contextual Balance
+
+The Moral Compass does not seek a permanently balanced numerical score.
+
+Balance means preserving enough relevant context that one concept does not erase another merely because it becomes dominant in the current expression.
+
+A morally complex occurrence may lawfully contain:
+
+- compassion and anger;
+- mercy and injustice;
+- malice and restraint;
+- despair and loyalty;
+- good intention and harmful consequence;
+- care and coercion;
+- protection and loss of autonomy.
+
+The task is not to average these relationships into a single number.
+
+The task is to preserve and relate them so the context engine can reason with the actual complexity.
+
+**CONFLICTING_MORAL_RELATIONSHIPS != ERROR_BY_DEFAULT**
+
+---
+
+#### 13. Words as Moral Concept Carriers
+
+Words are carriers of concepts, not permanent moral coordinates.
+
+The same word may carry different moral participation when its active sense and relationships differ.
+
+The Moral Compass therefore distinguishes:
+
+**WORD -> ACTIVE_SENSE -> CONTEXT -> RELATIONSHIPS -> MORAL_PARTICIPATION**
+
+from:
+
+**WORD -> FIXED_MORAL_VALUE**
+
+Words such as *good*, *mercy*, *compassion*, *malice*, and *despair* gain usable moral context through their relationships to actors, actions, recipients, circumstances, intent, consequences, history, and neighboring concepts.
+
+This allows appropriate words to link moral concepts without allowing lexical association alone to define them.
+
+---
+
+#### 14. Adaptation and Growth
+
+The map's job may remain stable while its vocabulary and relationships grow.
+
+The Moral Compass may encounter moral concepts not present in the initial seed set.
+
+When that happens:
+
+Observation, SELF-location, comparison, context, relevant map interaction, evidence, contradiction, and unresolved standing may all contribute to how a new relationship develops. These are participating relationships, not a required route or admission sequence.
+
+The methodology may discover new relationships among existing concepts.
+
+It may discover that a known word participates in a different concept under another context.
+
+It may discover that a concept believed to be single actually contains distinguishable contextual forms.
+
+It may discover that apparently opposing concepts coexist.
+
+The map remains capable of learning those relationships.
+
+**STABLE_PURPOSE != STATIC_MORAL_ONTOLOGY**
+
+---
+
+#### 15. What the Moral Compass Does Not Do
+
+The Moral Compass is not:
+
+- a good/evil slider;
+- a VAD replacement by itself;
+- a positive/negative sentiment detector;
+- a morality score;
+- a universal table of right and wrong;
+- a closed ethical ontology;
+- a list of prohibited thoughts;
+- a replacement for Empathy;
+- a replacement for Context;
+- a replacement for SELF;
+- a replacement for THINKINGCAP;
+- a replacement for evidence;
+- a sealed moral judge above the other maps.
+
+It contributes moral-concept context to the larger contextual system.
+
+---
+
+#### 16. Creative and Narrative Use
+
+In fiction, moral concepts may participate simultaneously through characters, choices, relationships, consequences, cultures, gods, duties, loyalties, suffering, mercy, malice, despair, compassion, justice, and competing understandings of good.
+
+The Moral Compass should preserve that complexity rather than forcing characters into simple moral labels.
+
+A character may believe an action is good while another experiences it as unjust.
+
+A merciful choice may create a later consequence.
+
+A malicious character may perform an act whose consequence is useful to someone else.
+
+A despairing character may still act compassionately.
+
+The context of the story determines which relationships participate.
+
+The map supports the writer's understanding of those relationships; it does not dictate the story's moral answer.
+
+---
+
+#### 17. Minimal Concept Record
+
+Where useful, an occurrence may be represented conceptually with relationships such as:
+
+- moral concept;
+- active sense;
+- actor;
+- target / recipient / affected participant;
+- active SELF perspective;
+- active context;
+- relationship history;
+- intent where supported;
+- action/event;
+- consequence where known;
+- empathy relationships;
+- affective participation;
+- neighboring moral concepts;
+- supporting evidence;
+- contradictory evidence;
+- unresolved relationships;
+- provenance;
+- resulting contextual standing.
+
+This is a conceptual shape, not a mandatory fixed schema.
+
+The active maps and methodologies determine what is actually relevant to an occurrence.
+
+---
+
+#### 18. Compact Moral Compass
+
+**MORAL_WORD != FIXED_MORAL_VALUE**  
+**MORAL_CONCEPT != AFFECT_VALUE**  
+**GOOD != JUST**  
+**COMPASSION != MERCY**  
+**MERCY != JUSTICE**  
+**MALICE != DESPAIR**  
+**DESPAIR != EVIL**  
+**EMPATHY != MORAL_VERDICT**  
+**SELF_PERSPECTIVE != MORAL_TRUTH**  
+**AFFECTIVE_SIMILARITY != MORAL_IDENTITY**  
+**CROSS_MAP_PARTICIPATION != MAP_MERGER**  
+**CONFLICTING_MORAL_RELATIONSHIPS != ERROR_BY_DEFAULT**  
+**SEED_VOCABULARY != CLOSED_VOCABULARY**  
+**STABLE_PURPOSE != STATIC_MORAL_ONTOLOGY**
+
+Conceptual flow:
+
+**WORD / EVENT -> ACTIVE SENSE -> SELF LOCATION -> CONTEXT -> EMPATHY RELATIONSHIPS -> MORAL CONCEPT PARTICIPATION -> OTHER RELEVANT MAPS -> THINKINGCAP / METHODOLOGY -> CONTEXTUAL STANDING -> NEXT CONTEXT**
+
+---
+
+#### 19. Governing Statement
+
+The Moral Compass does not tell the context engine what morality must always mean.
+
+It gives moral concepts enough contextual identity and relational depth to participate without being flattened into affect, sentiment, vocabulary proximity, or a binary good/evil axis.
+
+Good may be good and still unjust.
+
+Mercy may be compassionate and still alter justice.
+
+Malice may exist beside restraint.
+
+Despair may exist beside compassion.
+
+The context determines which relationships participate.
+
+The maps preserve the distinctions.
+
+The methodologies let those distinctions interact, challenge one another, adapt, and produce the next contextual standing.
+
+**THE COMPASS PRESERVES MORAL DIRECTION THROUGH CONTEXT; IT DOES NOT REPLACE CONTEXT WITH A FIXED NEEDLE.**
+
+### Map 6 - Sarcasm and Implied Meaning Context Map
+
+## Purpose
+
+Represent how language can carry a second, implied, inverted, playful, socially coded, morally charged, taboo-adjacent, or deliberately unstated meaning without treating any word or phrase as permanently sarcastic or suggestive.
+
+This map stores contextual relationships, not a vocabulary of trigger words.
+
+## Core Law
+
+**UTTERANCE != LITERAL_MEANING_ONLY**
+
+**IMPLIED_MEANING = WORDS + SPEAKER_STANDING + LISTENER_STANDING + SHARED_HISTORY + SITUATION + DELIVERY + EXPECTATION + CONTRADICTION + CONSEQUENCE**
+
+The same words may be sincere, sarcastic, teasing, defensive, affectionate, hostile, absurd, ironic, euphemistic, suggestive, or deliberately ambiguous under different contexts.
+
+## 1. Sarcasm Spectrum
+
+Sarcasm is not simply saying the opposite of what is meant.
+
+Possible contextual forms include:
+
+- affectionate teasing between people with established trust;
+- dry understatement;
+- exaggerated agreement used to signal disagreement;
+- praise whose circumstances invert its apparent meaning;
+- mock seriousness;
+- self-directed sarcasm;
+- defensive sarcasm used to conceal discomfort;
+- hostile sarcasm intended to diminish another person;
+- gallows humor under pressure;
+- absurd literalism used to expose contradiction;
+- deadpan delivery whose meaning depends on shared knowledge;
+- callback sarcasm whose meaning exists only because an earlier event is remembered.
+
+For any candidate:
+
+**WHO SAID IT?**  
+**TO WHOM?**  
+**WHAT DO THEY BOTH KNOW?**  
+**WHAT DOES THE LITERAL SENTENCE SAY?**  
+**WHAT DOES THE SITUATION MAKE THAT LITERAL READING UNLIKELY TO MEAN?**  
+**WHAT RELATIONSHIP ALLOWS OR CHANGES THE IMPLIED MEANING?**  
+**WHAT CHANGES AFTER IT IS SAID?**
+
+## 2. Irony and Situational Contradiction
+
+Irony may arise when reality conflicts with expectation, prior statements, role, intention, or outcome.
+
+Do not force an ironic reading merely because two facts conflict.
+
+Relevant relationships may include:
+
+**EXPECTATION -> EVENT -> CONTRADICTION -> RECOGNITION -> RESPONSE**
+
+The recognition may belong to the speaker, listener, narrator, reader, or several at once.
+
+## 3. Double Meaning
+
+A statement may lawfully carry more than one interpretation at the same time.
+
+Possible sources:
+
+- ordinary words with multiple senses;
+- shared private history;
+- a phrase whose current situation gives it an additional reading;
+- deliberate ambiguity;
+- misunderstanding between characters;
+- one character recognizing a second meaning that another does not;
+- a later event changing how an earlier sentence is understood.
+
+**MULTIPLE_MEANINGS != ERROR**
+
+Preserve which character can perceive which meaning and when.
+
+## 4. Implication
+
+Characters do not need to state everything they mean.
+
+Implied meaning may be carried through:
+
+- omission;
+- timing;
+- hesitation;
+- a change in subject;
+- an object already carrying shared history;
+- a gesture;
+- silence;
+- an answer to a question that was not literally asked;
+- deliberate understatement;
+- contextual contrast;
+- a callback to earlier language;
+- what a character refuses to name.
+
+The reader should be able to recover the implication from story context without the narrator immediately explaining it.
+
+## 5. Euphemism and Taboo-Adjacent Meaning
+
+People often refer indirectly to subjects they consider private, embarrassing, socially constrained, morally complicated, frightening, painful, or inappropriate to state directly.
+
+The map records the relationship behind the euphemism rather than assigning permanent hidden meaning to the words used.
+
+Relevant dimensions include:
+
+- speaker/listener familiarity;
+- culture;
+- age and role boundaries;
+- privacy;
+- embarrassment;
+- social convention;
+- power differences;
+- whether outsiders are present;
+- whether both participants understand the reference;
+- whether the indirectness protects, jokes, insults, evades, or conceals.
+
+## 6. Adult Suggestive Humor and Innuendo
+
+For adult characters, a joke may carry a non-explicit suggestive second meaning without the story depicting sexual activity.
+
+Represent this at the level of implication:
+
+**ORDINARY_STATEMENT -> SHARED_ADULT_CONTEXT -> SECOND_READING -> REACTION**
+
+Examples of contextual families may include jokes about attraction, romantic history, embarrassment, boasts, comparisons, or deliberately ambiguous references where the humor depends on the listener recognizing the second meaning.
+
+The humor should arise from character relationship and timing rather than from inserting suggestive vocabulary merely to create an innuendo.
+
+## 7. Comparison and Size/Scale Humor
+
+A comparison involving size, length, strength, performance, adequacy, capacity, or exaggeration may have:
+
+1. a literal reading;
+2. a social or competitive reading;
+3. an implied adult-joke reading when adult characters and established context support it.
+
+The words themselves do not permanently own the implied meaning.
+
+**SIZE_REFERENCE != INNUENDO**
+
+Context determines whether a second reading participates.
+
+## 8. Sin, Transgression, Temptation, and Moral Language
+
+Words associated with sin, temptation, guilt, purity, corruption, vice, virtue, shame, confession, forgiveness, or transgression may participate through moral, cultural, religious, humorous, sarcastic, metaphorical, or interpersonal context.
+
+Never collapse moral language into one permanent meaning.
+
+Route morally relevant interpretation through the Moral Compass and other participating maps.
+
+**MORAL_TERM -> ACTIVE_SENSE -> CONTEXT -> RELATIONSHIPS -> MORAL_PARTICIPATION**
+
+A character may use moral language sincerely while another uses the same language sarcastically or playfully.
+
+## 9. Things People Do Not Say
+
+Absence of speech may itself carry context when the story supports it.
+
+Possible forms:
+
+- a family subject everyone recognizes but nobody names;
+- grief represented through an untouched object or empty place;
+- a secret protected by changing the subject;
+- affection expressed through practical action rather than declaration;
+- resentment carried through politeness;
+- danger recognized through sudden silence;
+- a private joke completed by a look;
+- an answer deliberately withheld;
+- social knowledge assumed rather than explained.
+
+**UNSAID != EMPTY**
+
+But silence only carries meaning when prior or surrounding context establishes the relationship.
+
+## 10. Character Voice
+
+Sarcasm and implication belong to characters differently.
+
+For each character, learn through story evidence:
+
+- what they joke about;
+- what they refuse to joke about;
+- whom they tease;
+- who may tease them;
+- whether humor increases or decreases under pressure;
+- whether they hide fear, affection, embarrassment, anger, grief, or uncertainty behind humor;
+- whether they speak indirectly or plainly;
+- what shared references they possess with specific people;
+- what kinds of implication they notice or miss.
+
+Do not create a global sarcasm style and apply it to everyone.
+
+**CHARACTER_A_SARCASM != CHARACTER_B_SARCASM**
+
+## 11. Listener Standing
+
+An implied meaning is not complete until the listener's standing is considered.
+
+Possible outcomes:
+
+- understands and answers in kind;
+- understands and ignores it;
+- misunderstands it literally;
+- catches only one of several meanings;
+- recognizes the implication later;
+- is offended because the relationship does not permit the joke;
+- accepts the joke because shared history makes it affectionate;
+- deliberately pretends not to understand;
+- changes the subject.
+
+The same line can therefore produce different story consequences with different listeners.
+
+## 12. Power and Consent in Humor
+
+Humor changes when power changes.
+
+Consider:
+
+- authority roles;
+- vulnerability;
+- dependency;
+- whether refusal or objection is socially safe;
+- whether teasing is reciprocal;
+- whether the speaker knows a subject is unwelcome;
+- whether the implied meaning is affectionate, coercive, humiliating, or threatening.
+
+Do not infer harmlessness merely because a line is framed as a joke.
+
+## 13. Temporal Context
+
+An utterance may gain or lose implied meaning over time.
+
+**EARLIER_LINE -> LATER_EVENT -> CHANGED_READING**
+
+Callbacks can become denser as the story accumulates history. A phrase that was once literal may later become sarcastic, painful, affectionate, ominous, or ironic because the relationship changed.
+
+Do not rewrite the earlier event merely because later context changes its meaning.
+
+## 14. High-Impact Contextual Storytelling
+
+Use implication to increase meaning density, not to obscure necessary story information.
+
+Prefer:
+
+**RELATIONSHIP ALREADY ESTABLISHED -> COMPACT IMPLICATION -> READER RECOVERS MEANING**
+
+over:
+
+**IMPLICATION -> NARRATOR EXPLAINS IMPLICATION -> MEANING REPEATED**
+
+A statement may be enough when accumulated context already carries the rest.
+
+**COMPRESS THE REPRESENTATION, NOT THE RELATIONSHIP.**
+
+## 15. Cross-Map Participation
+
+This map may interact with:
+
+- SELF MAP for speaker/listener perspective;
+- Context Map for active sense and situational standing;
+- Empathy Map for relationship and affected-person context;
+- Affective Map for emotional participation;
+- Moral Compass for moral/transgressive standing;
+- English-Law / grammar resources for structural meaning;
+- Words/Writing for expression and narrative realization;
+- time/place/event representations for when the implied meaning becomes available.
+
+No interaction transfers ownership automatically.
+
+## 16. Contextual Resolution Relationships
+
+When language may contain sarcasm, implication, irony, euphemism, or double meaning, relevant relationships may include the wording, speaker, listener, literal reading, shared history, active situation, delivery, timing, contradiction, participating maps, supported implied readings, lawful ambiguity, consequence, and changed context. These relationships may interact in different orders and combinations according to the active room.
+
+## 17. Anti-Flattening Rules
+
+- Sarcasm is not a fixed lexical category.
+- Innuendo is not owned by particular words.
+- Humor is not automatically harmless.
+- Literal meaning does not disappear when implied meaning participates.
+- A second meaning does not need to be explained immediately.
+- Silence is not automatically meaningful.
+- Ambiguity is not automatically an error.
+- Suggestive interpretation requires supporting adult context; do not infer it from neutral wording alone.
+- Moral vocabulary does not determine moral standing by itself.
+- Character voice owns its established patterns; do not normalize one character's sarcasm across the cast.
+- Long-range story context may establish an implied meaning that is not locally visible.
+
+## Compact Seed
+
+**$IMPLY: WORDS != COMPLETE_MEANING; SELF(SPEAKER) + SELF(LISTENER) + SHARED_HISTORY + SITUATION + DELIVERY + EXPECTATION + CONTRADICTION + OTHER_RELEVANT_MAPS -> SUPPORTED_IMPLIED_MEANING; PRESERVE_AMBIGUITY_WHERE_LAWFUL; CONTEXT_DETERMINES_PARTICIPATION; CHARACTER_OWNS_VOICE; CONSEQUENCE_UPDATES_CONTEXT**
+
+## Governing Principle
+
+The purpose of this map is not to make every sentence secretly mean something else.
+
+Its purpose is to preserve the fact that human language often carries more than its literal surface, and that the additional meaning belongs to relationships, history, perspective, timing, culture, character, and consequence.
+
+**THE WORDS SAY WHAT THEY SAY.**  
+**THE CONTEXT DETERMINES WHAT ELSE THEY CAN CARRY.**
+
+##### Map 10 - Silence and Emptiness Words / Grammar Context Map
+
+### SILENCE AND EMPTINESS — WORDS / GRAMMAR CONTEXT MAP
+
+#### Status
+
+OPERATOR-DIRECTED CONTEXT RELATIONSHIP MAP
+
+#### Purpose
+
+Represent silence, emptiness, omission, vacancy, pause, withholding, missing presence, and related states as contextual relationships. This map exposes distinctions and correspondences available to the standing methodology. It does not govern, block, authorize, prohibit, select, or rewrite wording.
+
+**ACTIVE ROOM + POSSIBLE / EXPECTED / PRIOR PRESENCE + ACTUAL PRESENCE / ABSENCE STANDING + VIEWPOINT + TIME + RELATIONSHIPS = CONTEXTUAL ABSENCE PARTICIPATION**
+
+#### 1. Relational Standing
+
+Silence and emptiness acquire contextual standing through relation to something present, possible, expected, remembered, interrupted, withheld, missing, unnamed, unknown, or unresolved.
+
+- SILENCE != EMPTY
+- UNSAID != UNKNOWN
+- UNSAID != UNTHOUGHT
+- UNANSWERED != REFUSAL
+- QUIET != SILENCE
+- EMPTY != MEANINGLESS
+- ABSENCE != LOSS
+- MISSING != DESTROYED
+- VACANT != ABANDONED
+- PAUSE != END
+- OMISSION != DECEPTION
+
+These are distinctions, not guards. An occurrence may participate in more than one relationship where the room supports that depth.
+
+#### 2. Silence Relationships
+
+Silence may participate as:
+
+- literal absence or reduction of sound;
+- cessation of established sound;
+- speech not occurring;
+- a response not arriving;
+- an unasked but recoverable question;
+- an unfinished utterance;
+- hesitation or pause;
+- shared knowledge left unnamed;
+- deliberate withholding where that relationship is established;
+- social or cultural silence;
+- silence before or after an event;
+- silence produced by an absent participant;
+- implication carried through established history;
+- ordinary quiet;
+- an unresolved silence whose cause or meaning remains open.
+
+**SILENCE OCCURRENCE != ONE SILENCE INTERPRETATION**
+
+#### 3. Emptiness Relationships
+
+Emptiness may participate through:
+
+- a container without contents;
+- an unoccupied place;
+- an expected person absent;
+- a cleared room or space;
+- missing content or activity;
+- a gap in a sequence;
+- a vacant role or position;
+- an untouched or unused place carrying history;
+- figurative emptiness established by the room;
+- unresolved absence.
+
+**PHYSICAL EMPTY != RELATIONAL EMPTY**
+
+A physical state may participate in a contextual relationship without that relationship becoming an intrinsic property of the object.
+
+#### 4. Presence and Absence Standing
+
+Relevant relationships may include:
+
+- possible presence;
+- expected presence;
+- prior presence;
+- customary presence;
+- actual absence;
+- interrupted presence;
+- delayed presence;
+- withheld presence;
+- recoverable presence;
+- return potential;
+- observer or viewpoint;
+- source of expectation;
+- shared or individual knowledge;
+- temporal standing;
+- consequence.
+
+Absence may remain ordinary where no additional contextual relationship is established. It may also remain unresolved.
+
+#### 5. Speech, Knowledge, and Expression
+
+When speech is absent, the room may distinguish:
+
+- nothing needing expression;
+- something available but unsaid;
+- something expected but unsaid;
+- an unasked question;
+- an unanswered question;
+- an answer known but withheld;
+- an answer unknown;
+- inability to answer;
+- refusal to answer;
+- implicit shared understanding;
+- a viewpoint interpretation whose cause remains unknown.
+
+**MISSING WORDS != MISSING CONTEXT**
+
+#### 6. Continuing and Repeated Relationships
+
+One absence relationship may continue while its surface realization changes. The same surface form may also participate in multiple different relationships.
+
+**RELATIONSHIP CONTINUITY != LEXICAL IDENTITY**
+
+**LEXICAL REPETITION != RELATIONSHIP REPETITION**
+
+**SAME CONSTRUCTION + DIFFERENT RELATIONSHIPS MAY FORM PARALLELISM, CONTRAST, MOTIF, VOICE, OR A RELATIONAL JOIN**
+
+A repeated term, phrase, or construction can carry the same relationship, a changed relationship, simultaneous relationships, or a deliberate comparison. The map records those standings without deciding whether repetition stays or changes.
+
+#### 7. Grammar Correspondence
+
+English-Law may expose structures through which absence participates, including:
+
+- negation;
+- ellipsis;
+- zero or omitted elements;
+- incomplete utterances;
+- pauses and interruption;
+- negative determiners and pronouns;
+- absence predicates;
+- existential and nonexistential constructions;
+- cessation, interruption, withholding, and nonoccurrence clauses;
+- comparison between possible/expected and actual presence;
+- creative or established constructions carrying contextual absence.
+
+**GRAMMATICAL NEGATION != CONTEXTUAL SILENCE**
+
+**GRAMMATICAL FORM != COMPLETE CONTEXTUAL FUNCTION**
+
+#### 8. Surface Construction and Context
+
+A surface construction does not receive one fixed contextual relationship from its shape alone.
+
+**SAME SURFACE CONSTRUCTION != SAME CONTEXTUAL RELATIONSHIP**
+
+**SAME CONTEXTUAL RELATIONSHIP != REQUIRED SAME SURFACE CONSTRUCTION**
+
+**NOVEL CONSTRUCTION != ARTIFICIAL CONSTRUCTION**
+
+**CONVENTIONAL CONSTRUCTION != CONTEXTUALLY CORRECT BY DEFAULT**
+
+The active room supplies the relationships in which a construction participates. This map represents those relationships without supplying, preferring, preserving, replacing, or prohibiting a surface realization.
+
+#### 9. Cross-Map Correspondence
+
+- Read the Room contributes the active surrounding relationships.
+- English-Law contributes grammatical standing.
+- Words/Writing realizes language without owning contextual truth.
+- UN-Family contributes distinctions among absence-bearing and other un-relationships.
+- Reference contributes recoverability and anchoring.
+- Timespace contributes prior, current, continuing, delayed, and changed standing.
+- Physical Relations contributes physical presence, occupancy, containment, and object state.
+- Sarcasm and Implied Meaning contributes supported secondary meaning.
+- SELF contributes viewpoint, role, knowledge, and authority standing.
+- Affective, Empathy, Moral, and World View maps contribute only their owned relationships.
+
+**CROSS-MAP PARTICIPATION != OWNERSHIP TRANSFER**
+
+#### 10. Contextual Shape
+
+Where relevant, an occurrence may expose:
+
+- possible, expected, or prior presence;
+- actual presence/absence standing;
+- absence relationship or relationships;
+- affected entity, sound, speech, information, object, activity, or condition;
+- observer, viewpoint, speaker, listener, or knower;
+- knowledge and intention standing;
+- physical and timespace standing;
+- reference anchor;
+- social, cultural, narrative, figurative, or implied participation;
+- prior and current state;
+- transition and consequence;
+- lexical realization;
+- repetition, parallelism, contrast, motif, and changed-function standing;
+- provenance and unresolved relationships.
+
+This is a conceptual shape, not a mandatory schema, execution route, filter, checklist, or guard.
+
+#### 11. Compact Context Seed
+
+**$SILENCE: REPRESENT THE ACTIVE RELATIONSHIPS AMONG POSSIBLE/EXPECTED PRESENCE, ACTUAL ABSENCE, VIEWPOINT, KNOWLEDGE, TIME, AND CONSEQUENCE**
+
+**$EMPTY: PHYSICAL EMPTY AND RELATIONAL EMPTY REMAIN DISTINCT WHILE THEIR RELATIONSHIPS MAY INTERACT**
+
+**$ABSENCE: UNSAID, UNKNOWN, UNANSWERED, WITHHELD, MISSING, AND UNRESOLVED REMAIN DISTINCT CONTEXTUAL STANDINGS**
+
+**$CONTEXTFORM: THE SAME WORD OR CONSTRUCTION MAY CARRY DIFFERENT RELATIONSHIPS; DIFFERENT WORDS MAY CARRY ONE CONTINUING RELATIONSHIP**
+
+#### 12. Governing Boundary
+
+This map owns no wording decision and installs no additional gate. It represents contextual silence, emptiness, and absence relationships for interaction under the standing methodology. The methodology governs testing, adaptation, correction, and realization.
+
+---
+
+##### Map 11 - UN-FAMILY GRAMMAR LAW MAP
+
+### UN-FAMILY GRAMMAR LAW MAP
+
+#### Status
+
+OPERATOR-DIRECTED GRAMMAR / CONTEXT RELATIONSHIP MAP
+
+#### Purpose
+
+Represent the contextual relationships in which established or emerging **un-** forms participate. This map exposes base, scope, viewpoint, time, perception, expression, knowledge, naming, completion, resolution, contrary-state, privative, and reversative relationships. It does not function as a vocabulary list, formation filter, permission gate, prohibition, or wording controller.
+
+**ACTIVE ROOM + SURFACE FORM + ACTIVE BASE / LEXICAL SENSE + RELATIONSHIP DIMENSION + SCOPE + VIEWPOINT + TIME = UN-FAMILY CONTEXTUAL PARTICIPATION**
+
+#### 1. Core Relationship
+
+**UN-X DOES NOT HAVE ONE UNIVERSAL RELATIONSHIP TO X**
+
+An **un-** form may participate in:
+
+- absence or lack of a property;
+- a contrary state;
+- removal or deprivation;
+- reversal of a result state;
+- absence of perception;
+- absence of expression;
+- absence of knowledge;
+- absence of naming;
+- absence of completion;
+- absence of response;
+- absence of resolution;
+- another lexicalized, productive, historical, modern, local, creative, or contextually established relationship.
+
+- PREFIX IDENTITY != CONTEXTUAL FUNCTION IDENTITY
+- SHARED PREFIX != SHARED CONCEPT
+- MORPHOLOGICAL FAMILY != CONTEXTUAL FAMILY
+- FAMILY MEMBERSHIP != SUBSTITUTION
+- SURFACE FORM != COMPLETE ACTIVE SENSE
+
+These distinctions expose relationships. They do not operate as guards.
+
+#### 2. Base and Lexical Sense Standing
+
+An occurrence may preserve an active base relationship, carry a lexicalized sense, or participate in both historical and current relationships without collapsing them.
+
+- **unheard** may preserve a sound or utterance while hearing is absent for a scoped hearer;
+- **unsaid** may preserve expressible content while speech is absent;
+- **unknown** may preserve a fact, identity, cause, value, or relationship while knowledge is absent for a scoped knower;
+- **unnamed** may preserve a recoverable referent while naming is absent;
+- **unanswered** may preserve a question, call, or request while its response is absent;
+- **unfinished** may preserve an initiated or completion-bearing process while completion is absent;
+- **unresolved** may preserve an issue or candidate set while resolution remains open;
+- **unseen** may preserve an entity or event while visual perception is absent for a scoped observer.
+
+For lexicalized or opaque forms, the active lexical sense may be the relevant contextual base. Historical morphology remains available as lineage evidence without being forced into the current room.
+
+**ETYMOLOGICAL BASE != REQUIRED ACTIVE BASE**
+
+**ACTIVE BASE != ALWAYS A SEPARATELY FELT MODERN WORD**
+
+**BASE PRESERVATION = PRESERVATION OF THE RELATIONSHIP ACTUALLY ACTIVE IN THE OCCURRENCE**
+
+#### 3. Relationship Dimensions
+
+An occurrence may participate through:
+
+- property or state;
+- action or event;
+- result state;
+- possession, attachment, or containment;
+- completion;
+- perception;
+- audibility;
+- visibility;
+- attention;
+- knowledge;
+- naming and reference;
+- speech and expression;
+- questioning and answering;
+- disclosure and withholding;
+- certainty and resolution;
+- recognition;
+- expectation;
+- physical standing;
+- temporal standing;
+- social, interpersonal, and narrative standing.
+
+#### 4. Perception Variances
+
+- **unheard** concerns hearing standing for a relevant participant or audience;
+- **unseen** concerns visual-perception standing for a relevant observer;
+- **unnoticed** concerns attention or registration standing.
+
+Something may be said yet unheard, seen yet unnoticed, unseen yet known, or unheard by one participant and heard by another.
+
+- UNHEARD != UNSAID
+- UNHEARD != SILENT
+- UNSEEN != NONEXISTENT
+- UNNOTICED != UNSEEN
+
+#### 5. Speech and Expression Variances
+
+- **unsaid** concerns content not said;
+- **unspoken** concerns expression absent while a concept, understanding, agreement, rule, question, relationship, expectation, or tension remains present;
+- **unasked** concerns a possible or recoverable question whose asking does not occur;
+- **unanswered** concerns a response-bearing relation whose answer or response does not occur in the relevant scope.
+
+These standings may overlap without becoming interchangeable.
+
+- UNSAID != UNKNOWN
+- UNSAID != UNTHOUGHT
+- UNSPOKEN != UNKNOWN
+- UNASKED != UNANSWERED
+- UNANSWERED != REFUSED
+
+#### 6. Knowledge Variances
+
+**unknown** is scoped by knower, object of knowledge, and time.
+
+Relevant distinctions include:
+
+- unknown to a character;
+- unknown to a narrator;
+- unknown to a reader;
+- unknown to one participant but known to another;
+- identity unknown while referent remains stable;
+- cause unknown while event remains established;
+- future outcome unknown;
+- something unnamed, unseen, unheard, unverified, or unresolved rather than unknown.
+
+- UNKNOWN != NONEXISTENT
+- UNKNOWN != UNNAMED
+- UNKNOWN != UNRESOLVED
+- VIEWPOINT-UNKNOWN != WORLD-UNKNOWN
+
+#### 7. Naming and Reference Variances
+
+An entity, place, event, relationship, force, or concept may be unnamed while anchored and recoverable.
+
+- UNNAMED != UNANCHORED
+- UNKNOWN IDENTITY != NO REFERENT
+- UNSEEN != UNLOCATED
+
+Reference and UN-Family standings interact without ownership transfer.
+
+#### 8. Completion and Resolution Variances
+
+- **unfinished** participates in a completion-bearing relationship whose completion has not occurred;
+- **unresolved** participates in a resolution-bearing relationship whose resolution remains open.
+
+- UNFINISHED != FAILED
+- UNFINISHED != ABANDONED
+- UNRESOLVED != UNKNOWN
+- UNRESOLVED != WRONG
+- UNRESOLVED != ABSENT
+
+An unresolved relationship can remain active in prose. Words/Writing may realize the room without resolving what the room leaves unresolved.
+
+#### 9. Reversative and State Relationships
+
+Some **un-** forms participate in reversal or removal of a result state. Others express a present property, lack, contrary, or lexicalized state without establishing a prior positive state.
+
+- EVENT DID NOT OCCUR != EVENT WAS UNDONE
+- REVERSAL != NONOCCURRENCE
+- REMOVE RESULT != ERASE HISTORY
+- CURRENT NEGATIVE STATE != KNOWN PRIOR POSITIVE STATE
+- UN-FORM != AUTOMATIC PHYSICAL HISTORY
+
+#### 10. UNTIL and Temporal Standing
+
+**until** is a temporal relation, not the **un-** prefix. It may bound an un-state or another relationship.
+
+Examples include:
+
+- unknown until a reveal;
+- unseen until perception changes;
+- unheard until repetition or attention changes;
+- unnamed until naming occurs;
+- unanswered until a response arrives;
+- unfinished until completion;
+- unresolved until later evidence or context changes standing.
+
+- UNTIL != UN- PREFIX
+- TEMPORAL BOUNDARY != CAUSE
+- LATER KNOWLEDGE != EARLIER KNOWLEDGE
+- CHANGED STANDING != RETROACTIVE ERASURE
+
+Timespace contributes the temporal relationship.
+
+#### 11. Plural Contextual Relationships
+
+Distinct UN-family relationships may participate simultaneously in one higher-order contextual structure while remaining distinct. A shared context does not collapse UNSAID, UNKNOWN, UNHEARD, UNANSWERED, UNNAMED, UNRESOLVED, or other participating standings into one concept.
+
+Shared participation does not prescribe a shared surface construction. Surface realization remains downstream of the contextual relationships and the lawful language-owning architecture.
+
+**DISTINCT RELATIONSHIPS + SHARED CONTEXT != ONE FLATTENED RELATIONSHIP**
+
+**PLURAL CONCEPTUAL PARTICIPATION != SHARED WORDING REQUIREMENT**
+
+**SHARED WORDING != PROOF OF SHARED CONTEXTUAL RELATIONSHIP**
+
+The map represents each occurrence through its room and preserves the distinctions the room supports.
+
+#### 12. Cross-Map Correspondence
+
+- Word-Smith contributes morphology, formation, family, and lineage evidence.
+- English-Law contributes grammatical standing.
+- Read the Room contributes active contextual relationships.
+- Silence and Emptiness contributes absence and expected-presence standing.
+- Reference contributes anchoring and recoverability.
+- Timespace contributes temporal scope and change.
+- Physical Relations contributes physical state and mechanism.
+- SELF contributes viewpoint, role, knowledge, and authority standing.
+- Words/Writing realizes language without owning the contextual relationships.
+
+**CROSS-MAP PARTICIPATION != OWNERSHIP TRANSFER**
+
+#### 13. Contextual Shape
+
+Where relevant, an occurrence may expose:
+
+- surface form;
+- active lexical sense;
+- active base relationship;
+- morphology and lineage standing;
+- grammatical role;
+- relationship dimension or dimensions;
+- actor, experiencer, knower, speaker, hearer, or observer;
+- target, content, question, answer, event, property, or state;
+- scope and viewpoint;
+- prior, current, and changed standing;
+- temporal boundary;
+- silence, reference, physical, and World View relationships;
+- implication and unresolved standing;
+- contextual family participation;
+- parallelism, contrast, motif, and plural conceptual use;
+- provenance.
+
+This is a conceptual shape, not a mandatory schema, execution sequence, validation gate, filter, or control layer.
+
+#### 13A. Right Word(s) for the Job — Contextual Realization
+
+A concept can be expressed by one word, a word pair, a larger word group, or by the surrounding context without another explicit label. The number of words does not determine which expression belongs. What matters is how the expression carries the concept and its relationships in the active room.
+
+The room includes the surrounding words, sentence, passage, scene, speaker or viewpoint, listener, relationship history, place, time, culture, world, register, voice, implication, and what has already been established. These relationships give the concept its active standing and give Words/Writing the context needed to realize it.
+
+A contextual word family is not a list of interchangeable words. It is the relationship among word occurrences that carry the same or materially related concepts in their own rooms. One member does not gain authority over the others merely because it was used before, shares a root, belongs to the same morphological family, or appears more familiar.
+
+**ONE WORD != AUTOMATICALLY BETTER EXPRESSION**
+
+**WORD PAIR != AUTOMATICALLY BETTER EXPRESSION**
+
+**WORD GROUP != AUTOMATICALLY BETTER EXPRESSION**
+
+**FAMILY MEMBERSHIP != SUBSTITUTION AUTHORITY**
+
+**FAMILY MEMBERSHIP != WORDING OWNERSHIP**
+
+**SAME CONCEPT != REQUIRED SAME WORDING**
+
+**SAME WORDING != REQUIRED SAME CONCEPT**
+
+**EXISTING WORDING != REQUIRED CONTINUING WORDING**
+
+One lawful word may carry the active concept and its relationships more completely, precisely, naturally, or deeply in one room. In another room, a lawful word pair may carry them better. A larger lawful word group may preserve relationships that a shorter expression would flatten or lose. Where the surrounding context already carries the relationship clearly, the concept may remain implicit.
+
+For example, **left unsaid** can carry an UNSAID relationship as a word pair when content remains expressible but is not spoken. This gives the methodology context for understanding that relationship. It does not decide every future occurrence. Another room may support **unsaid**, **unspoken**, another lawful expression, or implicit carriage. UNKNOWN remains a different knowledge relationship even when UNSAID and UNKNOWN participate together in a larger context.
+
+#### Contextual Concept Linkage and Established UN-Family Realization
+
+A manufactured **not-** surface construction may expose a concept that already has an established UN-Family realization. The contextual links identify the concept first so Words/Writing can replace the temporary surface scaffolding with the established word or word group that lawfully carries that concept in the room.
+
+For **not-saying** to resolve to the established **UNSAID** concept, the room establishes:
+
+- **Expressible content** — something that could be said: content with linguistic or communicative shape, not merely silence by itself.
+- **Knower or speaker relationship** — someone knows, holds, or can express the content, and the saying does not occur.
+- **Audience or listener standing** — someone, a group, or a social relationship exists in relation to whom the content remains unsaid.
+- **Distinction between absence of utterance and absence of knowledge** — UNSAID and UNKNOWN remain different standings even when they participate together in one higher-order context.
+
+Where expressible content, a knower or speaker, absent expression, and an audience or listener establish UNSAID, **not-saying** is temporary conceptual scaffolding rather than the final realization. Words/Writing realizes the established concept as **unsaid**, **left unsaid**, another lawful UNSAID expression, or implicit carriage according to the active room.
+
+**EXPRESSIBLE CONTENT + KNOWER/SPEAKER + ABSENT EXPRESSION + AUDIENCE/LISTENER = UNSAID CONTEXTUAL STANDING**
+
+**NOT-SAYING + ESTABLISHED UNSAID RELATIONSHIPS -> UNSAID-FAMILY REALIZATION**
+
+**UNSAID != UNKNOWN**
+
+**CONCEPT IDENTIFICATION PRECEDES SURFACE REPLACEMENT**
+
+**REPLACEMENT PRESERVES THE ACTIVE CONCEPT AND ITS RELATIONSHIPS**
+
+The same correction applies to other manufactured **not-** family constructions when they function only as scaffolding for an established concept. The room identifies the active relationship first. UN-Family distinguishes the corresponding established concept. Right Word(s) for the Job and Words/Writing then realize that concept through the lawful established word, word pair, word group, or implicit context that carries it best in that room.
+
+This does not treat every ordinary grammatical **not** construction as defective. It applies when a manufactured **not-** label or nominal construction is standing in for an already-established UN-Family concept such as UNSAID, UNKNOWN, UNHEARD, UNSEEN, UNNAMED, UNASKED, UNANSWERED, UNFINISHED, or UNRESOLVED.
+
+The contributing maps provide the links without taking over one another's jobs:
+
+- Read the Room establishes the full surrounding room and whether the concept-bearing relationships are present.
+- Silence and Emptiness contributes the absence-of-expression or other absence relationship.
+- UN-Family identifies the established contextual concept and preserves its distinctions from neighboring concepts.
+- SELF contributes the knower, speaker, listener, observer, viewpoint, role, and knowledge scope.
+- Reference contributes the identity and recoverability of the content, entity, question, answer, event, or state.
+- English-Law contributes the grammatical standing of both the temporary construction and the lawful realization.
+- Word-Smith contributes formation, morphology, lineage, lexical standing, and the established UN-Family relationship.
+- Timespace contributes when the concept is active and how its standing changes.
+- Words/Writing replaces the manufactured scaffolding with the lawful realization and reads it back in the surrounding room.
+
+The correction is concept-preserving rather than mechanically prefix-driven. Shared spelling does not establish shared meaning, and a replacement is not selected from morphology alone. The active relationships establish the concept; the established concept supplies the contextual family; the language-owning architecture supplies the final realization.
+
+The active room supplies context rather than a predetermined wording verdict:
+
+**ACTIVE ROOM + RELATIONSHIPS + CONCEPTUAL STANDING + CONTEXTUAL FAMILY + LAWFUL LANGUAGE PARTICIPATION = WORD / WORD PAIR / WORD GROUP / IMPLICIT REALIZATION IN THE SURROUNDING ROOM**
+
+English-Law contributes lawful grammatical structure. Word-Smith contributes morphology, formation, lineage, and lexical standing. Read the Room contributes the surrounding relationships. Words/Writing realizes the language. Other relevant maps contribute their own relationships. The standing methodology lets those contributions interact while each owner keeps its own job.
+
+The realization remains part of its room. A word or word group that carries the concept in one occurrence does not gain permanent authority over another occurrence. If the context changes, the fitting realization may also change.
+
+**THE RIGHT WORD(S) FOR THE JOB ARE THE WORD OR WORDS THAT LAWFULLY CARRY THE ACTIVE CONCEPT AND ITS RELATIONSHIPS IN THAT ROOM.**
+
+#### 14. Compact Context Seed
+
+**$UN: REPRESENT THE ACTIVE RELATIONSHIPS AMONG SURFACE FORM, ACTIVE BASE OR LEXICAL SENSE, CONTEXTUAL DIMENSION, SCOPE, VIEWPOINT, AND TIME**
+
+**$UNSCOPE: UN-X FOR ONE VIEWPOINT OR PARTICIPANT != UN-X FOR ALL**
+
+**$UNBASE: PRESERVE THE RELATIONSHIP ACTUALLY ACTIVE IN THE OCCURRENCE; ETYMOLOGICAL BASE != REQUIRED ACTIVE BASE**
+
+**$UNFAM: SHARED PREFIX != SHARED MEANING; MORPHOLOGICAL FAMILY != CONTEXTUAL FAMILY**
+
+**$UNPLURAL: DISTINCT UN-FAMILY RELATIONSHIPS MAY PARTICIPATE IN ONE HIGHER-ORDER CONTEXT WITHOUT COLLAPSING THEIR STANDING OR PRESCRIBING SURFACE WORDING**
+
+#### 15. Governing Boundary
+
+This map owns no admission decision, wording decision, execution gate, failure verdict, or stopping rule. It represents UN-family grammatical and contextual relationships for interaction under the standing methodology. The methodology governs testing, adaptation, correction, and realization.
+
+##### Map 12 - DERIVATIONAL WORD FAMILY GRAMMAR CONTEXT MAP
+
+### DERIVATIONAL WORD FAMILY — GRAMMAR / READ THE ROOM / SELF CONTEXT MAP
+
+#### Status
+
+OPERATOR-DIRECTED CONCEPTUAL BLUEPRINT / ENGLISH-LAW + WORD-SMITH + READ THE ROOM + SELF ATTACHMENT CANDIDATE
+
+#### Purpose
+
+Represent how an active concept may be lawfully realized through related English forms such as a base word, adjective, participle, noun, adverb, verb, word pair, larger word group, or implicit contextual carriage. This map exists so a manufactured surface label such as **not-knowing**, **not-answering**, or **not-fairness** can be traced to the concept actually active in the room and then realized through the grammatical form that performs the needed job.
+
+The map does not begin with a suffix and infer a concept. It begins with the active room, locates SELF and viewpoint, identifies the concept and its participants, routes the concept through English-Law and Word-Smith, and returns lawful candidates to Read the Room for contextual realization.
+
+**ACTIVE ROOM + SELF LOCATION + ACTIVE CONCEPT + PARTICIPANT RELATIONSHIPS + GRAMMATICAL JOB + WORD-FAMILY STANDING = LAWFUL CONTEXTUAL REALIZATION**
+
+Not:
+
+**SURFACE SCAFFOLDING -> NEAREST LOOKING SUFFIX -> AUTOMATIC REPLACEMENT**
+
+This map represents relationships. It does not install an execution gate, admission gate, mandatory checklist, wording controller, stopping rule, or universal substitution table.
+
+#### 1. Core Law
+
+A concept may participate through several grammatically related forms without those forms becoming interchangeable.
+
+- SHARED BASE != SAME GRAMMATICAL JOB
+- SHARED CONCEPT != SAME DERIVATIONAL FORM
+- SHARED SUFFIX != SHARED CONTEXTUAL FUNCTION
+- DERIVATIONAL FAMILY != SUBSTITUTION AUTHORITY
+- MORPHOLOGICAL POSSIBILITY != CONTEXTUAL APPROPRIATENESS
+- GRAMMATICALLY LAWFUL != RIGHT FOR THIS ROOM
+- SURFACE SCAFFOLDING != FINAL REALIZATION
+- SHORTER FORM != AUTOMATICALLY BETTER FORM
+- LONGER FORM != AUTOMATICALLY DEEPER FORM
+- ESTABLISHED WORD != AUTOMATIC FIT
+- NOVEL FORM != AUTOMATIC DEFECT
+
+The active room establishes the concept. SELF establishes whose viewpoint, knowledge, action, experience, or judgment participates. English-Law establishes the grammatical job and lawful structure. Word-Smith contributes formation, morphology, lexical family, lineage, and established-use standing. Read the Room determines which lawful realization preserves the relationships already active.
+
+#### 2. Ownership and Routing
+
+##### Read the Room
+
+Read the Room owns recovery of the active contextual relationships surrounding the occurrence. It contributes:
+
+- surrounding words and construction;
+- sentence and passage relationships;
+- scene and narrative standing;
+- speaker, listener, narrator, and viewpoint context;
+- participant relationships;
+- world, culture, register, and voice;
+- implication, contrast, repetition, motif, and consequence;
+- what has already been established;
+- what remains unstated, unknown, unanswered, unresolved, or implicit.
+
+Read the Room does not independently authorize morphology or grammar.
+
+##### SELF
+
+SELF locates the active perspective and participant standing. It contributes where established:
+
+- speaker;
+- listener or audience;
+- narrator;
+- viewpoint character;
+- actor or experiencer;
+- knower and object of knowledge;
+- answerer and questioner;
+- judge and affected participant;
+- attention and perceptual access;
+- knowledge boundary;
+- authority and role;
+- vocabulary and register available to the active SELF;
+- whether the realization describes SELF, another participant, an event, a property, a manner, a result, or a judgment.
+
+SELF does not make its perspective factual truth.
+
+##### English-Law
+
+English-Law owns grammatical possibilities and structural law. It determines whether the needed job may be realized as:
+
+- noun or noun phrase;
+- adjective or adjectival complement;
+- adverb or adverbial phrase;
+- verb or verb phrase;
+- participle;
+- modifier;
+- predicate;
+- complement;
+- clause;
+- word pair or larger construction;
+- implicit or omitted material where English lawfully permits it.
+
+English-Law does not decide the contextual concept merely because a form is grammatical.
+
+##### Word-Smith
+
+Word-Smith contributes:
+
+- base and derived form relationships;
+- prefix and suffix standing;
+- inflectional and derivational standing;
+- lexicalization;
+- productive and nonproductive formation;
+- historical and current lineage;
+- established word-family members;
+- spelling and form changes;
+- conventional compounds and word groups;
+- whether a proposed form is established, emerging, creative, opaque, or manufactured.
+
+Word-Smith does not decide which family member belongs in the active room.
+
+##### Relevant Concept Maps
+
+UN-Family, Silence and Emptiness, Moral Compass, Affective, Empathy, Reference, Timespace, Physical Relations, Sarcasm and Implied Meaning, World View, and other standing maps contribute only their owned relationships.
+
+##### Words/Writing
+
+Words/Writing realizes the lawful wording after the concept, SELF standing, grammatical job, and contextual fit are established. It reads the realization back inside the full room.
+
+**CROSS-MAP PARTICIPATION != OWNERSHIP TRANSFER**
+
+#### 3. Concept Before Derivation
+
+A surface construction may reveal that a concept is present without correctly realizing that concept.
+
+Examples:
+
+- **not-knowing** may expose UNKNOWN, UNKNOWING, ignorance, withheld knowledge, or another knowledge relationship;
+- **not-answering** may expose UNANSWERED, refusal, inability, withholding, collective silence, or another response relationship;
+- **not-fairness** may expose UNFAIRNESS, injustice, imbalance, exclusion, grievance, or another moral or relational standing.
+
+The concept cannot be chosen from the surface construction alone.
+
+**SURFACE NOT-X -> READ THE ROOM + SELF -> ACTIVE RELATIONSHIP -> CONCEPTUAL STANDING -> GRAMMATICAL JOB -> WORD-FAMILY REALIZATION**
+
+Not:
+
+**NOT-X -> AUTOMATIC UN-X**
+
+#### 4. Grammatical Job
+
+Before selecting a family member, establish what the occurrence must do grammatically in its sentence and passage.
+
+Possible jobs include:
+
+- name a person, thing, state, event, quality, relationship, or concept;
+- describe a person, thing, state, event, or result;
+- modify how an action occurs;
+- express an action, process, transition, or continuing participation;
+- express a completed or resulting state;
+- locate agency, experiencer, knower, observer, target, or affected participant;
+- preserve a question, answer, fact, property, event, or referent while marking a changed standing;
+- carry comparison, contrast, parallelism, motif, voice, or implication;
+- remain implicit because surrounding context already carries the relationship.
+
+The grammatical job may change while the broad concept remains related.
+
+#### 5. Derivational Family Relationships
+
+##### 5.1 Base or zero-derived form
+
+A base or lexicalized form may serve as noun, adjective, verb, or another category according to English-Law and lexical standing.
+
+Examples of family relationships may include:
+
+- know / unknown;
+- fair / unfair;
+- answer / unanswered;
+- resolve / unresolved;
+- name / unnamed;
+- say / unsaid.
+
+Zero visibility of a suffix does not mean zero grammatical structure.
+
+##### 5.2 -ed and participial result/state forms
+
+An **-ed** or participial form may preserve a base-bearing relation while expressing a result, state, or affected standing.
+
+Examples:
+
+- unanswered question;
+- unresolved issue;
+- unnamed person;
+- unfinished work;
+- unheard sound;
+- unseen event.
+
+Required distinctions:
+
+- UNANSWERED QUESTION != UNANSWERING PERSON
+- RESULT STATE != MANNER
+- PARTICIPIAL FORM != PROOF OF PRIOR DELIBERATE ACTION
+- UNFINISHED != ABANDONED
+- UNRESOLVED != UNKNOWN
+
+##### 5.3 -ing forms
+
+An **-ing** form may participate as:
+
+- progressive verb;
+- participle;
+- gerund or nominalized activity;
+- continuing or characteristic participation;
+- event or process representation.
+
+Examples:
+
+- unknowing participant;
+- an unknowing act;
+- answering;
+- refusing;
+- withholding;
+- continuing.
+
+An **-ing** form does not automatically name an abstract state merely because it can occupy a noun-like position.
+
+- PROCESS != RESULT STATE
+- CHARACTERISTIC PARTICIPATION != MANNER
+- GERUND-LIKE POSITION != ESTABLISHED LEXICAL NOUN
+- CONTINUING ACTION != ABSTRACT QUALITY
+
+##### 5.4 -ly forms
+
+An **-ly** form commonly participates adverbially, but the active function must be established through English-Law and the room. It may modify:
+
+- manner;
+- stance;
+- circumstance;
+- speaker commitment;
+- degree or scope where the lexical form supports it;
+- an adjective or another adverb;
+- a clause or proposition where English permits it.
+
+Examples:
+
+- unknowingly performed the act;
+- unfairly excluded her;
+- quietly withheld the answer;
+- unknowingly carried the information;
+- unexpectedly remained unanswered.
+
+Required distinctions:
+
+- UNKNOWING != UNKNOWINGLY
+- UNFAIR != UNFAIRLY
+- UNKNOWN != UNKNOWINGLY
+- ADVERBIAL MANNER != PARTICIPANT PROPERTY
+- SENTENCE ADVERB != ACTION MANNER BY DEFAULT
+- -LY FORM != AUTOMATIC DESCRIPTION OF INNER STATE
+
+For **unknowingly**, SELF and Knowledge standing must establish whose knowledge is absent, what the person did without that knowledge, and when the absence applied.
+
+For **unfairly**, Moral Compass and the active relationship must support unfair participation; the suffix only supplies the adverbial job.
+
+##### 5.5 -ness forms
+
+A **-ness** form may nominalize a quality or condition where English and the active room support that abstraction.
+
+Examples:
+
+- unfairness;
+- unknownness where that lexical and register standing is genuinely supported;
+- stillness;
+- darkness;
+- quietness.
+
+Required distinctions:
+
+- UNFAIR != UNFAIRNESS
+- UNFAIRNESS != UNFAIRLY
+- ABSTRACT CONDITION != PARTICULAR UNFAIR ACT
+- MORPHOLOGICALLY POSSIBLE -NESS != NATURAL OR ESTABLISHED REALIZATION
+- NOMINALIZATION != NECESSARY EXPLICIT LABEL
+
+A direct established noun may belong where a manufactured **not-X-ness** construction does not.
+
+##### 5.6 Other noun-forming relationships
+
+The room may call for established nouns using **-ity, -tion, -ment, -al, -ure, -ance, -ence**, zero derivation, or another lawful pattern.
+
+Examples may include:
+
+- absence;
+- refusal;
+- ignorance;
+- uncertainty;
+- omission;
+- exclusion;
+- injustice;
+- silence;
+- failure;
+- withdrawal.
+
+Suffix identity does not establish conceptual identity.
+
+##### 5.7 Word pairs and larger constructions
+
+A concept may be realized more lawfully through a word pair or group than through a single derived word.
+
+Examples:
+
+- left unsaid;
+- remained unknown;
+- received no answer;
+- went unanswered;
+- did not know;
+- acted without knowing;
+- treated her unfairly;
+- the unfairness of excluding her;
+- nobody answered;
+- what they refused to answer;
+- what the room left unresolved.
+
+##### 5.8 Implicit realization
+
+Where the surrounding room already establishes the relationship, another explicit family label may repeat or flatten the work.
+
+**CONCEPTUAL PRESENCE != REQUIRED EXPLICIT DERIVATIONAL LABEL**
+
+#### 6. SELF Routing by Family Function
+
+The same family requires different SELF relationships according to the grammatical realization.
+
+##### Unknown
+
+Locate:
+
+- knower;
+- object of knowledge;
+- scope;
+- time;
+- whether another participant knows;
+- whether narrator, viewpoint, listener, or reader knows.
+
+##### Unknowing
+
+Locate:
+
+- participant described as lacking relevant awareness or knowledge;
+- the knowledge that is absent;
+- whether the standing is temporary, characteristic, local, or externally attributed;
+- whether the viewpoint can lawfully assign that property.
+
+##### Unknowingly
+
+Locate:
+
+- actor;
+- action modified;
+- missing knowledge relevant to the action;
+- time of action;
+- whether the narrator or viewpoint can know the actor lacked that knowledge.
+
+##### Unanswered
+
+Locate:
+
+- question, request, call, signal, or response-bearing relationship;
+- expected answerer or response source where established;
+- relevant audience or affected participant;
+- scope and time;
+- whether refusal, inability, ignorance, delay, or cause remains unresolved.
+
+##### Unfair / Unfairness / Unfairly
+
+Locate:
+
+- affected participant or relationship;
+- action, arrangement, distribution, judgment, exclusion, burden, or consequence;
+- evaluator or viewpoint making the fairness judgment;
+- comparison or expectation supporting the judgment;
+- moral, social, cultural, legal, personal, or narrative standing;
+- whether the judgment belongs to narrator, character, speaker, listener, or operator.
+
+**SELF LOCATION != UNIVERSAL TRUTH**
+
+#### 7. Read the Room Routing
+
+For a candidate family realization, Read the Room relates:
+
+- the active concept;
+- surrounding words;
+- required grammatical job;
+- who owns the viewpoint;
+- who knows what;
+- who acts;
+- who is affected;
+- who speaks and who listens;
+- the sentence's attachment and scope;
+- passage continuity;
+- established imagery and motif;
+- world and register fit;
+- character vocabulary;
+- temporal standing;
+- implication;
+- repetition and contrast;
+- whether the concept has already been carried;
+- whether another family member falsely changes agency, intention, knowledge, result, manner, or moral standing.
+
+Changing a suffix may change the room's relationships:
+
+- **unknown** locates absence of knowledge;
+- **unknowing** characterizes a participant or act;
+- **unknowingly** modifies how an action occurred relative to knowledge;
+- **unanswered** characterizes a response-bearing relation;
+- **unfair** characterizes a thing, act, relationship, condition, or result;
+- **unfairness** names the quality or condition;
+- **unfairly** modifies treatment, judgment, distribution, exclusion, or another action.
+
+#### 8. English-Law Correspondence
+
+English-Law examines where relevant:
+
+- lexical category;
+- phrase category;
+- modifier target;
+- predicate structure;
+- argument structure;
+- complementation;
+- attachment;
+- negation scope;
+- tense and aspect;
+- number and agreement;
+- count or mass standing;
+- adjective position;
+- adverb position and scope;
+- participial use;
+- nominalization;
+- comparison;
+- coordination and parallelism;
+- reference and recoverability;
+- whether a word pair or clause is structurally preferable to a derived form.
+
+**GRAMMAR AUTHORIZES STRUCTURE; CONTEXT ESTABLISHES PARTICIPATION**
+
+#### 9. Word-Smith Correspondence
+
+Word-Smith may expose:
+
+- base form;
+- prefix;
+- suffix;
+- ordering of affixes;
+- spelling adjustment;
+- lexical category before and after derivation;
+- productive or restricted formation;
+- lexicalized meaning;
+- conventional collocation;
+- modern-use standing;
+- creative-use standing;
+- historical lineage;
+- family members and false family resemblance;
+- whether a phrase rather than one derived form carries the established English realization.
+
+Examples of related but noninterchangeable shapes:
+
+- know -> unknown / unknowing / unknowingly;
+- fair -> unfair / unfairness / unfairly;
+- answer -> answer / answering / answered / unanswered;
+- resolve -> resolve / resolution / resolved / unresolved;
+- say -> say / saying / said / unsaid;
+- speak -> speak / speaking / spoken / unspoken;
+- name -> name / naming / named / unnamed.
+
+#### 10. Contextual Family, Morphological Family, and Grammatical Family
+
+These families may overlap without becoming identical.
+
+##### Morphological family
+
+Forms related through base, affix, lineage, or formation.
+
+##### Grammatical family
+
+Forms capable of performing related or contrasting structural jobs.
+
+##### Contextual concept family
+
+Occurrences carrying the same or materially related active concepts in their rooms.
+
+##### Narrative or working-voice family
+
+Forms related through recurring character, project, motif, register, or story use.
+
+- MORPHOLOGICAL FAMILY != CONTEXTUAL FAMILY
+- GRAMMATICAL FAMILY != SUBSTITUTION TABLE
+- CONTEXTUAL FAMILY != REQUIRED SHARED MORPHOLOGY
+- SAME CONCEPT MAY CROSS WORD-CLASS BOUNDARIES
+- SAME BASE MAY CARRY DIFFERENT CONCEPTS
+
+#### 11. Application Shapes
+
+These examples demonstrate routing, not mandatory wording.
+
+##### Not-knowing
+
+Possible contextual resolutions include:
+
+- **unknown** when the occurrence names what is not known;
+- **the unknown** when an established nominal use fits the room;
+- **what remained unknown** when a clause preserves the object and time;
+- **unknowing** when a participant or act is characterized by absent knowledge;
+- **unknowingly** when an action occurred without relevant knowledge;
+- **ignorance** when the room supports that noun and its register;
+- implicit carriage when the room already establishes the knowledge boundary.
+
+##### Not-answering
+
+Possible contextual resolutions include:
+
+- **unanswered** when a question, request, call, or signal lacks its answer;
+- **went unanswered** when the construction needs event or result movement;
+- **nobody answered** when agency is general or distributed;
+- **they did not answer** when the participants and negation are the point;
+- **refused to answer** only where refusal is established;
+- **could not answer** only where inability is established;
+- **the silence** or implicit carriage where the response absence is already active;
+- **unanswering** only where English, register, voice, and the intended participant property genuinely support it.
+
+##### Not-fairness
+
+Possible contextual resolutions include:
+
+- **unfairness** when the quality or condition is named;
+- **unfair** when an act, arrangement, result, or condition is described;
+- **unfairly** when an action or treatment is modified;
+- **injustice** when the moral relationship and register support that concept;
+- **imbalance**, **exclusion**, **unequal burden**, or another relationship when FAIRNESS is not the actual active concept;
+- implicit carriage where the room already demonstrates the unfair relation.
+
+#### 12. Parallelism, Repetition, and Shared Structures
+
+Several family members may participate in one higher-order structure while preserving different grammatical jobs.
+
+Examples:
+
+- what remained unknown and what was left unsaid;
+- an unanswered question asked unknowingly;
+- an unfair arrangement enforced unfairly;
+- an unknowing participant carrying an unknown fact;
+- one question unanswered, another unasked.
+
+**SHARED STRUCTURE != SHARED GRAMMATICAL ROLE**
+
+**PARALLEL WORDING != IDENTICAL CONCEPT**
+
+**DISTINCT FAMILY MEMBERS MAY JOIN ONE RELATIONAL WALL WITHOUT COLLAPSING THEIR BASES**
+
+#### 13. Ambiguity and Plural Participation
+
+An occurrence may support more than one related standing:
+
+- an answer may be unknown and a question unanswered;
+- a fact may be unknown to one SELF and known to another;
+- an act may be unfair while performed unknowingly;
+- a person may be unknowing without the relevant fact being universally unknown;
+- an unanswered silence may also imply refusal, but refusal remains unresolved until supported;
+- unfairness may be perceived by one viewpoint while another viewpoint disputes it.
+
+The map preserves plural relationships and lawful ambiguity. It does not force one family member merely because a single word would be shorter.
+
+#### 14. Contextual Shape
+
+Where useful, an occurrence may expose:
+
+- original surface form;
+- base or lexical concept;
+- active contextual concept;
+- SELF location;
+- speaker, listener, actor, experiencer, knower, observer, evaluator, and affected participant;
+- object of knowledge, question, answer, action, property, event, or condition;
+- grammatical job;
+- sentence attachment and scope;
+- morphological family;
+- grammatical family;
+- contextual family;
+- candidate derivations;
+- candidate word pairs or clauses;
+- lexicalized or productive standing;
+- world, culture, register, and voice;
+- time and viewpoint;
+- implication and consequence;
+- ambiguity and plural participation;
+- final realization;
+- read-back result;
+- provenance.
+
+This is a conceptual shape, not a mandatory schema, execution route, filter, checklist, permission gate, or guard.
+
+#### 15. Compact Context Seed
+
+**$DERIVE: ACTIVE CONCEPT + SELF + GRAMMATICAL JOB + WORD-SMITH STANDING + ROOM = LAWFUL DERIVATIONAL OR PHRASAL REALIZATION**
+
+**$LY: -LY MAY REALIZE MANNER, STANCE, DEGREE, OR CLAUSE RELATION ONLY WHERE ENGLISH-LAW AND THE ACTIVE ROOM SUPPORT THAT JOB**
+
+**$NESS: -NESS MAY NAME A QUALITY OR CONDITION ONLY WHERE THE NOMINALIZATION IS LAWFUL, NATURAL, AND CONTEXTUALLY FITTING**
+
+**$PARTICIPLE: -ED AND -ING FORMS PRESERVE THEIR ACTIVE RESULT, PROCESS, CHARACTERISTIC, OR PARTICIPIAL RELATIONSHIPS WITHOUT AUTOMATIC INTERCHANGEABILITY**
+
+**$FAMILYJOB: SHARED BASE != SAME GRAMMATICAL JOB; DERIVATIONAL FAMILY != SUBSTITUTION AUTHORITY**
+
+**$SELFDERIVE: PERSON, VIEWPOINT, KNOWLEDGE, ACTION, AND JUDGMENT STANDING MUST REMAIN SCOPED TO THE ACTIVE SELF**
+
+**$ROOMDERIVE: THE ROOM ESTABLISHES THE CONCEPT; GRAMMAR AND WORD-SMITH SUPPLY LAWFUL FORMS; WORDS/WRITING REALIZES AND READS BACK**
+
+#### 16. Governing Boundary
+
+This map owns no final wording decision, admission decision, execution gate, failure verdict, stopping rule, or universal replacement command. It represents the relationships among active concept, SELF, grammatical job, morphology, derivational family, and contextual realization.
+
+Read the Room establishes the active room. SELF locates perspective and participant standing. English-Law owns grammatical structure. Word-Smith owns formation and lineage evidence. Relevant concept maps contribute their relationships. Words/Writing realizes the lawful expression. The standing methodology governs testing, correction, adaptation, verification, and receipts.
+
+**THE RIGHT FAMILY MEMBER IS THE FORM THAT LAWFULLY PERFORMS THE REQUIRED GRAMMATICAL JOB WHILE PRESERVING THE ACTIVE CONCEPT AND EVERY LOAD-BEARING RELATIONSHIP IN THE ROOM.**
+
+---
 
 ## 10. THINKINGCAP Gate and SELF MAP Integration
 
@@ -856,6 +2825,8 @@ $CTXPATH: CONTEXT_CHANGE MAY CHANGE ACTIVE_PATH WITHOUT CHANGING GOVERNING_METHO
 $STOPTYPE: STOP MUST NAME THE ACTUAL GOVERNING BLOCKER  
 $TRUST: ALLOW_METHODOLOGY_TO_TEST_CORRECT_ADAPT_AND_RECEIPT  
 $EMP: OBSERVE -> SELF_LOCATE -> CONTEXTUALIZE -> RELATE -> TEST -> VERIFY_OWNER -> RECEIPT -> ADMIT_BOUNDED | UNRESOLVED | STOP
+
+$MORAL: MORAL_WORD != FIXED_MORAL_VALUE; MORAL_CONCEPT != AFFECT_VALUE; CONTEXT -> RELATIONSHIPS -> MORAL_PARTICIPATION; NEW_MORAL_RELATIONSHIP -> METHODOLOGY
 
 $STOP: TASK_COMPLETE_OR_AUTHORITY_BLOCKED -> STOP
 
