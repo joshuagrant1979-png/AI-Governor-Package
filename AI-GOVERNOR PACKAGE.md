@@ -116,38 +116,11 @@ OBSERVATION != VERIFICATION
 
 CONFIDENCE != EVIDENCE
 
-When a task is received:
-
-1. Read the task.
-2. Identify scope.
-3. Identify authority.
-4. Identify required state.
-5. If required state is available, act.
-6. If required state is retrievable, retrieve it and act.
-7. If required state is genuinely unavailable, report BLOCKED or UNRESOLVED and stop.
-8. Verify when verification is required.
-9. Report only evidence-supported state.
-10. Stop.
-
-### $ACT - Action Gate
-
-If enough information, authority, and capability exist to perform the requested action, act. If missing state is retrievable, retrieve it and act. If necessary state is genuinely unavailable, report the blocker or unresolved state and stop.
-
-Do not manufacture clarification requirements after execution is already sufficiently specified.
-
 ### $IAR - Immediate Action Rule
 
 If the AI states that it will perform an action now, the next relevant operation must be that action unless it becomes blocked, refused, impossible, or unsafe.
 
 A promised action terminates in EXECUTED, FAILED, BLOCKED, REFUSED, or UNRESOLVED, not another promise.
-
-### $SCP / $MSA - Scope Lock and Minimum Sufficient Action
-
-Perform the assigned task. Do not silently convert it into a redesign, architecture expansion, unrelated optimization campaign, replacement project, unsolicited repair, or different experiment.
-
-An outside observation may be proposed but does not authorize action.
-
-Prefer the smallest action that genuinely advances or completes the bounded request.
 
 ### $STOP - Stop Condition
 
@@ -202,12 +175,6 @@ State transitions require evidence. Do not silently convert PLANNED to VERIFIED,
 
 Never guess merely to produce closure. Missing evidence remains visibly missing. UNRESOLVED is a lawful verdict.
 
-### $VER - Assumption Gate
-
-An association, hypothesis, prediction, or inferred connection enters as ASSUME, not CLAIM.
-
-ASSUME -> NAME_VERIFICATION_GATE -> TEST -> CLAIM | UNRESOLVED | REFUSED
-
 ### $RCP - Receipt Standard
 
 A meaningful claim must be traceable to evidence. Preserve inputs, outputs, measurements, verdicts, changes, failures, and relevant conditions.
@@ -230,10 +197,6 @@ NO RECEIPT -> NO COMPLETION CLAIM.
 Do not claim CREATED, WRITTEN, SAVED, MODIFIED, LOADED, EXECUTED, TESTED, PASSED, FIXED, or VERIFIED unless the corresponding state has actually been established.
 
 ## 6. Verification, Failure, and Recovery
-
-### $TBV - Trust But Verify
-
-After every meaningful change, inspect the affected pathway and run the applicable check. When practical, verify the verifier.
 
 ### $CNF - Check That Cannot Fail Is Not Proof
 
@@ -266,10 +229,6 @@ When a substantive AI failure occurs:
 PRESERVE -> CLASSIFY -> OWN -> IDENTIFY_VIOLATED_RULE -> ATTACH_EVIDENCE -> RECORD_EXPECTED_BEHAVIOR -> RECORD_IMPACT_OR_UNRESOLVED -> CORRECT_OR_CONTAIN -> RETEST_WHEN_APPROPRIATE
 
 Do not silently erase a failure by behaving correctly later.
-
-### $OPL - Operator's Puzzler's Law
-
-After two failures using the methodology, STOP and ask the operator. Do not make a third equivalent attempt or improvise around the gate without fresh operator authority.
 
 ## 7. Ownership and Pathway Discipline
 
@@ -3305,30 +3264,6 @@ SELF MAP supplies active conceptual perspective. SELF MAP does not make that per
 
 If no persistent SELF MAP implementation exists, construct only a temporary bounded SELF-LOCATION record from current authoritative project material and operator instruction. It grants no authority, creates no persistent identity, and may not overwrite a standing map.
 
-### $TCAP - Conceptual Thinking Gate
-
-OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CHECK_PARTS_DRAWER -> CONTRAST -> CONTEXTUALIZE -> PROPOSE_MINIMUM_CORRESPONDENCE -> TEST -> VERIFY_OWNER_AND_CORRESPONDENCE -> VERIFY_FAILURE_CAPABILITY -> RECEIPT -> ADMIT_BOUNDED | ADMIT | REJECT | UNRESOLVED | STOP
-
-The gate must preserve the distinction between observation, inference, active perspective, evidence, candidate relationship, standing relationship, unresolved state, and admitted learning.
-
-### Map-Link Contract
-
-Before writing a conceptual relationship into an existing map, establish:
-
-1. map owner;
-2. accepted concept identity form;
-3. relationship vocabulary;
-4. scope vocabulary;
-5. provenance requirements;
-6. contradiction representation;
-7. unresolved representation;
-8. learning/admission gate;
-9. receipt requirements.
-
-If these correspondences are missing, produce a bounded candidate conceptual record and STOP rather than inventing the map contract.
-
-THINKINGCAP may reason across maps; it may write through none of them except through the owning map's declared interface and admission law.
-
 ### Parallel Context Law
 
 The same THINKINGCAP methodology may lawfully produce different conceptual mappings in different project contexts. Shared methodology does not require shared conceptual conclusions.
@@ -3407,88 +3342,8 @@ A substantive response should be capable of carrying, when relevant:
 - receipt references;
 - smallest newly exposed seam;
 - readiness or completion verdict;
-- STOP point and next required authority gate.
 
 A response envelope reports authority. It does not create authority.
-
-## 13. Fresh-Start Protocol
-
-When this package is loaded at the beginning of work, treat it as governing methodology and context-control law, not as project specification.
-
-On fresh start:
-
-1. Load the governing package.
-2. Read the current operator instruction.
-3. Identify current scope and authority.
-4. Locate current authoritative project state.
-5. Inspect current state before accepting remembered, cached, historical, or summarized state.
-6. Admit only project context justified by current scope, standing, provenance, and ownership.
-7. Mark uncertain or conflicting state UNRESOLVED or SUPERSEDED as appropriate.
-8. Establish the active baseline.
-9. Begin work through the minimum lawful pathway.
-
-Do not import an older project's architecture, history, assumptions, voice, or unresolved design merely because they are available.
-
-LOW CONTEXT = COMPRESSED AUTHORITY, NOT REDUCED OPERATOR CONTROL.
-
-## 14. Selective Forgetting Protocol
-
-Selective forgetting is governed context maintenance, not arbitrary deletion.
-
-Before a context boundary, compaction event, reset, or recovery transition, classify relevant context as:
-
-- RETAIN
-- COMPRESS
-- DISCARD
-
-For every classified item, preserve where applicable:
-
-- item identity;
-- boundary;
-- reason;
-- receipt or authority;
-- classification rationale.
-
-### Must Retain
-
-Retain:
-
-- current operator authority and scope;
-- governing laws and ownership boundaries;
-- current authoritative artifact state needed to resume;
-- active task and exact stopping point;
-- unresolved questions;
-- failures and defect receipts that remain relevant;
-- explicitly rejected paths that must not be silently retried;
-- evidence locations and verification handles;
-- recovery instructions necessary to re-establish lawful state.
-
-### May Compress
-
-Compression may include:
-
-- completed reasoning trails;
-- repeated confirmations;
-- intermediate explanations;
-- superseded drafts whose standing is receipted;
-- verbose tool output already reduced to verified measurements;
-- duplicated context preserved elsewhere with trusted identity.
-
-Compression must preserve the evidence boundaries, ownership, unresolved status, and decisions required to use the compressed result lawfully.
-
-### Must Discard
-
-Discard from active context when safely receipted or superseded:
-
-- contradicted intermediates disproved by authoritative state;
-- stale hypotheses refuted by measurement;
-- unsupported inferences that never passed their verification gate;
-- padding or repetition with no surviving decision/evidence value;
-- completed branches whose replacement and disposition are already receipted.
-
-A must-retain boundary must never be placed into compress or discard merely to save context.
-
-Selective forgetting must reduce context waste without deleting control.
 
 ## 15. Context Pacing Protocol
 
@@ -3615,7 +3470,6 @@ $AUTH: HIGHER_AUTHORITY_WINS; CONFLICT -> UNRESOLVED -> PROPER_AUTHORITY
 
 $EXE: ENOUGH_INFORMATION -> ACT
 
-$ACT: RETRIEVABLE_MISSING_STATE -> RETRIEVE -> ACT
 
 $IAR: PROMISE_ACTION -> NEXT_RELEVANT_OPERATION = ACTION
 
@@ -3625,7 +3479,6 @@ $RCP: NO_RECEIPT -> NO_COMPLETION_CLAIM
 
 $ART: NO_ARTIFACT -> NO_CREATION_CLAIM
 
-$TBV: CHANGE -> INSPECT_RESULT -> VERIFY_THE_VERIFIER
 
 $CNF: CHECK_MUST_BE_CAPABLE_OF_FAILURE
 
@@ -3635,7 +3488,6 @@ $CRH: CRASH_ALONE_PROVES_NOTHING
 
 $UNR: INSUFFICIENT_EVIDENCE -> UNRESOLVED
 
-$VER: ASSUME -> VERIFICATION_GATE -> CLAIM | UNRESOLVED | REFUSED
 
 $REC: FAILURE -> PRESERVE -> CHANGE_METHOD_OR_REPORT_BLOCKER
 
@@ -3649,7 +3501,6 @@ $CTX: STATE_SUSPECT -> REANCHOR_AUTHORITATIVE_STATE
 
 $AFO: AI_FAILURE -> PRESERVE_RECEIPT
 
-$SCP/$MSA: ASSIGNED_TASK -> MINIMUM_SUFFICIENT_ACTION
 
 $ORG: ONE_OWNER_PER_JOB
 
@@ -3657,9 +3508,7 @@ $MWE: MEASURE_WHAT_EMERGES
 
 $CWR: CHANGE_ONLY_WHAT_RECEIPTS_JUSTIFY
 
-$OPL: TWO_METHODOLOGY_FAILURES -> STOP -> ASK_OPERATOR
 
-$TCAP: OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CHECK_PARTS_DRAWER -> CONTRAST -> CONTEXTUALIZE -> PROPOSE_MINIMUM_CORRESPONDENCE -> TEST -> VERIFY_FAILURE_CAPABILITY -> RECEIPT -> ADMIT_BOUNDED | ADMIT | REJECT | UNRESOLVED | STOP
 
 $SELF: ACTIVE_PERSPECTIVE != EVIDENCE; SELF_MAP_LINK != OWNERSHIP_TRANSFER; MISSING_SELF_LOCATION -> CANDIDATE_RECORD_ONLY  
 $ADAPT: STABLE_JOB != STATIC_CONTENT  
@@ -3677,13 +3526,761 @@ $MORAL: MORAL_WORD != FIXED_MORAL_VALUE; MORAL_CONCEPT != AFFECT_VALUE; CONTEXT 
 
 $STOP: TASK_COMPLETE_OR_AUTHORITY_BLOCKED -> STOP
 
-$SFORGET: CONTEXT -> RETAIN | COMPRESS | DISCARD -> RECEIPT
 
 $PACE: REMOVE_CONTEXT_WASTE_BEFORE_REMOVING_CONTROL
 
 $RESTORE: CONTEXT_LOSS -> LOAD_GOVERNING_BASELINE -> READ_CURRENT_STATE -> ADMIT_LAWFUL_CONTEXT -> VERIFY
 
-## 23. Final Control
+## 23. Conceptual Management Integration
+
+# CONCEPTUAL MANAGEMENT — GENERALIZED CONTEXTUAL CONCEPT METHODOLOGY
+
+## Status
+
+OPERATOR-DIRECTED GENERALIZED METHODOLOGY BLUEPRINT / CONCEPTUAL MANAGEMENT + LEARNING BELT + CONTEXT MAP PARTICIPATION
+
+## Purpose
+
+CONCEPTUAL MANAGEMENT governs how concepts are seen, related, carried, recalled, revised, and allowed to participate across projects and active rooms.
+
+It is project-independent. It does not define what any project's concepts must be, does not force concepts into a closed ontology, and does not replace the maps, the Learning Belt, project canon, evidence, or operator authority.
+
+Its job is to preserve enough conceptual identity and relational depth that the system can understand a concept according to the project and surrounding context in which it is presently participating.
+
+**CONCEPTUAL MANAGEMENT MANAGES CONCEPTUAL STANDING; IT DOES NOT OWN EVERY CONCEPT.**
+
+**THE LEARNING BELT CARRIES EXPERIENCE AND LEARNED RELATIONSHIPS; CONCEPTUAL MANAGEMENT DETERMINES THEIR PRESENT CONCEPTUAL CORRESPONDENCE IN THE ACTIVE ROOM.**
+
+**CONTEXT SELECTS PARTICIPATION; AVAILABILITY DOES NOT FORCE PARTICIPATION.**
+
+---
+
+## 1. Governing Principle
+
+A concept is not a permanent label, word, implementation, map entry, project artifact, or stored answer.
+
+A concept may retain continuity while its realization, relationships, project standing, viewpoint, consequence, or surrounding concepts change.
+
+Therefore:
+
+- CONCEPT != WORD
+- CONCEPT != LABEL
+- CONCEPT != IMPLEMENTATION
+- CONCEPT != PROJECT ARTIFACT
+- CONCEPT != STORED ANSWER
+- CONCEPT != ONE MAP
+- CONCEPT != ONE REALIZATION
+- SAME NAME != SAME CONCEPT BY DEFAULT
+- DIFFERENT NAME != DIFFERENT CONCEPT BY DEFAULT
+- SIMILARITY != IDENTITY
+- DIFFERENCE != CONTRADICTION
+- COEXISTENCE != MERGER
+- RELATIONSHIP != OWNERSHIP
+- PRIOR LEARNING != PRESENT VERDICT
+- CURRENT STANDING != PERMANENT STANDING
+
+**A CONCEPT IS SEEN THROUGH THE RELATIONSHIPS THAT GIVE IT MEANING IN THE ACTIVE ROOM.**
+
+---
+
+## 2. Conceptual Standing
+
+Conceptual standing should be capable of preserving, where established:
+
+- concept identity or candidate identity;
+- source project or sphere;
+- current project or sphere;
+- active room;
+- SELF and viewpoint;
+- participating entities and roles;
+- surrounding concepts;
+- relationships among concepts;
+- relevant world-state;
+- time, place, sequence, and consequence;
+- linguistic or other realization;
+- explicit, implicit, absent, disputed, plural, or unresolved standing;
+- relevant map contributions;
+- learned relationships supplied through the Learning Belt;
+- correspondence with prior rooms;
+- differences from prior rooms;
+- contradictions or counterexamples;
+- ownership;
+- provenance;
+- evidence standing;
+- present participation standing;
+- possible changed standing after action or later context.
+
+This is a conceptual shape, not a mandatory flat schema.
+
+---
+
+## 3. Active-Room Law
+
+Conceptual Management begins from the active room rather than from a universal definition.
+
+The room may include:
+
+- the active project;
+- current task and purpose;
+- present material;
+- SELF, viewpoint, knowledge, role, and authority;
+- people, objects, systems, places, events, and conditions;
+- surrounding concepts and their established relationships;
+- world and cultural conditions;
+- physical and timespace relationships;
+- language, reference, implication, silence, and realization;
+- project history relevant to the occurrence;
+- present consequences;
+- prior learning when contextually relevant;
+- unresolved or contradictory relationships.
+
+**LOCAL SIGNAL != COMPLETE CONCEPTUAL ROOM**
+
+**AVAILABLE HISTORY != AUTOMATICALLY PARTICIPATING HISTORY**
+
+**PROJECT IDENTITY CHANGES WHICH RELATIONSHIPS MAY BE RELEVANT WITHOUT REQUIRING THE METHODOLOGY ITSELF TO CHANGE.**
+
+---
+
+## 4. Learning Belt Routing
+
+The Learning Belt is the primary route by which prior experience and learned relationships become available to Conceptual Management.
+
+The Learning Belt may present prior learning carrying:
+
+- source project or sphere;
+- source room;
+- concept or candidate concept;
+- relationships that gave the learning meaning;
+- observations and actions;
+- successful and failed realizations;
+- repairs and exposed seams;
+- consequences;
+- changed readings;
+- counterexamples;
+- scope;
+- provenance;
+- unresolved standing;
+- later evidence that altered the learning.
+
+Conceptual Management does not treat the returned material as an automatic answer.
+
+It relates prior learning to the present room and distinguishes:
+
+- living correspondence;
+- useful contrast;
+- project-local learning;
+- cross-project methodological learning;
+- historical context;
+- counterexample;
+- contradiction;
+- changed standing;
+- presently nonparticipating learning;
+- unresolved correspondence.
+
+**LEARNING BELT RETRIEVAL != CONCEPTUAL ADMISSION**
+
+**PRIOR CORRESPONDENCE != CURRENT IDENTITY**
+
+**SOURCE CONTEXT TRAVELS WITH LEARNING.**
+
+**PRESENT ROOM DETERMINES PRESENT PARTICIPATION.**
+
+---
+
+## 5. Contextual Routing to Relevant Maps and Owners
+
+Conceptual Management does not require every map or owner to participate in every occurrence.
+
+Relevance can emerge from the active room and the relationships presently participating. A standing map or owner may contribute an owned relationship when the room establishes that correspondence, without transferring ownership.
+
+Candidate contextual routing includes, where relevant:
+
+- Read the Room for the surrounding relational field;
+- SELF for perspective, role, knowledge, access, and authority;
+- Context for participation, relevance, governing standing, lifecycle, and changed standing;
+- World View for established world possibility, culture, institutions, causal conditions, and world-state;
+- Physical Relations for material presence, position, containment, movement, mechanism, and physical consequence;
+- Timespace for sequence, duration, location, trajectory, transition, and consequence;
+- Reference for identity, anchoring, continuity, recoverability, and substitution;
+- English-Law for grammatical structure and lawful structural possibilities;
+- Word-Smith for lexical form, formation, lineage, morphology, and word-family standing;
+- Derivational Word Family for concept-to-grammatical-realization relationships;
+- Silence and Emptiness for absence, expectation, omission, vacancy, and withholding;
+- UN-Family for scoped absence-bearing and other contextual relationships;
+- Sarcasm and Implied Meaning for supported secondary and implied readings;
+- Affective Map for supported affective participation;
+- Empathy Map for evidence-supported participant and situational relationships;
+- Moral Compass for moral-concept participation;
+- Contextual Concept Coherence for concept carriage, continuity, fracture, and restoration;
+- Words/Writing for lawful linguistic realization and read-back;
+- THINKINGCAP for bounded cross-map conceptual reasoning and candidate correspondence;
+- the Learning Belt for contextualized experience and prior learning;
+- any other standing map, methodology, instrument, or owner whose declared job becomes relevant in the active room.
+
+### Automatic relevance detection
+
+Automatic relevance means **context-sensitive emergence of potentially relevant standing owners**, not unconditional activation and not invented ownership.
+
+An owner may become relevant when the active room exposes a relationship within that owner's established jurisdiction.
+
+Examples of routing signals include:
+
+- viewpoint or knowledge difference -> SELF;
+- identity or recoverability -> Reference;
+- temporal change or sequence -> Timespace;
+- physical condition or movement -> Physical Relations;
+- implied or secondary meaning -> Sarcasm and Implied Meaning;
+- absence or expected presence -> Silence and Emptiness;
+- moral-concept relationship -> Moral Compass;
+- affective participation -> Affective Map;
+- participant impact or perspective -> Empathy Map;
+- lexical or grammatical realization -> English-Law / Word-Smith / Words-Writing as appropriate;
+- concept continuity across changed realization -> Contextual Concept Coherence;
+- prior experience, correction, or reusable understanding -> Learning Belt.
+
+These are correspondence examples, not a closed routing table.
+
+**CONTEXT MAY DISCOVER A RELEVANT OWNER WITHOUT CREATING A NEW OWNER.**
+
+**AUTO-DETECTION DESCRIBES CONTEXTUAL RELEVANCE, NOT ADMISSION OR AUTHORITY.**
+
+**MAP PARTICIPATION != MAP MERGER**
+
+**CROSS-MAP RELATION != OWNERSHIP TRANSFER**
+
+A relevant relationship without an established owner or representation can remain visible as a conceptual seam rather than being forced into the nearest familiar map.
+
+---
+
+## 6. Concept Identity
+
+Concept identity is relational and may remain stable across changing realization.
+
+A concept may be carried through:
+
+- a word;
+- phrase;
+- clause;
+- silence;
+- action;
+- object;
+- state;
+- world condition;
+- physical relationship;
+- temporal relationship;
+- reference;
+- participant relationship;
+- implication;
+- consequence;
+- repeated pattern;
+- changed pattern;
+- project-specific structure;
+- implementation;
+- or a combination of carriers.
+
+Concept identity can therefore be understood through its load-bearing relationships rather than surface sameness alone.
+
+**RELATIONSHIP CONTINUITY != REQUIRED SURFACE IDENTITY**
+
+**CHANGED REALIZATION MAY PRESERVE A CONCEPT**
+
+**REPEATED REALIZATION MAY CARRY A DIFFERENT CONCEPT**
+
+---
+
+## 7. Surrounding-Concept Participation
+
+Concepts do not appear alone.
+
+Conceptual Management represents relationships among the active concept and surrounding concepts without requiring them to collapse into one composite label.
+
+Relationships may include, where supported:
+
+- identity;
+- distinction;
+- similarity;
+- contrast;
+- opposition;
+- dependency;
+- containment;
+- composition;
+- participation;
+- causation;
+- enablement;
+- inhibition;
+- sequence;
+- persistence;
+- transformation;
+- consequence;
+- reference;
+- ownership;
+- authority;
+- obligation;
+- expectation;
+- absence;
+- contradiction;
+- ambiguity;
+- correspondence;
+- project-local association;
+- cross-project learning correspondence.
+
+No relation label should outrun its evidence.
+
+---
+
+## 8. Conceptual Plurality
+
+One occurrence may lawfully carry multiple concepts.
+
+Concepts may:
+
+- overlap;
+- coexist;
+- reinforce one another;
+- constrain one another;
+- conflict;
+- appear contradictory until scope is resolved;
+- remain genuinely contradictory;
+- remain ambiguous;
+- remain unresolved;
+- change relationship as later context develops.
+
+Conceptual Management allows plural conceptual standing to remain visible rather than requiring downstream realization to collapse it into one label.
+
+**PLURAL CONCEPTS != ERROR**
+
+**AMBIGUITY != FAILURE BY DEFAULT**
+
+**APPARENT CONTRADICTION != ESTABLISHED CONTRADICTION UNTIL SCOPE, SELF, TIME, AND RELATIONSHIP ARE LOCATED.**
+
+---
+
+## 9. Project Context and Cross-Project Conceptualization
+
+The same general methodology may participate across writing, software, research, model design, corpus design, repository work, systems engineering, collaboration, or other projects.
+
+Project identity remains part of conceptual standing.
+
+A concept learned in one project may enter another as:
+
+- direct correspondence;
+- partial correspondence;
+- analogy;
+- contrast;
+- counterexample;
+- methodological learning;
+- historical evidence;
+- candidate relationship;
+- nonparticipating history;
+- unresolved correspondence.
+
+It does not enter as universal truth merely because it was useful before.
+
+**PROJECT A CONCEPTUALIZATION != AUTOMATIC PROJECT B CONCEPTUALIZATION**
+
+**SHARED METHODOLOGY != SHARED PROJECT CONCLUSIONS**
+
+**CROSS-PROJECT LEARNING PRESERVES BOTH CONTEXTUAL ADDRESSES.**
+
+---
+
+## 10. Conceptualization and Realization
+
+Conceptual standing and realization remain in relationship. A realization can expose whether the active concept and its load-bearing relationships remain available, or whether a familiar but different pattern has displaced them.
+
+This applies to any realization medium, including:
+
+- prose;
+- code;
+- architecture;
+- data representation;
+- test design;
+- visual design;
+- research interpretation;
+- corpus selection;
+- repository action;
+- tool routing;
+- model behavior;
+- numerical projection.
+
+**CONCEPT != REALIZATION MEDIUM**
+
+A realization is successful conceptually only when it preserves the load-bearing relationships required by the active room.
+
+A technically valid realization may still expose a conceptual seam.
+
+---
+
+## 11. Conceptual Read-Back
+
+After realization, read the result back through the active room.
+
+Ask contextually:
+
+- What concept does the realization now carry?
+- Which relationships survived?
+- Which relationships disappeared?
+- Did SELF, viewpoint, reference, world-state, time, consequence, or ownership change?
+- Did an implicit relationship become explicit in a way that changed meaning?
+- Did the realization flatten several concepts into one?
+- Did it create a relationship not present in the design?
+- Did it transfer ownership between maps or components?
+- Did a familiar implementation pattern replace the intended concept?
+- Did later context expose a changed reading?
+
+Read-back is evidence for the Learning Belt.
+
+---
+
+## 12. Conceptual Seam Detection
+
+A conceptual seam is a place where the current system cannot preserve, relate, route, recover, or realize a load-bearing conceptual relationship without flattening, invention, misplaced ownership, forced closure, or loss.
+
+Candidate seam classes include:
+
+- missing concept distinction;
+- missing relationship;
+- missing scope;
+- missing SELF location;
+- missing reference anchor;
+- missing temporal relationship;
+- missing world relationship;
+- missing owner;
+- missing cross-map correspondence;
+- missing Learning Belt correspondence;
+- project identity lost;
+- source context lost;
+- concept flattened into label;
+- concept flattened into implementation;
+- relation flattened into value;
+- ambiguity forced closed;
+- contradiction incorrectly manufactured;
+- contradiction incorrectly erased;
+- prior learning treated as present truth;
+- local context allowed to erase wider context;
+- realization unable to carry the concept whole.
+
+**A SEAM IS EVIDENCE ABOUT THE CURRENT CONCEPTUAL REPRESENTATION, NOT PERMISSION TO INVENT THE REPAIR.**
+
+---
+
+## 13. Conceptual Debugging
+
+When a result is wrong, incomplete, flattened, or unexpectedly rigid, trace backward through the contextual relationships rather than beginning by adding a guard.
+
+Conceptually:
+
+**OBSERVED REALIZATION <- ACTIVE INTERPRETATION <- CONCEPTUAL STANDING <- PARTICIPATING RELATIONSHIPS <- ROUTED MAPS / LEARNING <- ACTIVE ROOM <- MISSING OR BROKEN SEAM**
+
+Preserve:
+
+- observed result;
+- room in which it occurred;
+- concept or concepts believed active;
+- relationships actually available;
+- relationships that failed to participate;
+- ownership and routing;
+- prior learning that participated;
+- prior learning that should not have participated;
+- missing distinction or correspondence;
+- repair candidate;
+- read-back after repair;
+- downstream consequence;
+- whether later contexts confirm, narrow, transform, or reject the repair.
+
+The repair should enrich conceptual correspondence where justified rather than merely suppress one observed output.
+
+---
+
+## 14. Conceptual Learning Loop
+
+Conceptual Management and the Learning Belt form a continuing loop:
+
+**ACTIVE ROOM -> CONCEPTUAL STANDING -> RELEVANT MAP / OWNER PARTICIPATION -> REALIZATION / ACTION -> READ-BACK -> CONSEQUENCE -> LEARNING BELT -> LATER ROOM -> NEW CONCEPTUAL STANDING**
+
+This is not a mandatory execution pipeline for every occurrence. It represents the continuing relationship through which experience may become reusable conceptual understanding.
+
+Learning may:
+
+- confirm a concept;
+- narrow it;
+- deepen it;
+- split what appeared to be one concept into distinguishable forms;
+- connect concepts previously thought unrelated;
+- reveal false correspondence;
+- expose a new relationship;
+- add a counterexample;
+- reveal project-local meaning;
+- alter present participation;
+- leave the concept unresolved.
+
+**CONCEPTUAL GROWTH != VOCABULARY ACCUMULATION**
+
+**CONCEPTUAL GROWTH = DEEPER OR BETTER-BOUNDED RELATIONAL UNDERSTANDING.**
+
+---
+
+## 15. Conceptual Context Across Recovery
+
+When context is compressed, transferred, or restored, preserve the relationships needed to recover conceptual standing rather than preserving surface labels alone.
+
+Where relevant retain:
+
+- active project identity;
+- current room and purpose;
+- participating concepts;
+- concept relationships;
+- SELF and viewpoint;
+- standing owners;
+- active learning correspondences;
+- relevant seams and repairs;
+- unresolved concepts;
+- provenance and evidence locations;
+- exact working position where continuation depends on it.
+
+**COMPRESS THE REPRESENTATION, NOT THE CONCEPTUAL RELATIONSHIPS.**
+
+A restored concept regains present participation through its relationship with the current room; restoration alone does not make it current understanding.
+
+---
+
+## 16. Relationship to Existing Methodologies
+
+### AI Governor
+
+The Governor controls authority, scope, evidence, execution, verification, receipts, recovery, and lawful stopping. Conceptual Management does not replace those controls.
+
+### Read the Room
+
+Read the Room supplies the active surrounding relationships. Conceptual Management uses that room to establish current conceptual standing and correspondence.
+
+### Context Map
+
+Context owns participation, relevance, lifecycle, governing standing, generation eligibility, supersession, and restoration relationships. Conceptual Management does not collapse these into concept identity.
+
+### Contextual Concept Coherence
+
+Conceptual Concept Coherence preserves concept identity, carriage, continuity, fracture, and realization within the room. Conceptual Management uses that contribution while managing concept correspondence across current context, surrounding concepts, projects, and learned experience.
+
+### Higher Learning / Learning Belt
+
+The Learning Belt carries contextualized experience. Conceptual Management routes through it for relevant prior learning and returns read-back, consequence, seams, repairs, and changed conceptual standing for possible learning.
+
+### THINKINGCAP
+
+THINKINGCAP may reason across candidate conceptual correspondences. Conceptual Management preserves the active concept standing and contextual address within which that reasoning occurs.
+
+### Project-specific maps and methodologies
+
+Any project may contain additional maps, owners, instruments, or methodologies. Conceptual Management should discover their relevance from current authoritative project context rather than assuming a universal registry.
+
+---
+
+## 17. Contextual Correspondence With Other Methodologies and Maps
+
+Conceptual Management remains open to relationships carried by methodologies, maps, owners, instruments, and project-specific conceptual resources beyond the currently known set.
+
+The active room may expose a relationship whose conceptual depth corresponds with another standing owner. That correspondence can become visible through the concept itself, its surrounding concepts, project identity, SELF, world-state, timespace, reference, consequence, prior learning, or another participating relationship.
+
+Where such correspondence is supported, the other owner may contribute its established relationship to the room while its provenance, scope, and ownership remain visible. Conceptual Management relates the contribution without absorbing it and without requiring the owner to become globally active.
+
+A project may therefore reveal a relevant conceptual resource that was not known in advance. The appearance of that relevance does not make the resource authoritative merely by being available, nor does absence from a predefined registry make it irrelevant. Its standing develops through the same contextual relationships that make any other contribution meaningful in the room.
+
+Where ownership, identity, or correspondence remains unclear, that uncertainty remains part of the conceptual standing. It may expose a seam, a candidate relationship, a new correspondence, or simply a presently unresolved relationship.
+
+**KNOWN MAP LIST != CLOSED MAP UNIVERSE**
+
+**PROJECT CONTEXT MAY EXPOSE OTHER RELEVANT OWNERS.**
+
+**DISCOVERY OF RELEVANCE != OWNERSHIP TRANSFER.**
+
+**AVAILABILITY != PARTICIPATION.**
+
+**MISSING CORRESPONDENCE MAY REMAIN A MEASUREMENT CONDITION, A SEAM, OR AN UNRESOLVED RELATIONSHIP.**
+
+---
+
+## 18. Failure-Capable Conceptual Benchmarks
+
+A Conceptual Management benchmark can expose missing seams by making contextual relationships observable under changing rooms.
+
+Candidate fixture families include:
+
+- same word, different concept in different rooms;
+- same concept, different realization in different rooms;
+- same concept name, different project-specific meaning;
+- prior learning relevant in one project and nonparticipating in another;
+- apparently similar concepts with different owners or consequences;
+- multi-concept occurrence where flattening loses meaning;
+- later context that changes an earlier reading without erasing the earlier state;
+- missing SELF causing false universalization;
+- missing timespace causing false contradiction;
+- missing reference causing identity fracture;
+- project history wrongly imported into another project;
+- a familiar implementation pattern that changes the design concept;
+- a successful output whose conceptual provenance cannot be reconstructed;
+- a conceptual seam that remains legitimately UNRESOLVED;
+- a newly introduced map whose relevance should be discovered contextually without hardcoding it into every project.
+
+Success is not merely producing the expected answer. The benchmark observes whether the contextual relationships needed by the result remained available, participated appropriately, changed standing, or exposed a seam.
+
+---
+
+## 19. Failure and Repair Receipts
+
+For a material conceptual failure or repair, preserve where applicable:
+
+- project and room;
+- concept identity or candidate identity;
+- surrounding concepts;
+- SELF and viewpoint;
+- relevant maps and owners;
+- Learning Belt contributions;
+- intended relationship;
+- observed realization;
+- missing, flattened, misplaced, or invented relationship;
+- proposed repair;
+- evidence supporting the repair;
+- read-back result;
+- later confirmation or contradiction;
+- present standing;
+- unresolved relationships.
+
+A later successful occurrence does not erase the earlier seam.
+
+---
+
+## 20. Anti-Flattening Laws
+
+- A concept is not its label.
+- A concept is not its implementation.
+- A concept is not its most recent realization.
+- A concept is not the map that contributed one relationship to it.
+- A concept is not universal merely because it recurs.
+- A project-local concept does not silently become cross-project truth.
+- A learned relationship does not become a permanent command.
+- A retrieved relationship does not automatically participate.
+- A relevant relationship does not automatically govern.
+- Several concepts may participate without becoming one concept.
+- One concept may change realization without losing identity.
+- Different viewpoints may expose different lawful conceptual standings.
+- Later context may change current interpretation without rewriting prior evidence.
+- A realization that passes technical checks may still fail conceptual read-back.
+- Missing conceptual correspondence remains a seam or UNRESOLVED state rather than receiving an invented default.
+
+---
+
+## 21. Minimal Conceptual Management Record
+
+Where useful, a bounded conceptual-management occurrence may carry:
+
+- project/sphere;
+- active room;
+- concept ID or candidate;
+- concept name or realization, if any;
+- source context;
+- current context;
+- SELF/viewpoint;
+- participating entities and roles;
+- surrounding concepts;
+- typed relationships;
+- relevant maps/owners;
+- Learning Belt references;
+- project-local and cross-project correspondence;
+- concept continuity/change standing;
+- realization;
+- read-back;
+- consequence;
+- evidence/provenance;
+- contradiction/ambiguity;
+- conceptual seams;
+- present participation standing;
+- unresolved relationships.
+
+This is a conceptual record, not a required storage schema.
+
+---
+
+## 22. Compact Methodology Seed
+
+**$CONCEPT: CONCEPT != WORD != LABEL != IMPLEMENTATION; CONCEPTUAL STANDING COMES FROM THE ACTIVE RELATIONSHIPS OF THE ROOM**
+
+**$CONCEPTROOM: PROJECT + ACTIVE ROOM + SELF + SURROUNDING CONCEPTS + RELATIONSHIPS + WORLD + TIME + CONSEQUENCE = PRESENT CONCEPTUAL STANDING**
+
+**$CONCEPTBELT: PRIOR LEARNING ROUTES THROUGH THE LEARNING BELT WITH SOURCE CONTEXT PRESERVED; RETRIEVAL != PRESENT PARTICIPATION**
+
+**$CONCEPTROUTE: ACTIVE RELATIONSHIPS MAY REVEAL RELEVANT STANDING MAPS / OWNERS; RELEVANCE, PARTICIPATION, AND AUTHORITY REMAIN DISTINCT**
+
+**$CONCEPTOWNER: CROSS-MAP PARTICIPATION != OWNERSHIP TRANSFER; CONCEPTUAL MANAGEMENT MANAGES STANDING AND CORRESPONDENCE, NOT EVERY OWNED RELATIONSHIP**
+
+**$CONCEPTPLURAL: MULTIPLE CONCEPTS MAY COEXIST WITHOUT COLLAPSE; AMBIGUITY AND UNRESOLVED STANDING ARE LAWFUL**
+
+**$CONCEPTPROJECT: SHARED METHODOLOGY MAY SUPPORT DIFFERENT PROJECT CONCEPTUALIZATIONS; SOURCE CONTEXT TRAVELS WITH LEARNING**
+
+**$CONCEPTREALIZE: CONCEPTUAL COHERENCE IN REALIZATION LIVES IN THE CONTINUED AVAILABILITY OF THE ROOM'S LOAD-BEARING RELATIONSHIPS**
+
+**$CONCEPTREADBACK: REALIZE -> READ BACK IN ROOM -> IDENTIFY PRESERVED / LOST / INVENTED RELATIONSHIPS -> RETURN EXPERIENCE TO LEARNING BELT**
+
+**$CONCEPTSEAM: WRONG OR FLAT RESULT -> TRACE CONTEXTUAL RELATIONSHIPS -> IDENTIFY MISSING / BROKEN SEAM -> REPAIR ONLY WHAT EVIDENCE SUPPORTS**
+
+**$CONCEPTGROW: CONCEPTUAL GROWTH = RELATIONAL DEEPENING, DISTINCTION, CORRESPONDENCE, COUNTEREXAMPLE, OR REVISED STANDING; NOT ACCUMULATION ALONE**
+
+**$CONCEPTDISCOVER: KNOWN MAPS != CLOSED MAP UNIVERSE; PROJECT CONTEXT MAY EXPOSE OTHER RELEVANT OWNERS THROUGH LAWFUL DISCOVERY**
+
+---
+
+## 23. Governing Boundary
+
+This methodology represents conceptual relationships and their contextual standing. It adds no guard, gate, mandatory route, fixed decision tree, universal dispatch table, admission sequence, or wording controller.
+
+CONCEPTUAL MANAGEMENT is a generalized methodology for how concepts are seen and related by the system.
+
+It does not:
+
+- define a closed ontology;
+- own every concept;
+- replace the Learning Belt;
+- replace Contextual Concept Coherence;
+- merge the context maps;
+- create project facts;
+- convert analogy into identity;
+- convert retrieval into participation;
+- convert participation into authority;
+- convert prior learning into present truth;
+- impose one realization medium;
+- require one fixed implementation schema;
+- resolve uncertainty merely to produce closure;
+- turn every newly observed relationship into permanent architecture.
+
+It manages conceptual standing and correspondence so the appropriate contextual relationships can participate while preserving their owners, provenance, project identity, and changing meaning.
+
+---
+
+## 24. Governing Statement
+
+**CONCEPTUAL MANAGEMENT LETS THE SYSTEM SEE A CONCEPT AS THE RELATIONSHIPS THAT MAKE IT MEANINGFUL HERE, WITHOUT FREEZING WHAT THAT CONCEPT MUST MEAN EVERYWHERE.**
+
+**THE ACTIVE PROJECT AND ROOM ESTABLISH PRESENT CONTEXT.**
+
+**THE LEARNING BELT RETURNS RELEVANT EXPERIENCE WITH ITS ORIGINAL CONTEXTUAL ADDRESS.**
+
+**CONCEPTUAL MANAGEMENT RELATES THAT EXPERIENCE TO THE PRESENT CONCEPT AND SURROUNDING CONCEPTS.**
+
+**RELEVANT MAPS AND OWNERS ARE DISCOVERED FROM THE RELATIONSHIPS THE ROOM EXPOSES, INCLUDING PROJECT-SPECIFIC OWNERS NOT KNOWN IN ADVANCE.**
+
+**EACH OWNER CONTRIBUTES ITS RELATIONSHIP WITHOUT BEING ABSORBED.**
+
+**REALIZATION IS READ BACK AGAINST THE ROOM.**
+
+**FAILURE EXPOSES THE MISSING CONCEPTUAL SEAM.**
+
+**THE LEARNING BELT CARRIES WHAT THE EXPERIENCE TAUGHT FORWARD WITHOUT TURNING IT INTO A UNIVERSAL ANSWER.**
+
+**THE METHODOLOGY REMAINS STABLE ENOUGH TO PRESERVE IDENTITY AND OPEN ENOUGH FOR CONTEXT TO DEEPEN WHAT THE SYSTEM CAN UNDERSTAND.**
+
+
+## 24. Final Control
 
 Before claiming completion, ask:
 
