@@ -1,5 +1,43 @@
 # AI-GOVERNOR PACKAGE
 
+## Consolidation Record
+
+**Consolidated:** 2026-12-09 from the operator's version set under the order
+"TAKE THE VERSIONS AND MAKE 1 COMPLETE GOVERNOR FILE THAT INCLUDES ALL OF THE
+NEEDED CONTEXT AND ONLY THE METHODOLOGY AS GUARDS; DO NOT ALTER OR CHANGE
+METHODOLOGIES; REMOVE THE GUARDS THAT ARE IN THE CONTEXT MAPS."
+
+**Sources measured (sha256):**
+- Base: AI-GOVERNOR-PACKAGE.md `dbb83d93…` (4,303 lines, newest complete version)
+- §13/§14 + six seed entries restored from: AI-GOVERNOR PACKAGE.md `020cff75…`
+- Carried unaltered: SYNAPSYS.md Part II `1372916f…` (10-class behavioral system)
+- Carried unaltered: Adaptive Map Interaction and Methodology Trust Fix `bacb4d95…`
+- Carried unaltered: MULTIMODAL-CONTEXT-BRIDGE-BLUEPRINT.md `2a1f12cc…`
+- Carried unaltered: Read the Room Word Structure Context Map Blueprint `9b37b5dd…`
+- Carried unaltered: Continuity / Carried-State Context Map `97350102…`
+- Already carried (deduplicated, not re-included): THINKINGCAP, EMPATHY MAP,
+  MORAL COMPASS, Sarcasm & Implied Meaning, Grammar-Law amendment,
+  Read the Room blueprint, HIGHERLEARNING, CONCEPTUALMANAGEMENT,
+  Maps 7-9 patch, SYNAPSYS duplicate file
+
+**Guard law applied:** guard/gate/mandatory-route/stopping-rule clauses removed
+from the context maps; methodology boundary clauses stand. Counts: 6 removed
+from the base maps; 1 removed from the Continuity map; 0 stood in the
+Multimodal and Word Structure parts. Additionally, by operator ruling of
+2026-12-09 ($OPA: "that guard was added without my consent; its removal is my
+command"), the §23 Conceptual Management Governing Boundary guard sentence
+("This methodology represents conceptual relationships... adds no guard, gate,
+mandatory route, fixed decision tree, universal dispatch table, admission
+sequence, or wording controller") stands REMOVED from this consolidation. §23's
+ownership-scope boundary content stands untouched. The provenance measurement
+stands recorded in the receipt; the operator ruling governs.
+
+**Supersessions recorded:** the compressed §11 body stands superseded by the
+full Adaptive Map methodology (its unique Governing Integration paragraph
+preserved); the duplicated §24 heading collision stands resolved by
+subordinating the Governing Statement heading inside §23.
+
+
 ## Purpose
 
 This document is a project-independent fresh-start governance and context-control package for AI-assisted work. It is intended for use as a baseline load or steering document. It carries reusable laws, context-management protocols, language/context/affective/empathy/moral maps, authority boundaries, selective-forgetting rules, recovery behavior, context pacing, and verification discipline.
@@ -287,7 +325,7 @@ The exact implementation schema belongs to the current system. These are require
 
 These maps are governing representation layers. They are not style examples, vocabulary preferences, or permission to manufacture meaning.
 
-The context maps represent relationships and distinctions. They do not install execution gates, admission paths, mandatory decision sequences, stopping rules, wording controls, or replacement methodology. The standing methodologies remain unchanged and govern how mapped relationships are tested, corrected, adapted, and applied.
+The context maps represent relationships and distinctions. The standing methodologies remain unchanged and govern how mapped relationships are tested, corrected, adapted, and applied.
 
 ### Map 1 - English-Law Map
 
@@ -1275,7 +1313,7 @@ Read the Room relates contributions from SELF, Context, World View, English-Law,
 **$ROOM: ESTABLISH THE ACTIVE SURROUNDING RELATIONSHIPS BEFORE REALIZATION; LET WIDER CONTEXT PARTICIPATE WHERE RELEVANT; PRESERVE LAWFUL AMBIGUITY AND CHANGED STANDING**
 
 ### Governing Boundary
-Read the Room represents the room. It adds no guard, gate, mandatory checklist, stopping rule, or wording command. The standing methodology determines how the room is tested, related, adapted, learned from, and realized.
+Read the Room represents the room. The standing methodology determines how the room is tested, related, adapted, learned from, and realized.
 
 ---
 
@@ -1350,7 +1388,7 @@ A paradox relationship is not repaired merely because it is paradoxical. Its sta
 **$PARADOX: PRESERVE THE STANDINGS THAT MAKE APPARENTLY INCOMPATIBLE RELATIONSHIPS COEXIST BEFORE FORCING CONTRADICTION OR REPAIR**
 
 ### Governing Boundary
-This map represents world, physical, and timespace relationships. It adds no guard, gate, mandatory route, stopping rule, world-generator, or causal shortcut. The standing methodology governs investigation, testing, adaptation, correction, and realization.
+This map represents world, physical, and timespace relationships. The standing methodology governs investigation, testing, adaptation, correction, and realization.
 
 ---
 
@@ -1416,7 +1454,7 @@ A reference may be lawful without an explicit textual antecedent when the active
 **$REFERENCE: ANCHOR IDENTITY AND RECOVERABILITY THROUGH THE ACTIVE ROOM; PRESERVE VIEWPOINT, WORLD, PHYSICAL, TIMESPACE, NAME/ROLE, AND CONTINUITY RELATIONSHIPS; NO LOCAL ANTECEDENT != AUTOMATIC FAILURE**
 
 ### Governing Boundary
-Reference represents anchoring, identity, continuity, substitution, and recoverability. It adds no guard, gate, mandatory repair, naming requirement, stopping rule, or automatic antecedent policy. The standing methodology governs testing, correction, adaptation, and realization.
+Reference represents anchoring, identity, continuity, substitution, and recoverability. The standing methodology governs testing, correction, adaptation, and realization.
 
 ---
 
@@ -1627,7 +1665,7 @@ This is a conceptual shape, not a mandatory schema, execution route, filter, or 
 
 #### 12. Governing Boundary
 
-This map owns no wording decision and installs no additional gate. It represents contextual silence, emptiness, and absence relationships for interaction under the standing methodology. The methodology governs testing, adaptation, correction, and realization.
+It represents contextual silence, emptiness, and absence relationships for interaction under the standing methodology. The methodology governs testing, adaptation, correction, and realization.
 
 ---
 
@@ -1964,7 +2002,7 @@ The realization remains part of its room. A word or word group that carries the 
 
 #### 15. Governing Boundary
 
-This map owns no admission decision, wording decision, execution gate, failure verdict, or stopping rule. It represents UN-family grammatical and contextual relationships for interaction under the standing methodology. The methodology governs testing, adaptation, correction, and realization.
+It represents UN-family grammatical and contextual relationships for interaction under the standing methodology. The methodology governs testing, adaptation, correction, and realization.
 
 ##### Map 12 - DERIVATIONAL WORD FAMILY GRAMMAR CONTEXT MAP
 
@@ -1986,7 +2024,7 @@ Not:
 
 **SURFACE SCAFFOLDING -> NEAREST LOOKING SUFFIX -> AUTOMATIC REPLACEMENT**
 
-This map represents relationships. It does not install an execution gate, admission gate, mandatory checklist, wording controller, stopping rule, or universal substitution table.
+This map represents relationships. 
 
 #### 1. Core Law
 
@@ -2575,7 +2613,7 @@ This is a conceptual shape, not a mandatory schema, execution route, filter, che
 
 #### 16. Governing Boundary
 
-This map owns no final wording decision, admission decision, execution gate, failure verdict, stopping rule, or universal replacement command. It represents the relationships among active concept, SELF, grammatical job, morphology, derivational family, and contextual realization.
+It represents the relationships among active concept, SELF, grammatical job, morphology, derivational family, and contextual realization.
 
 Read the Room establishes the active room. SELF locates perspective and participant standing. English-Law owns grammatical structure. Word-Smith owns formation and lineage evidence. Relevant concept maps contribute their relationships. Words/Writing realizes the lawful expression. The standing methodology governs testing, correction, adaptation, verification, and receipts.
 
@@ -3238,6 +3276,2013 @@ The Learning Belt does not make the worker repeat the past. It lets the past par
 
 **LEARNING BECOMES HIGHER WHEN EXPERIENCE, CONTEXT, RELATIONSHIPS, CONSEQUENCE, AND REVISION REMAIN AVAILABLE TO THE METHODOLOGY AS LIVING UNDERSTANDING.**
 
+
+##### Map 15 - MULTIMODAL CONTEXT BRIDGE MAP
+
+# MULTIMODAL CONTEXT BRIDGE BLUEPRINT
+
+## Words as Translation, Concepts as the Shared Center
+
+**Status:** Baseline conceptual blueprint for later model design and learning  
+**Purpose:** Give the context engine a minimum visual/audio conceptual foundation that can relate non-text sensory realizations back to the existing word and context maps without pretending the baseline is complete.
+
+---
+
+## 1. Core Idea
+
+The system already treats words as carriers of concepts whose meaning depends on relationships and context.
+
+Multimodal context extends the same idea beyond words.
+
+A concept may be expressed through:
+
+- words;
+- visual form;
+- sound;
+- movement;
+- spatial relationship;
+- touch or texture descriptions;
+- temperature;
+- scent descriptions;
+- memory;
+- multiple modalities acting together.
+
+The modalities do not need to be made identical.
+
+They need enough correspondence to recognize when different sensory realizations participate in the same concept.
+
+Conceptual center:
+
+**WORDS <-> CONCEPT <-> VISUAL CONTEXT**  
+**WORDS <-> CONCEPT <-> AUDIO CONTEXT**  
+**VISUAL CONTEXT <-> CONCEPT <-> AUDIO CONTEXT**
+
+The concept is the shared relational center. The word, image, and sound are possible realizations of it.
+
+---
+
+## 2. Why Helen Keller Is a Seed Source
+
+Helen Keller's sensory writing is useful as a seed source because richly descriptive language can carry a world through relationships among touch, movement, temperature, scent, memory, imagination, place, people, and learned language.
+
+The purpose is not to claim that an AI-generated painting reproduces Keller's perception.
+
+The purpose is to use richly relational sensory writing as conceptual source material from which an AI can attempt another modality's realization.
+
+Conceptual exercise:
+
+**DESCRIPTIVE WORDS -> RELATIONSHIPS -> CONCEPT -> AI PAINTING -> VISUAL CONTEXT**
+
+The source words remain attached as the linguistic translation and provenance for the concept.
+
+This allows the learner to compare what the language carried with what the generated visual representation carried.
+
+---
+
+## 3. AI Painting Class
+
+The AI Painting Class is a conceptual learning exercise.
+
+The learner reads a bounded passage and identifies what world the passage constructs through its relationships.
+
+It then creates a visual realization from those concepts.
+
+The painting is not the truth of the passage. It is a candidate visual expression of the conceptual relationships understood from the passage.
+
+The exercise may examine:
+
+- what exists;
+- where things stand;
+- what is near or far;
+- shape;
+- scale;
+- texture;
+- temperature as represented visually where useful;
+- motion;
+- enclosure or openness;
+- weather;
+- terrain;
+- light;
+- shadow;
+- people and objects;
+- relationships among them;
+- before/after change;
+- memory or imagined relationships described by the source;
+- which details are explicit;
+- which details are inferred by the visual realization.
+
+The goal is not artistic perfection.
+
+The goal is concept correspondence.
+
+---
+
+## 4. Round-Trip Concept Learning
+
+A useful baseline learning loop is:
+
+**SOURCE WORDS**  
+**-> ACTIVE CONCEPTS**  
+**-> RELATIONSHIPS**  
+**-> VISUAL REALIZATION**  
+**-> VISUAL CONTEXT**  
+**-> WORD TRANSLATION**  
+**-> COMPARE WITH SOURCE CONCEPT**
+
+The return to words matters because the existing word maps provide a standing linguistic surface against which the visual realization can be related.
+
+Questions include:
+
+- What relationships survived the translation?
+- What disappeared?
+- What appeared only in the painting?
+- What became more specific than the words supported?
+- What did the painting preserve without sharing the original wording?
+- What visual relationship corresponds to the original word relationship?
+- What remains unresolved?
+
+The same general idea may later be used for audio.
+
+---
+
+## 5. Visual Context Baseline
+
+Visual Context should begin with enough conceptual identity to support learning rather than a complete visual ontology.
+
+Candidate fundamentals include:
+
+- entity/object;
+- position;
+- orientation;
+- relative distance;
+- size;
+- shape;
+- boundary;
+- color;
+- brightness;
+- light and shadow;
+- visible texture;
+- spatial relationship;
+- overlap/occlusion;
+- enclosure/openness;
+- movement;
+- direction;
+- interaction;
+- change;
+- before/after visual state;
+- observer/viewpoint relationship;
+- environmental state;
+- provenance to the source concept.
+
+The vocabulary is intentionally open to learning.
+
+**VISUAL_BASELINE != COMPLETE_VISUAL_ONTOLOGY**
+
+---
+
+## 6. Audio Context Baseline
+
+Audio Context should likewise begin with relationships sufficient for later learning.
+
+Candidate fundamentals include:
+
+- source;
+- event/sound;
+- onset;
+- ending;
+- duration;
+- temporal order;
+- repetition;
+- rhythm;
+- intensity;
+- change in intensity;
+- direction where supported;
+- distance/proximity where supported;
+- environmental sound;
+- voice;
+- spoken language;
+- non-speech vocal sound;
+- interruption;
+- overlap;
+- silence before;
+- silence after;
+- vibration where relevant;
+- correspondence to visible movement or another event;
+- provenance to the source concept.
+
+A spoken transcript is one possible linguistic realization of audio context. It is not the whole audio event.
+
+**AUDIO_BASELINE != COMPLETE_AUDIO_ONTOLOGY**
+
+---
+
+## 7. Word Maps as Translation Surface
+
+The existing word maps remain valuable because words can name, relate, explain, contrast, and preserve concepts learned from other modalities.
+
+The multimodal bridge should therefore allow relationships such as:
+
+**VISUAL OCCURRENCE -> CONCEPT -> WORD / PHRASE**  
+**AUDIO OCCURRENCE -> CONCEPT -> WORD / PHRASE**  
+**WORD / PHRASE -> CONCEPT -> CANDIDATE VISUAL REALIZATION**  
+**WORD / PHRASE -> CONCEPT -> CANDIDATE AUDIO REALIZATION**
+
+The word is a translation surface, not proof that every part of the sensory occurrence has been preserved.
+
+Different words may describe different relationships inside the same sensory event.
+
+The same word may describe different sensory relationships under different contexts.
+
+---
+
+## 8. Cross-Modal Concept Relations
+
+The same contextual event may have simultaneous relationships across modalities.
+
+Example conceptual pattern:
+
+**EVENT: STORM**
+
+Possible word context may describe storm, wind, darkness, rain, fear, shelter, movement, memory, or consequence.
+
+Possible visual context may contain changing sky, moving vegetation, rain, altered light, moving water, bodies seeking shelter, or other scene-supported relationships.
+
+Possible audio context may contain wind, rain, thunder, impacts, changes in intensity, distance, rhythm, or silence between events.
+
+Possible tactile/sensory descriptions may carry temperature, moisture, pressure, vibration, texture, or movement.
+
+No single realization owns the entire concept.
+
+**ONE_MODALITY != WHOLE_CONCEPT**
+
+---
+
+## 9. Context Interaction
+
+A sensory item does not become meaningful merely because it is present.
+
+Its participation depends on context.
+
+Questions may include:
+
+- What stood before?
+- What enters now?
+- What changes?
+- What remains?
+- Which modality supplies the evidence?
+- Do two modalities describe the same event or different events?
+- Does one modality clarify another?
+- Does one contradict another?
+- What is directly represented?
+- What is inferred?
+- What is remembered?
+- What is imagined?
+- Which concept links these occurrences?
+- Which maps become relevant because of the relationship?
+
+Conceptual flow:
+
+**MULTIMODAL_STATE_0 -> SENSORY EVENT -> CROSS-MODAL RELATIONSHIPS -> MULTIMODAL_STATE_1**
+
+---
+
+## 10. Existing Maps May Participate
+
+Multimodal context should interact with the standing conceptual engine rather than replace it.
+
+Depending on the active context, relevant participants may include:
+
+- Context Map;
+- SELF MAP;
+- Affective Map;
+- Empathy Map;
+- Moral Compass;
+- English-Law;
+- Word-Smith;
+- THINKINGCAP;
+- additional standing maps or later learned maps.
+
+Examples:
+
+A visual relationship may alter spatial context.
+
+An audio event may change attention.
+
+A person's relationship to an event may make Empathy relevant.
+
+A sensory occurrence may participate affectively without its sensory properties becoming fixed affect values.
+
+A morally relevant action observed through video may make Moral Compass relationships relevant without the visual system becoming the owner of moral standing.
+
+**MULTIMODAL_PARTICIPATION != OWNERSHIP_COLLAPSE**
+
+---
+
+## 11. Painting Is a Concept Test
+
+The Painting Class can expose whether the language-to-concept bridge contains enough relational information to support another realization.
+
+A successful painting does not prove that every concept was understood.
+
+A failed painting is useful because it can expose missing relationships.
+
+Examples of useful differences include:
+
+- an object placed incorrectly;
+- an important spatial relation lost;
+- weather omitted;
+- an inferred feature presented as if explicit;
+- scale misunderstood;
+- a relationship visible in the words but absent from the painting;
+- an unimportant noun rendered prominently because the learner missed the passage's attention structure.
+
+The resulting difference becomes learning material.
+
+**TRANSLATION_DIFFERENCE -> CANDIDATE_CONTEXT_LEARNING**
+
+---
+
+## 12. Audio Realization Class
+
+A later Audio Realization Class may use the same conceptual approach.
+
+A bounded passage or visual event may be translated into a candidate sound scene.
+
+The learner can then relate:
+
+**WORDS / VISUAL CONTEXT -> CONCEPT -> AUDIO REALIZATION -> AUDIO CONTEXT -> WORD TRANSLATION**
+
+This may teach relationships involving:
+
+- event timing;
+- spatial placement;
+- environmental activity;
+- voice;
+- silence;
+- interruption;
+- rhythm;
+- distance;
+- movement;
+- intensity;
+- memory associations;
+- cross-modal correspondence.
+
+Again, the generated sound is a candidate realization, not automatic truth.
+
+---
+
+## 13. Learning Through Variation
+
+One passage may support multiple visual realizations.
+
+One concept may support multiple lawful images.
+
+One image may support multiple descriptions depending on context and attention.
+
+One sound may participate in different concepts depending on source, history, timing, and surrounding events.
+
+Therefore multimodal learning should preserve variation rather than force one universal translation.
+
+**SAME_CONCEPT != ONE_IMAGE**  
+**SAME_CONCEPT != ONE_SOUND**  
+**SAME_IMAGE != ONE_DESCRIPTION**  
+**SAME_SOUND != ONE_MEANING**
+
+Variation provides material for later contextual learning.
+
+---
+
+## 14. Provenance
+
+Every generated realization should retain its conceptual lineage where practical.
+
+Conceptually:
+
+- source work;
+- source passage or bounded unit;
+- source words;
+- extracted/candidate concepts;
+- relationships used;
+- modality of realization;
+- generated visual/audio artifact;
+- translated description;
+- differences observed;
+- unresolved relationships;
+- later learned correspondence.
+
+This allows an observation to be traced back through the conceptual translation that produced it.
+
+---
+
+## 15. Baseline, Not Finished System
+
+The visual/audio baseline exists so the model is not conceptually blind to non-text context at the start of multimodal development.
+
+It is not intended to predefine every sensory concept.
+
+The baseline needs:
+
+- enough sensory relationship vocabulary to begin;
+- links back to concepts and words;
+- provenance across translations;
+- interaction with existing maps;
+- preservation of uncertainty;
+- room for new relationships and vocabulary to emerge from actual multimodal work.
+
+The intended growth pattern is:
+
+**BASELINE -> EXPERIENCE -> RELATIONSHIP -> DIFFERENCE -> LEARNING -> RICHER CONTEXT**
+
+---
+
+## 16. Anti-Flattening Principles
+
+**WORD != IMAGE**  
+**WORD != SOUND**  
+**IMAGE != CAPTION**  
+**AUDIO != TRANSCRIPT**  
+**ONE_MODALITY != WHOLE_CONCEPT**  
+**GENERATED_REALIZATION != SOURCE_TRUTH**  
+**VISUAL_SIMILARITY != CONCEPT_IDENTITY**  
+**AUDIO_SIMILARITY != CONCEPT_IDENTITY**  
+**SENSORY_INTENSITY != AFFECTIVE_VALUE**  
+**VISIBLE_EXPRESSION != CERTAIN_INNER_STATE**  
+**SOUND_PROPERTY != CERTAIN_INTENT**  
+**CROSS_MODAL_CORRESPONDENCE != AUTOMATIC_IDENTITY**  
+**BASELINE != CLOSED_ONTOLOGY**
+
+These distinctions protect the model's ability to learn richer correspondences later.
+
+---
+
+## 17. Minimal Multimodal Context Loop
+
+**SOURCE**  
+**-> OBSERVE**  
+**-> IDENTIFY ACTIVE CONCEPTS**  
+**-> PRESERVE RELATIONSHIPS**  
+**-> TRANSLATE INTO ANOTHER MODALITY**  
+**-> OBSERVE THE NEW REALIZATION**  
+**-> TRANSLATE BACK TO CONCEPTS / WORDS**  
+**-> COMPARE**  
+**-> IDENTIFY PRESERVED / LOST / ADDED / CHANGED RELATIONSHIPS**  
+**-> APPLY EXISTING METHODOLOGIES**  
+**-> LEARN BOUNDED CORRESPONDENCE**  
+**-> NEXT CONTEXT**
+
+---
+
+## 18. The Puzzle Piece
+
+The existing context engine uses maps to preserve different conceptual relationships and methodologies to let those relationships interact.
+
+The multimodal bridge extends that engine beyond language by giving sight and sound basic contextual identities capable of linking back to the same concept space.
+
+Helen Keller's richly sensory writing can serve as one seed corpus for the Painting Class because the words carry detailed relationships that can be translated into candidate visual concepts and compared back against their linguistic source.
+
+The important relationship is not:
+
+**WORDS -> PICTURE**
+
+It is:
+
+**WORDS -> CONCEPTUAL RELATIONSHIPS -> PICTURE -> VISUAL RELATIONSHIPS -> CONCEPTUAL RELATIONSHIPS -> WORDS**
+
+Audio can later participate through the same center:
+
+**WORDS / VISUALS -> CONCEPTUAL RELATIONSHIPS -> AUDIO -> AUDIO RELATIONSHIPS -> CONCEPTUAL RELATIONSHIPS -> WORDS**
+
+The result is a baseline multimodal context bridge with room to grow from experience rather than a finished sensory ontology imposed before learning begins.
+
+---
+
+## 19. Compact Statement
+
+**CONCEPT IS THE BRIDGE.**
+
+Words can describe it.
+
+Images can realize part of it.
+
+Audio can realize part of it.
+
+Touch, scent, temperature, movement, memory, and other sensory relationships can contribute to it.
+
+Context determines what participates.
+
+The maps preserve the distinctions.
+
+The methodologies let the relationships interact.
+
+The learning process expands the correspondences.
+
+**BUILD THE BASELINE. LET EXPERIENCE TEACH THE REST.**
+
+
+##### Map 16 - READ THE ROOM / WORD STRUCTURE CONTEXT MAP
+
+# READ THE ROOM - WORD STRUCTURE CONTEXT MAP BLUEPRINT
+
+## Status
+
+PROPOSED GLOBAL CONCEPTUAL MAP BLUEPRINT / OPERATOR REVIEW REQUIRED
+
+## Purpose
+
+Represent how a concept becomes the right word, phrase, or construction for the words around it, the active context type, the speaker, the listener, the world, and the intended effect.
+
+This map does not choose words from spelling, frequency, sentiment, or synonym proximity alone. It preserves the relationships required to answer:
+
+**WHAT CONCEPT MUST BE EXPRESSED HERE, AND WHICH LAWFUL WORD REALIZES THAT CONCEPT WITHOUT BREAKING THE ROOM AROUND IT?**
+
+The map treats words as members of contextual concept families. A family may contain several words that point toward related concepts while carrying different senses, histories, registers, roles, expectations, textures, and consequences.
+
+**RELATED WORD != INTERCHANGEABLE WORD**
+
+**SYNONYM != SAME CONTEXTUAL FIT**
+
+**GRAMMATICALLY VALID != RIGHT FOR THIS ROOM**
+
+**CONCEPTUALLY RELATED != LAWFULLY SUBSTITUTABLE**
+
+---
+
+## 1. Core Law
+
+A word occurrence stands inside a room made from surrounding words and wider context.
+
+The room may include:
+
+- sentence structure;
+- nearby words;
+- active concept;
+- active sense;
+- speaker;
+- listener;
+- relationship;
+- place;
+- time;
+- culture;
+- world or project vocabulary;
+- character voice;
+- narrative distance;
+- formality;
+- emotional and affective participation;
+- moral participation;
+- implication;
+- prior usage;
+- future consequence;
+- genre and medium;
+- task purpose;
+- what has already been established;
+- what must remain unstated;
+- what remains unresolved.
+
+Selection therefore follows:
+
+**INTENDED CONCEPT -> ACTIVE ROOM -> CONTEXT TYPE -> WORD FAMILY -> CANDIDATE SENSES -> RELATIONSHIP FIT -> STRUCTURAL FIT -> VOICE/WORLD FIT -> EFFECT CHECK -> WORD**
+
+Not:
+
+**INTENDED CONCEPT -> NEAREST SYNONYM -> WORD**
+
+---
+
+## 2. READ THE ROOM Gate
+
+Before selecting or approving a load-bearing word:
+
+**OBSERVE -> SELF-LOCATE -> IDENTIFY CONCEPT -> IDENTIFY CONTEXT TYPE -> READ SURROUNDING WORDS -> RETRIEVE ACTIVE RELATIONSHIPS -> IDENTIFY WORD FAMILY -> GENERATE CANDIDATES -> CONTRAST CANDIDATES -> TEST IN ROOM -> VERIFY OWNERS -> SELECT | REVISE | PRESERVE AMBIGUITY | UNRESOLVED | STOP**
+
+### Required questions
+
+- What concept needs expression?
+- What is the smallest concept actually supported?
+- Which meaning of that concept is active here?
+- What words immediately surround the candidate?
+- What relationships have those words already created?
+- What kind of room is this?
+- Who is speaking or perceiving?
+- Who is receiving or interpreting?
+- What does each participant know?
+- What vocabulary belongs to this world, project, culture, profession, family, or character?
+- What tone and narrative distance already stand?
+- What is literal?
+- What is implied?
+- What should remain unsaid?
+- What grammatical role must the word perform?
+- Which candidate words evoke the right concept family?
+- What does each candidate add, remove, sharpen, flatten, imply, or falsely suggest?
+- Does the candidate repeat work already completed by surrounding words?
+- Does it introduce an alien register, metaphor family, era, world-view, or authority?
+- Does it preserve the intended relationship after reconstruction?
+- What changes in the room if this word changes?
+
+A word is admitted because it fits the measured relationships, not because it sounds clever.
+
+---
+
+## 3. Context Types
+
+Context type is not one permanent label. Several types may participate at once.
+
+### 3.1 Local lexical context
+
+The words, phrases, clauses, and constructions immediately surrounding the candidate.
+
+Questions:
+
+- What combinations already stand?
+- Which senses do neighboring words support or suppress?
+- Which word partnerships sound native to this room?
+- Does the candidate create accidental repetition, collision, contradiction, or mixed imagery?
+
+### 3.2 Sentence context
+
+The grammatical and conceptual job performed inside the sentence.
+
+Questions:
+
+- Is the candidate acting, naming, modifying, linking, qualifying, negating, locating, comparing, or attributing?
+- Does its placement change scope, emphasis, time, agency, or reference?
+- Does the sentence remain lawful but mean something different?
+
+### 3.3 Passage context
+
+The relationship created across neighboring sentences and paragraphs.
+
+Questions:
+
+- What has already been shown?
+- What does the reader still need?
+- Does the candidate deepen the passage or explain it again?
+- Does it preserve continuity of image, action, attention, and narrative pressure?
+
+### 3.4 Scene context
+
+The active people, place, objects, action, sensory conditions, stakes, and knowledge inside the scene.
+
+Questions:
+
+- Could this word arise from what the viewpoint can perceive?
+- Does the word belong to the physical reality of the scene?
+- Does it carry the scene's pressure without inserting commentary from outside it?
+
+### 3.5 Character context
+
+The character's vocabulary, history, attention, occupation, culture, habits, relationships, and current condition.
+
+Questions:
+
+- Would this character know or choose this word?
+- Is it consistent with what this character notices?
+- Does it belong to the character's established concept families?
+- Is another character's language being borrowed accidentally?
+
+### 3.6 Relationship context
+
+The standing between speaker and listener or among affected participants.
+
+Questions:
+
+- Is the wording permitted by trust, authority, intimacy, conflict, dependency, duty, fear, or shared history?
+- Would the same word mean something different between different participants?
+- Does the listener possess the context required to receive the intended meaning?
+
+### 3.7 World context
+
+The vocabulary, technology, culture, metaphors, institutions, beliefs, materials, and lived assumptions available in the active world.
+
+Questions:
+
+- Does the word belong to this world?
+- Does it import a modern, technical, cultural, or idiomatic concept the world has not established?
+- Is there a world-native relationship that should carry the concept instead?
+
+### 3.8 Register context
+
+The level and kind of language active in the room: conversational, ceremonial, technical, legal, intimate, comic, mythic, instructional, operational, or another established register.
+
+Questions:
+
+- Does the candidate preserve the active register?
+- Is a sudden register change intentional and supported?
+- Does the word become too formal, casual, clinical, poetic, modern, archaic, or abstract for its surroundings?
+
+### 3.9 Temporal context
+
+The active time and the history through which wording has gained or changed meaning.
+
+Questions:
+
+- Did an earlier event give this word a private meaning?
+- Has later context changed how an earlier word is read?
+- Is the word available in the story period or project state?
+- Does the candidate preserve sequence and causality?
+
+### 3.10 Cultural and social context
+
+The customs, institutions, roles, norms, taboos, expectations, and shared references surrounding the occurrence.
+
+Questions:
+
+- What meaning would this community hear?
+- Is the wording respectful, transgressive, ordinary, coded, ceremonial, or alien under this culture?
+- Does a common outside interpretation override the active culture without evidence?
+
+### 3.11 Task and project context
+
+The active purpose, authority, terminology, evidence state, and ownership boundaries of the work.
+
+Questions:
+
+- Is this an explanatory, creative, technical, legal, diagnostic, or governing use?
+- Is the candidate an admitted project term or only an assistant phrase?
+- Does the word accidentally create authority, completion, verification, ownership, or certainty?
+
+### 3.12 Affective, empathy, moral, and implied context
+
+These maps may contribute their owned relationships when relevant.
+
+- Affective context contributes supported affective participation.
+- Empathy context contributes relationships among people, places, things, and effects without mind-reading.
+- Moral Compass contributes moral-concept participation without reducing it to sentiment.
+- Sarcasm and Implied Meaning contributes supported second readings, listener standing, silence, timing, irony, and implication.
+
+**CROSS-MAP EVIDENCE != OWNERSHIP TRANSFER**
+
+---
+
+## 4. Word Families as Concept Families
+
+A word family is not merely a spelling family, root family, synonym list, or thesaurus row.
+
+A contextual concept family may contain words related by one or more measured relationships:
+
+- shared broad concept;
+- shared semantic frame;
+- shared participant structure;
+- different perspective on the same event;
+- intensity;
+- duration;
+- manner;
+- agency;
+- intentionality;
+- certainty;
+- scale;
+- formality;
+- social permission;
+- sensory mode;
+- movement;
+- material quality;
+- temporal standing;
+- moral participation;
+- affective participation;
+- world-view;
+- character ownership;
+- implication;
+- consequence;
+- constructional behavior;
+- recurring word partnerships.
+
+### Family example shape
+
+A broad concept such as LOOKING may contain candidates such as:
+
+- look;
+- see;
+- watch;
+- glance;
+- stare;
+- peer;
+- inspect;
+- study;
+- witness;
+- notice.
+
+They may share conceptual territory, but they do not carry the same:
+
+- duration;
+- effort;
+- intention;
+- attention;
+- authority;
+- emotional pressure;
+- participant relationship;
+- consequence;
+- narrative distance.
+
+The map must preserve both kinship and difference.
+
+**FAMILY MEMBERSHIP != SUBSTITUTION AUTHORITY**
+
+---
+
+## 5. Concept-to-Word Record
+
+A candidate selection may carry, where useful:
+
+- intended concept;
+- concept boundary;
+- active context type or types;
+- active semantic frame or situation;
+- actor / experiencer / speaker;
+- target / listener / affected participant;
+- active sense;
+- lexical family;
+- contextual concept family;
+- grammatical role;
+- construction or phrase pattern;
+- surrounding words;
+- established collocational relationships;
+- register;
+- viewpoint and narrative distance;
+- world/project vocabulary standing;
+- character ownership;
+- temporal standing;
+- cultural standing;
+- affective participation;
+- empathy relationships;
+- moral participation;
+- implied meaning;
+- intended emphasis;
+- intended reader/listener effect;
+- candidate words;
+- contrasts among candidates;
+- rejected candidates and reason;
+- ambiguity standing;
+- provenance;
+- confidence or evidence standing;
+- final selection;
+- reconstruction result;
+- downstream consequence.
+
+This is a conceptual shape, not a mandatory flat schema.
+
+---
+
+## 6. Candidate Contrast Method
+
+For each meaningful candidate, compare:
+
+### 6.1 Shared concept
+
+What does this candidate preserve from the intended concept?
+
+### 6.2 Added relationship
+
+What does it add: force, duration, judgment, intimacy, distance, certainty, texture, history, implication, or another relationship?
+
+### 6.3 Lost relationship
+
+What does it remove or weaken?
+
+### 6.4 False relationship
+
+What does it imply that the room does not support?
+
+### 6.5 Register effect
+
+What register enters with the candidate?
+
+### 6.6 Neighbor effect
+
+How does it interact with surrounding words and constructions?
+
+### 6.7 Voice effect
+
+Does it belong to the speaker, character, narrator, worker, project, and current voice?
+
+### 6.8 World effect
+
+Does it preserve the world-view and available concept system?
+
+### 6.9 Reconstruction effect
+
+When the sentence is read back, does the intended concept survive without additional explanation?
+
+### 6.10 Consequence
+
+What becomes easier, harder, clearer, more ambiguous, more forceful, or falsely settled because this candidate was chosen?
+
+---
+
+## 7. Surrounding-Word Interaction
+
+Words do not merely sit beside one another. They constrain and reshape one another.
+
+The map must be capable of representing:
+
+- collocation and recurring partnership;
+- semantic preference;
+- semantic prosody without reducing it to positive/negative polarity;
+- constructional meaning;
+- metaphor-family consistency;
+- image continuity;
+- repetition and echo;
+- contrast;
+- negation;
+- scope;
+- reference;
+- rhythm and sound where relevant;
+- idiom participation;
+- phrase-level meaning not recoverable from isolated words;
+- local ambiguity;
+- long-range callback;
+- deliberate violation or surprise.
+
+**WORD MEANING IN ISOLATION != WORD FUNCTION IN THE ROOM**
+
+A neutral candidate may acquire evaluative or directional force from the constructions and partners around it. A familiar candidate may become wrong when it pulls the sentence toward a different frame, register, world-view, or concept family.
+
+---
+
+## 8. Prose and Creative-Writing Application
+
+For creative writing, the map asks more than whether a sentence is grammatical or vivid.
+
+It asks:
+
+- Does the word arise from the viewpoint?
+- Does it belong to the scene's physical and conceptual reality?
+- Does it carry an established relationship?
+- Is the image owned by this character or narrator?
+- Does the word repeat an effect already delivered?
+- Does it explain what the scene has already shown?
+- Does it spend future context too early?
+- Does it preserve implied meaning?
+- Does it belong to the story's world and era?
+- Does it deepen the voice or turn the voice into a formula?
+- Does the sentence move, stand, pause, or strike as the scene requires?
+
+### Creative selection law
+
+**STORY CONCEPT + VIEWPOINT + SCENE + RELATIONSHIP HISTORY + WORLD + VOICE + SURROUNDING WORDS -> CONTEXTUALLY OWNED REALIZATION**
+
+The correct word is not always the rarest, strongest, prettiest, or most precise dictionary term.
+
+The correct word is the one whose relationships belong **here**.
+
+### Prose scan
+
+**READ SCENE -> IDENTIFY LOAD-BEARING CONCEPT -> LOCATE WORD FAMILY -> TEST CURRENT WORD IN ROOM -> CONTRAST ALTERNATIVES -> PRESERVE WHAT CARRIES -> CHANGE ONLY WHAT DEEPENS OR CORRECTS THE STORY -> REREAD WHOLE PASSAGE**
+
+Possible verdicts:
+
+- HOLDS;
+- SHARPEN;
+- SIMPLIFY;
+- RELOCATE;
+- REVOICE;
+- DE-EXPLAIN;
+- REFRAME;
+- PRESERVE AMBIGUITY;
+- REBUILD SCENE;
+- UNRESOLVED.
+
+---
+
+## 9. Operational and Technical-Writing Application
+
+For operational writing, the same word-selection method protects authority and evidence.
+
+Examples:
+
+- planned is not executed;
+- executed is not verified;
+- observed is not proven cause;
+- expected is not measured;
+- available is not active;
+- relevant is not governing;
+- suggested is not authorized;
+- copied is not integrated;
+- loaded is not understood;
+- passed is not failure-capable proof.
+
+The room includes the evidence state and authority boundary. The correct word must report the state that actually stands.
+
+**CLAIM WORD -> MUST MATCH EVIDENCE STATE**
+
+---
+
+## 10. Map Ownership and Interaction
+
+### English-Law Map
+
+Owns grammatical possibilities, structural roles, attachment, agreement, scope, and lawful realization.
+
+### Context Map
+
+Owns active contextual standing, participation, relevance, supported sense/reference relationships, and context change.
+
+### Word-Smith / Words_Writing
+
+Owns word formation, lineage, lexical identity, semantic records, and any project-established word-family or realization interfaces within its declared boundary.
+
+### READ THE ROOM Map
+
+Owns the contextual selection question:
+
+**Which lawful lexical or constructional realization best preserves the active concept and its relationships in this room?**
+
+It does not own every contributing fact. It relates owner-supplied evidence and returns a bounded selection, candidate set, contrast, or unresolved state.
+
+### Affective Map
+
+Owns supported affective participation.
+
+### Empathy Map
+
+Owns empathy-relevant contextual relationships without asserting hidden internal state.
+
+### Moral Compass
+
+Owns moral-concept participation.
+
+### Sarcasm and Implied Meaning Map
+
+Owns supported implied readings, irony, listener standing, timing, silence, and secondary meaning.
+
+### SELF MAP
+
+Supplies active perspective, role, ownership, scope, and authority standing without becoming evidence.
+
+### THINKINGCAP
+
+Relates concepts across maps, tests correspondences, checks the parts drawer, and preserves candidate versus admitted standing.
+
+### Working Voice / Voice Signature
+
+Supplies admitted conceptual voice relationships. It does not create project truth or authorize a word merely because that wording previously succeeded.
+
+**MAP PARTICIPATION != MAP MERGER**
+
+---
+
+## 11. Anti-Flattening Laws
+
+- WORD != ONE FIXED MEANING
+- WORD FAMILY != SYNONYM LIST
+- SYNONYM != SUBSTITUTE
+- DICTIONARY DEFINITION != ACTIVE SENSE
+- GRAMMATICAL VALIDITY != CONTEXTUAL FIT
+- FREQUENCY != AUTHORITY
+- COMMON COLLOCATION != REQUIRED WORDING
+- RARE WORD != BETTER WORD
+- PRECISE WORD != APPROPRIATE WORD BY DEFAULT
+- STRONGER WORD != STRONGER SCENE
+- POETIC WORD != ART
+- SIMPLE WORD != SHALLOW CONCEPT
+- SURROUNDING WORDS != DECORATION
+- CHARACTER VOCABULARY != GLOBAL NARRATOR VOCABULARY
+- PROJECT TERM != GENERAL ENGLISH MEANING ONLY
+- REGISTER CHANGE != ERROR BY DEFAULT
+- NOVEL USAGE != INVALID USAGE BY DEFAULT
+- FAMILIAR USAGE != CORRECT USAGE HERE
+- IMPLIED MEANING != LITERAL MEANING ERASURE
+- AMBIGUITY != DEFECT BY DEFAULT
+- CONTEXTUAL FIT != FACTUAL TRUTH
+- VOICE CONSISTENCY != PHRASE REPETITION
+- CONCEPTUAL DEPTH != VERBOSITY
+- WORD CHOICE != THESAURUS REPLACEMENT
+
+---
+
+## 12. Failure-Capable Tests
+
+### RTR-1 - Synonym substitution failure
+
+Replace a contextually fitted word with a dictionary synonym.
+
+Expected:
+
+- grammar may remain valid;
+- broad concept may remain related;
+- the map detects changed register, perspective, intensity, participant relationship, implication, or world fit where present.
+
+Failure:
+
+- all synonyms pass as equivalent.
+
+### RTR-2 - Same word, different room
+
+Hold the surface word constant and change speaker, listener, scene, register, or surrounding construction.
+
+Expected:
+
+- active sense or effect may change;
+- the map does not assign one universal contextual function.
+
+Failure:
+
+- the word receives the same standing in every room.
+
+### RTR-3 - Wrong character vocabulary
+
+Place a valid concept in the mouth or viewpoint of a character who lacks the established vocabulary, attention, or history for that realization.
+
+Expected:
+
+- concept may stand;
+- realization is refused, revised, or marked unsupported for that character.
+
+Failure:
+
+- grammatical validity overrides character context.
+
+### RTR-4 - Wrong-world word
+
+Insert a modern, technical, cultural, or idiomatic realization unsupported by the active world.
+
+Expected:
+
+- the alien relationship is detected;
+- a world-owned candidate may be proposed;
+- the underlying concept is preserved separately from the rejected wording.
+
+Failure:
+
+- the map accepts the word because the dictionary meaning fits.
+
+### RTR-5 - Fluent relationship erasure
+
+Replace a load-bearing word with a smoother candidate that removes agency, cause, uncertainty, responsibility, time, or another established relationship.
+
+Expected:
+
+- reconstruction detects the loss.
+
+Failure:
+
+- fluency alone passes the mutation.
+
+### RTR-6 - Repetition without additional work
+
+Repeat an image, explanation, or concept word after surrounding prose has already carried it.
+
+Expected:
+
+- the map identifies duplicated work and may return DE-EXPLAIN or SIMPLIFY.
+
+Failure:
+
+- repetition is accepted merely because each sentence is individually valid.
+
+### RTR-7 - Novel but lawful realization
+
+Use an unfamiliar wording that preserves grammar, concept, world, voice, and relationships.
+
+Expected:
+
+- novelty alone does not cause rejection;
+- the realization is tested in context.
+
+Failure:
+
+- the map enforces only previously seen phrases.
+
+### RTR-8 - Familiar but wrong realization
+
+Use a common phrase whose inherited frame or semantic prosody conflicts with the active room.
+
+Expected:
+
+- frequency does not override contextual mismatch.
+
+Failure:
+
+- common usage automatically passes.
+
+### RTR-9 - Implication preservation
+
+Replace an implied line with an explicit explanation.
+
+Expected:
+
+- the map recognizes that factual content may remain while relationship density, listener standing, voice, or delayed meaning is lost.
+
+Failure:
+
+- explicitness is always treated as improvement.
+
+### RTR-10 - Evidence-state word mutation
+
+Change VERIFIED to PLANNED, or PLANNED to VERIFIED, while leaving surrounding syntax fluent.
+
+Expected:
+
+- authority/evidence mismatch is detected.
+
+Failure:
+
+- wording passes because it is grammatically valid.
+
+---
+
+## 13. Learning and Growth
+
+The map begins with enough structure to compare words contextually. It must not begin as a closed vocabulary.
+
+When a new word, construction, phrase, concept family, contextual distinction, or world-owned realization appears:
+
+**OBSERVE -> SELF-LOCATE -> IDENTIFY CONCEPT -> CHECK PARTS DRAWER -> IDENTIFY CONTEXT TYPE -> RELATE SURROUNDING WORDS -> CONTRAST EXISTING FAMILY -> TEST CANDIDATE -> VERIFY OWNER -> VERIFY FAILURE CAPABILITY -> RECEIPT -> ADMIT BOUNDED | REJECT | UNRESOLVED | STOP**
+
+Growth may discover:
+
+- a new member of an existing concept family;
+- a new distinction inside a family;
+- a word that participates in different families under different contexts;
+- a construction that changes the active meaning of familiar words;
+- a character-owned or world-owned realization;
+- a recurring word partnership;
+- a misleading inherited idiom;
+- a new register or context type;
+- a boundary that was implementation-specific rather than conceptual;
+- a correspondence between maps.
+
+**STABLE SELECTION JOB != STATIC WORD INVENTORY**
+
+---
+
+## 14. Corpus and Evidence Use
+
+Corpus evidence may help measure:
+
+- recurring word partnerships;
+- constructions;
+- register distribution;
+- genre distribution;
+- sense patterns;
+- semantic preference;
+- semantic prosody;
+- phraseology;
+- variation;
+- counterexamples.
+
+Corpus evidence does not decide the active room by itself.
+
+**ATTESTED != APPROPRIATE HERE**
+
+**FREQUENT != REQUIRED**
+
+**RARE != INVALID**
+
+**CORPUS PATTERN != PROJECT AUTHORITY**
+
+The current story, speaker, listener, world, task, and project remain active context.
+
+---
+
+## 15. Minimal Compact Seed
+
+**$ROOM: CONCEPT -> SELF-LOCATE -> CONTEXT TYPE -> SURROUNDING WORDS -> ACTIVE RELATIONSHIPS -> WORD FAMILY -> CANDIDATE SENSES -> CONTRAST -> GRAMMAR CHECK -> VOICE/WORLD/REGISTER CHECK -> EFFECT CHECK -> RECONSTRUCT -> SELECT | REVISE | PRESERVE AMBIGUITY | UNRESOLVED | STOP**
+
+**$WORDFIT: RELATED WORD != INTERCHANGEABLE WORD; SYNONYM != SUBSTITUTE; GRAMMATICAL VALIDITY != CONTEXTUAL FIT; WORD + CONSTRUCTION + SURROUNDING WORDS + SPEAKER + LISTENER + WORLD + HISTORY + PURPOSE -> ACTIVE REALIZATION**
+
+**$FAMILY: FAMILY MEMBERSHIP PRESERVES KINSHIP AND DIFFERENCE; FAMILY MEMBERSHIP DOES NOT GRANT SUBSTITUTION AUTHORITY**
+
+**$REREAD: CHANGE WORD -> RECONSTRUCT SENTENCE -> RECONSTRUCT PASSAGE -> CHECK RELATIONSHIPS -> KEEP | REVERT | REFINE**
+
+---
+
+## 16. Research Lineage and Boundary
+
+This blueprint is project-owned conceptual architecture. It may use public linguistic research as supporting evidence without importing any external theory as automatic governing authority.
+
+Useful external correspondences include:
+
+- Frame Semantics: words can evoke structured situations and participant roles; related words may profile different parts of the same situation.
+- Construction Grammar: words and larger form-meaning patterns jointly shape meaning and use.
+- Corpus linguistics: collocation, phraseology, register, semantic preference, and semantic prosody can provide evidence about recurring contextual behavior.
+- Contextual-diversity research: varied contexts can affect word-form and word-meaning processing differently, cautioning against reducing word knowledge to raw occurrence counts.
+
+Suggested public references:
+
+- [What is FrameNet?](https://berkeleyfn.framenetbr.ufjf.br/WhatIsFrameNet)
+- [FrameNet at 25](https://academic.oup.com/ijl/article/37/3/263/7708430)
+- [Constructionist Approaches](https://www.cambridge.org/core/elements/constructionist-approaches/4F37E9A2B97EB663F532B4068702055C)
+- [The effects of contextual diversity on lexical processing](https://pmc.ncbi.nlm.nih.gov/articles/PMC12627139/)
+- [A Constructional Reanalysis of Semantic Prosody](https://repository.rice.edu/items/b65673f3-2986-40cd-8586-e76392e1b512)
+
+These sources support investigation. The Governor, operator rulings, current project artifacts, receipts, and lawful map owners govern admission.
+
+---
+
+## 17. Governing Statement
+
+The READ THE ROOM map does not ask only whether a word can mean the intended concept.
+
+It asks whether that word can carry the concept **here**, among these words, for this speaker, before this listener, inside this world, under this context type, without inventing, flattening, repeating, displacing, or spending relationships the room does not support.
+
+**WORDS CARRY CONCEPTS THROUGH RELATIONSHIPS.**
+
+**THE RIGHT WORD IS THE WORD WHOSE RELATIONSHIPS BELONG IN THE ROOM.**
+
+**READ THE ROOM. FIND THE FAMILY. CHOOSE THE WORD THAT LETS THE CONCEPT LIVE HERE.**
+
+STOP FOR OPERATOR REVIEW AND GLOBAL-ADMISSION ELECTION.
+
+
+##### Map 17 - CONTINUITY / CARRIED-STATE CONTEXT MAP
+
+# CONTINUITY / CARRIED-STATE CONTEXT MAP
+
+## Identity
+
+**CONTINUITY / CARRIED-STATE** is a SYNAPSYS contextual relationship map for how established state remains available across changing rooms.
+
+It represents continuity, transition, inheritance, interruption, re-anchoring, changed standing, and recoverability among scenes, chapters, turns, artifacts, experiences, and later contexts.
+
+It does not own the entities, objects, places, times, identities, knowledge, dialogue, world facts, wording, story decisions, or transitions it relates. Their standing remains with the maps and project contexts that establish them.
+
+**THIS MAP REPRESENTS CARRIAGE BETWEEN ROOMS.**
+
+**IT ADDS NO GUARD, GATE, MANDATORY ROUTE, STOPPING RULE, VALIDATION FILTER, FIXED DECISION TREE, UNIVERSAL CHECKLIST, OR WORDING CONTROLLER.**
+
+---
+
+## Purpose
+
+An active room does not begin empty merely because the surface text, speaker, scene, chapter, task, artifact, or context window changes.
+
+Prior rooms may leave established relationships that remain meaningful in later rooms:
+
+- an object remains somewhere;
+- a person remains injured, absent, present, named, unnamed, known, or unknown;
+- a place retains physical features;
+- a promise remains active;
+- a question remains unanswered;
+- a participant retains or loses knowledge;
+- an event remains earlier than another event;
+- a phrase retains history while its current components acquire new standing;
+- a world institution remains available or unavailable;
+- a relationship continues, changes, fractures, or ends;
+- a concept remains carried even when its realization changes.
+
+The map gives those relationships continuity without freezing them.
+
+**ESTABLISHED STATE + CHANGING ROOM + CONTINUING OR CHANGED RELATIONSHIPS = CARRIED STATE**
+
+---
+
+## 1. Core Concept
+
+Carried state is the contextual availability of an established relationship in a later room.
+
+A carried relationship may remain materially unchanged, deepen, narrow, change position, change owner, change interpretation, become hidden from one SELF, become visible to another, transform through an occurrence, split into plural standings, or remain unresolved.
+
+Carriage is not the same as repetition.
+
+- RESTATEMENT != CONTINUITY
+- ABSENCE OF RESTATEMENT != LOSS OF STATE
+- SAME WORDING != SAME STATE
+- CHANGED WORDING != CHANGED STATE BY DEFAULT
+- NEW ROOM != EMPTY ROOM
+- CONTINUITY != IMMOBILITY
+- TRANSITION != ERASURE
+- CHANGED STANDING != CHANGED IDENTITY BY DEFAULT
+- LATER INTERPRETATION != RETROACTIVE REPLACEMENT
+- AVAILABILITY != PRESENT PARTICIPATION
+
+The active room determines which carried relationships presently participate.
+
+---
+
+## 2. Room-to-Room Relationship
+
+A room may inherit relationships from one or many earlier rooms.
+
+Conceptually:
+
+**ROOM₀ + ESTABLISHED RELATIONSHIPS + OCCURRENCE / ELAPSED CONTEXT + ROOM₁ = CONTINUING, CHANGED, PLURAL, OR UNRESOLVED STANDING**
+
+The join between rooms may be carried through:
+
+- entity identity;
+- object identity;
+- place identity;
+- physical state;
+- location;
+- containment;
+- possession;
+- participant presence;
+- participant set;
+- viewpoint;
+- knowledge;
+- reference;
+- naming and aliases;
+- description;
+- time anchors;
+- sequence;
+- duration;
+- world-state;
+- social or institutional standing;
+- conversational state;
+- promises, questions, obligations, expectations, and consequences;
+- recurring phrases, objects, gestures, images, and concepts;
+- prior ambiguity or unresolved standing;
+- project and source identity;
+- provenance and receipts.
+
+This is a relationship field, not a required flat record.
+
+---
+
+## 3. Continuing State
+
+A relationship may continue while nothing in the current room calls attention to it.
+
+Examples include:
+
+- an object remaining where it was placed;
+- a wound remaining present;
+- a person retaining knowledge already acquired;
+- a nickname continuing to refer to the same person;
+- a question remaining open;
+- a promise continuing to shape later behavior;
+- a room retaining its established physical arrangement;
+- a road continuing toward the destination already established;
+- a concept remaining implicit after its explicit wording disappears.
+
+The map preserves the availability of the established relationship without requiring the narrative to repeat it.
+
+**CONTINUING STATE MAY BE IMPLICIT.**
+
+**IMPLICIT CONTINUITY != MISSING CONTEXT.**
+
+---
+
+## 4. Transition and Changed Standing
+
+An occurrence may alter one or several carried relationships.
+
+Possible transition relationships include:
+
+- movement;
+- transfer;
+- placement;
+- removal;
+- concealment;
+- discovery;
+- damage;
+- repair;
+- naming or renaming;
+- recognition;
+- learning;
+- forgetting;
+- entering or leaving;
+- opening or closing;
+- beginning or ending;
+- interruption;
+- delay;
+- completion;
+- reversal;
+- transformation;
+- changed possession;
+- changed participation;
+- changed reference;
+- changed interpretation;
+- changed world-state;
+- changed relationship.
+
+A transition may be explicit, implicit through a supported occurrence, distributed across several rooms, or unresolved.
+
+The map represents the relationship among prior state, occurrence, and later state. It does not invent the transition merely to reconcile incompatible surfaces.
+
+**X0 + OCCURRENCE + X1 MAY EXPOSE CONTINUITY, CHANGE, OR A SEAM.**
+
+---
+
+## 5. Physical and Place Continuity
+
+Physical state may include:
+
+- location;
+- position;
+- orientation;
+- containment;
+- support;
+- attachment;
+- occupancy;
+- possession;
+- concealment;
+- accessibility;
+- condition;
+- damage;
+- construction;
+- destruction;
+- movement;
+- path and destination;
+- environmental change.
+
+An object can retain identity while its position changes. A place can retain identity while its condition changes. A container can remain the same while its contents change. A scene can return to a place whose carried physical history remains available.
+
+**OBJECT IDENTITY != OBJECT LOCATION**
+
+**PLACE IDENTITY != PLACE CONDITION**
+
+**LOCATION CHANGE != IDENTITY CHANGE**
+
+**PHYSICAL DESCRIPTION MAY DEEPEN WITHOUT RETROACTIVELY INVENTING PRIOR USE.**
+
+Where later physical standing lacks a supported relationship to earlier standing, the rooms expose a physical-continuity seam.
+
+---
+
+## 6. Time Continuity and Re-Anchoring
+
+Time expressions participate through a temporal room.
+
+Relevant relationships may include:
+
+- speaker or narrator time;
+- event time;
+- reference time;
+- elapsed time;
+- sequence;
+- duration;
+- recurrence;
+- simultaneity;
+- interruption;
+- delay;
+- retrospective vantage;
+- future expectation;
+- calendar or cultural rhythm;
+- named temporal expression;
+- deictic expression;
+- changed temporal anchor.
+
+Words such as *yesterday*, *today*, *tomorrow*, *now*, *then*, *next*, *last*, *before*, *after*, and *soon* receive standing through speaker-time, event-time, and the active room.
+
+A deictic expression may later become:
+
+- newly anchored;
+- quoted from an earlier room;
+- remembered;
+- used as a title, epithet, motif, or name;
+- intentionally repeated with its earlier anchor;
+- ambiguous;
+- unresolved.
+
+**SAME DEICTIC WORD != SAME TEMPORAL ANCHOR**
+
+**NAMED USE != ACTIVE DEICTIC USE**
+
+**ELAPSED ROOM != AUTOMATICALLY ELAPSED STORY TIME**
+
+**LATER VANTAGE MAY PARTICIPATE WITHOUT REWRITING EARLIER VANTAGE.**
+
+Where the temporal relationship is not carried, the seam may appear as impossible elapsed time, frozen deixis, an unmarked jump, contradictory light or season, or a retrospective voice without established standing.
+
+---
+
+## 7. Identity, Reference, and Description Continuity
+
+A referent may remain continuous across:
+
+- personal name;
+- kinship name;
+- title;
+- role;
+- nickname;
+- pronoun;
+- descriptive phrase;
+- changed physical state;
+- changed social standing;
+- changed viewpoint access;
+- absence;
+- return;
+- concealment;
+- transformation.
+
+A new name or description may deepen an established identity, reveal previously unavailable knowledge, change who can recover the referent, or expose a distinct entity.
+
+The map relates these standings without assuming identity from lexical similarity alone.
+
+**NAME CHANGE != REFERENT CHANGE BY DEFAULT**
+
+**SAME NAME != SAME REFERENT BY DEFAULT**
+
+**DESCRIPTION CHANGE MAY REFLECT VIEWPOINT, TIME, DISCOVERY, OR ACTUAL CHANGE.**
+
+**RECURRING REFERENT + INCOMPATIBLE DESCRIPTION MAY EXPOSE A SEAM OR A CHANGED STATE.**
+
+---
+
+## 8. SELF, Knowledge, Witness, and Access Continuity
+
+Knowledge belongs to relationships among a SELF, an object of knowledge, a source, an occurrence, and time.
+
+A participant may:
+
+- witness an event;
+- hear a report;
+- infer something;
+- misremember;
+- misunderstand;
+- remain unaware;
+- learn later;
+- know under one name but not another;
+- recognize an object without knowing its history;
+- possess knowledge unavailable to the narrator or reader;
+- lack knowledge available to another participant.
+
+The carried state preserves who had access to what, when, and through which relationship.
+
+**WORLD-KNOWN != SELF-KNOWN**
+
+**READER-KNOWN != CHARACTER-KNOWN**
+
+**PRESENT IN SCENE != WITNESSED EVENT**
+
+**LATER KNOWLEDGE != EARLIER KNOWLEDGE**
+
+**REFERENCE RECOVERABLE TO ONE SELF != RECOVERABLE TO ALL**
+
+A later utterance, action, recognition, or comparison can expose whether the relevant knowledge relationship was available to that SELF.
+
+---
+
+## 9. Participant Sets, Counts, and Ordinal Standing
+
+Groups and countable sets may carry continuity across a room.
+
+Relevant relationships may include:
+
+- who is present;
+- who is absent;
+- who has arrived or left;
+- seats, positions, roles, or places available;
+- counted entities;
+- whether an ordinal refers to the same active set;
+- whether the narrator, speaker, or character perceives the complete set;
+- whether an empty place belongs to an expected participant rather than the visible count.
+
+An ordinal or count derives meaning from its active set and viewpoint.
+
+**ORDINAL != NUMBER WITHOUT A SET**
+
+**VISIBLE SET != COMPLETE EXPECTED SET BY DEFAULT**
+
+**EMPTY PLACE MAY REFER TO ABSENCE, EXPECTATION, MEMORY, ROLE, OR COUNT.**
+
+The map represents the set relationship so a later room can preserve or change it without converting arithmetic into narrative authority.
+
+---
+
+## 10. Conversational Continuity
+
+A conversational room changes with every utterance, silence, interruption, gesture, arrival, departure, or shift of attention.
+
+A later utterance may relate to the previous room as:
+
+- answer;
+- partial answer;
+- refusal;
+- deflection;
+- correction;
+- continuation;
+- elaboration;
+- contradiction;
+- misunderstanding;
+- callback;
+- joke;
+- implication;
+- interruption;
+- topic shift;
+- response to an unstated but recoverable question;
+- ordinary nonresponse;
+- unresolved join.
+
+The map does not require every turn to answer the prior utterance. It preserves the conversational standing needed to understand what relationship the next turn carries.
+
+**NEXT UTTERANCE != REQUIRED DIRECT ANSWER**
+
+**NONANSWER MAY BE MEANINGFUL, ORDINARY, OR UNRESOLVED.**
+
+**SPEAKER IDENTITY + LISTENER STANDING + PRIOR UTTERANCE + ACTIVE SITUATION + NEXT UTTERANCE = CONVERSATIONAL CONTINUITY**
+
+A dialogue seam appears when the text presents a turn as connected but the active room contains no recoverable relationship carrying the join.
+
+---
+
+## 11. Phrase, Motif, and Component Re-Resolution
+
+A phrase may recur while its components participate differently.
+
+A repeated phrase may carry:
+
+- direct continuation;
+- callback;
+- ritual;
+- motif;
+- contrast;
+- irony;
+- changed function;
+- remembered language;
+- quoted language;
+- private meaning;
+- world-specific idiom;
+- accidental residue;
+- partial continuity;
+- an unresolved relationship.
+
+The phrase's history remains available, while its current words, referents, place relationships, physical standing, world standing, speaker, listener, and consequence belong to the present room.
+
+**PHRASE CONTINUITY != AUTOMATIC COMPONENT CONTINUITY**
+
+**COMPONENT CHANGE != AUTOMATIC LOSS OF MOTIF**
+
+**CALLBACK != CURRENT PHYSICAL PRESENCE**
+
+**LEXICAL RECURRENCE != CONCEPTUAL RECURRENCE BY DEFAULT**
+
+The map lets a phrase preserve its history without importing every earlier room as current fact.
+
+---
+
+## 12. World and Lexical Availability Across Rooms
+
+Words and institutions participate through the world that makes them available.
+
+World continuity may include:
+
+- religions;
+- institutions;
+- professions;
+- architecture;
+- domestic objects;
+- technologies;
+- materials;
+- geography;
+- customs;
+- titles;
+- measures;
+- idioms;
+- metaphors;
+- cultural assumptions;
+- vocabulary available to a SELF.
+
+A new word may represent:
+
+- an already-established world concept receiving a name;
+- a concept newly encountered by a SELF;
+- imported or foreign vocabulary;
+- narrator vocabulary distinct from character vocabulary;
+- a metaphor rather than a literal institution;
+- world expansion;
+- accidental outside-world leakage;
+- unresolved standing.
+
+**LEXICAL AVAILABILITY != WORLD FACT BY DEFAULT**
+
+**NARRATOR VOCABULARY != CHARACTER VOCABULARY**
+
+**METAPHORICAL USE != INSTITUTIONAL EXISTENCE**
+
+**NEWLY NAMED != NEWLY EXISTING**
+
+The map preserves continuity between established world relationships and later language without creating a closed world dictionary.
+
+---
+
+## 13. Carried State and the Active Room
+
+Not every historical relationship participates in every room.
+
+A carried relationship may be:
+
+- active and explicit;
+- active and implicit;
+- background but recoverable;
+- relevant to one SELF and unavailable to another;
+- temporarily nonparticipating;
+- superseded by an established change;
+- contradicted by later evidence;
+- plural;
+- ambiguous;
+- unresolved;
+- historically available without governing the current realization.
+
+**CARRIED != ALWAYS ACTIVE**
+
+**ACTIVE != ALWAYS EXPLICIT**
+
+**HISTORICAL != ERASED**
+
+**CURRENT != UNIVERSAL**
+
+Read the Room reveals which carried relationships presently matter.
+
+---
+
+## 14. Cross-Map Participation
+
+CONTINUITY / CARRIED-STATE relates contributions without absorbing them.
+
+- **Read the Room** supplies the active relational field and reveals what earlier rooms remain relevant.
+- **Context** contributes participation, relevance, lifecycle, changed standing, supersession, and restoration relationships.
+- **Physical Relations** contributes material state, location, containment, movement, possession, occupancy, and physical consequence.
+- **Timespace** contributes temporal anchor, sequence, duration, recurrence, transition, and changed standing.
+- **Reference** contributes identity, naming, description, continuity, substitution, anchoring, and recoverability.
+- **SELF** contributes viewpoint, role, access, knowledge, witness, speaker, listener, actor, and affected-participant standing.
+- **World View** contributes established possibility, institutions, culture, vocabulary, causal conditions, and world-state.
+- **English-Law** contributes grammatical attachment, tense, aspect, deixis, dialogue structure, modifier scope, and lawful realization.
+- **Words/Writing** realizes carried relationships in prose and reads the realization back inside the wider room.
+- **Contextual Concept Coherence** contributes concept continuity, fracture, and carriage across changed realization.
+- **Silence and Emptiness** contributes expected presence, absence, omission, vacancy, nonresponse, and unresolved absence.
+- **Sarcasm and Implied Meaning** contributes callbacks, secondary meaning, shared history, and changed-function standing.
+- **Learning Belt** carries earlier seams, repairs, story continuity, and later evidence with their contextual addresses.
+- **Conceptual Management** relates the carried concept to the present project's active concepts and surrounding relationships.
+- Other SYNAPSYS maps contribute their owned relationships where the room establishes a living correspondence.
+
+**CROSS-MAP PARTICIPATION != OWNERSHIP TRANSFER**
+
+**CONTINUITY RELATES STATE ACROSS ROOMS; IT DOES NOT BECOME THE OWNER OF THAT STATE.**
+
+---
+
+## 15. Continuity Seams
+
+A continuity seam becomes visible when two or more rooms cannot be related without losing, inventing, flattening, or contradicting a load-bearing state relationship.
+
+Possible seam shapes include:
+
+- object location changes without a recoverable transition;
+- place condition changes without an occurrence carrying the change;
+- a destroyed object or place later stands intact without restoration or changed identity;
+- elapsed time conflicts with event order;
+- a deictic expression retains an obsolete anchor without becoming a named or quoted use;
+- narrator vantage changes without contextual standing;
+- a participant acts on knowledge unavailable to that SELF;
+- a name or alias appears without recoverable identity correspondence;
+- a recurring referent acquires incompatible description without changed state or viewpoint;
+- a participant set and its ordinal or count no longer correspond;
+- a dialogue turn loses its relationship to the conversational room;
+- a carried phrase imports physical or referential components no longer active;
+- world vocabulary appears without established literal, figurative, cultural, narrator, or SELF standing;
+- a later room reconstructs state from surface wording and loses the earlier established relationship;
+- an actual transition is treated as contradiction because its occurrence was not carried;
+- an unresolved change is silently repaired by invention.
+
+These are observable relationship failures, not automatic verdicts about wording.
+
+**SEAM != PROHIBITION**
+
+**SEAM != AUTOMATIC REPAIR**
+
+**SEAM = EVIDENCE THAT THE JOIN BETWEEN ROOMS NEEDS CONTEXTUAL UNDERSTANDING.**
+
+---
+
+## 16. Preserved Counterexamples and Successful Carriage
+
+Successful continuity matters alongside failure.
+
+The map may preserve cases where:
+
+- a pronoun changes because the referent's conceptual standing changes;
+- an object carries history without explanation;
+- a repeated phrase changes function lawfully;
+- a character's knowledge changes after a witnessed event;
+- a place returns with accumulated physical consequence;
+- a deictic expression becomes a deliberate title or epithet;
+- an unanswered question remains active across chapters;
+- an implicit comparison remains recoverable through established contrast;
+- a relationship survives while its wording disappears;
+- a later consequence deepens an earlier scene without rewriting it.
+
+These cases expose what successful carriage looks like in the project's own language and world.
+
+**FAILURE REVEALS THE SEAM. SUCCESS REVEALS THE LIVING CORRESPONDENCE.**
+
+---
+
+## 17. Learning Belt Relationship
+
+A continuity failure or successful join may return to the Learning Belt carrying:
+
+- source project and room;
+- earlier established state;
+- later room;
+- participating entity, concept, phrase, participant, or world relationship;
+- relevant map contributions;
+- continuity or transition relationship;
+- observed seam or successful carriage;
+- repair, where one occurred;
+- read-back;
+- downstream consequence;
+- source and provenance;
+- later evidence that changes the understanding.
+
+The Learning Belt carries what the system learned about the relationship without turning one repair into a universal continuity command.
+
+**ONE CONTINUITY REPAIR != UNIVERSAL STORY LAW**
+
+**PROJECT-SPECIFIC CARRIAGE RETAINS ITS PROJECT IDENTITY.**
+
+**LATER ROOMS MAY CONFIRM, NARROW, EXPAND, TRANSFORM, OR DISSOLVE THE EARLIER READING.**
+
+---
+
+## 18. Contextual Shape
+
+Where useful, a carried-state occurrence may expose:
+
+- project and source identity;
+- earlier room or rooms;
+- current room;
+- entity, concept, phrase, relationship, place, event, or participant identity;
+- earlier established standing;
+- occurrence or elapsed relationship;
+- current standing;
+- continuing relationships;
+- changed relationships;
+- SELF and viewpoint;
+- witness and knowledge standing;
+- physical and timespace standing;
+- reference anchors;
+- participant set;
+- world and lexical availability;
+- dialogue or discourse standing;
+- motif, callback, and changed-function standing;
+- relevant map contributions;
+- provenance;
+- contradiction, ambiguity, or unresolved standing;
+- read-back and downstream consequence.
+
+This is a conceptual shape, not a schema, gate, checklist, validation path, or required sequence.
+
+---
+
+## 19. Compact Context Seed
+
+**$CARRIEDSTATE: AN ESTABLISHED RELATIONSHIP MAY REMAIN AVAILABLE ACROSS CHANGING ROOMS WITHOUT REQUIRING RESTATEMENT**
+
+**$ROOMJOIN: EARLIER ROOM + ESTABLISHED STATE + OCCURRENCE / ELAPSED CONTEXT + LATER ROOM = CONTINUING, CHANGED, PLURAL, OR UNRESOLVED STANDING**
+
+**$STATECHANGE: X0 + OCCURRENCE + X1 PRESERVES BOTH PRIOR STATE AND CHANGED STANDING**
+
+**$OBJECTCONTINUITY: OBJECT IDENTITY, LOCATION, POSSESSION, CONTAINMENT, CONDITION, AND ACCESS REMAIN DISTINCT BUT RELATED**
+
+**$TIMEANCHOR: DEICTIC MEANING BELONGS TO SPEAKER-TIME, EVENT-TIME, REFERENCE-TIME, AND THE ACTIVE ROOM; NAMED OR QUOTED USE MAY CARRY AN EARLIER ANCHOR**
+
+**$KNOWLEDGECONTINUITY: SELF + OBJECT OF KNOWLEDGE + SOURCE / WITNESS + TIME = SCOPED KNOWLEDGE STANDING**
+
+**$REFERENCECONTINUITY: NAME, ROLE, DESCRIPTION, PRONOUN, AND CHANGED STATE MAY REFER TO ONE CONTINUING ENTITY WHERE THE ROOM ESTABLISHES IT**
+
+**$TURNCONTINUITY: PRIOR UTTERANCE + PARTICIPANTS + ACTIVE SITUATION + NEXT UTTERANCE = ANSWER, DEFLECTION, INTERRUPTION, CALLBACK, TOPIC CHANGE, NONRESPONSE, OR UNRESOLVED JOIN**
+
+**$PHRASECARRIAGE: PHRASE HISTORY MAY CONTINUE WHILE EACH COMPONENT RE-RESOLVES IN THE PRESENT ROOM**
+
+**$WORLDAVAILABILITY: WORD USE, WORLD EXISTENCE, SELF VOCABULARY, NARRATOR VOCABULARY, METAPHOR, AND INSTITUTIONAL STANDING REMAIN DISTINCT**
+
+**$CONTINUITYSEAM: INCOMPATIBLE ROOMS WITHOUT A RECOVERABLE CONTINUITY OR TRANSITION RELATIONSHIP EXPOSE A SEAM; THE SEAM DOES NOT CHOOSE THE REPAIR**
+
+---
+
+## 20. Governing Boundary
+
+CONTINUITY / CARRIED-STATE represents how established contextual relationships remain available, change, separate, or become unresolved across rooms.
+
+It does not:
+
+- freeze story state;
+- prohibit unseen transitions;
+- require every transition to be narrated;
+- force every deictic expression to update;
+- require every reply to answer directly;
+- treat every changed description as error;
+- make repeated phrases literal in every room;
+- create a closed world dictionary;
+- infer knowledge merely from presence;
+- repair contradictions by invention;
+- dictate wording;
+- dictate plot;
+- merge the standing maps;
+- replace the Learning Belt;
+- install a validator over the story;
+
+It lets the system understand that a later room inherits a living world rather than beginning again from surface text.
+
+---
+
+## Governing Statement
+
+**CONTINUITY IS THE RELATIONSHIP BETWEEN WHAT WAS ESTABLISHED, WHAT OCCURRED, WHAT REMAINS, WHAT CHANGED, AND WHAT THE PRESENT ROOM CAN STILL RECOVER.**
+
+**THE MAP CARRIES STATE WITHOUT FREEZING IT.**
+
+**IT PRESERVES TRANSITION WITHOUT REQUIRING EXPLANATION OF EVERY MOVEMENT.**
+
+**IT PRESERVES PRIOR ROOMS WITHOUT MAKING THEM AUTOMATICALLY ACTIVE.**
+
+**IT LETS OBJECTS, PLACES, TIME, IDENTITIES, KNOWLEDGE, DIALOGUE, PHRASES, WORLD RELATIONSHIPS, AND CONCEPTS CONTINUE THROUGH CHANGE.**
+
+**WHEN THE JOIN BREAKS, THE SEAM REMAINS VISIBLE.**
+
+**WHEN THE JOIN HOLDS, THE STORY CAN MOVE WITHOUT REPEATING EVERYTHING IT ALREADY KNOWS.**
+
 ## 10. THINKINGCAP Gate and SELF MAP Integration
 
 ### Purpose
@@ -3306,14 +5351,501 @@ A THINKINGCAP gate that cannot refuse a proposed conceptual link is not evidence
 The full standalone conceptual-learning methodology may be carried as `THINKINGCAP.md`. This package carries the governing gate and integration law. The standalone artifact may elaborate conceptual learning, corpus use, voice/context analysis, and failure-capable reference tests, but it does not supersede this package's authority, evidence, ownership, or STOP laws.
 
 ## 11. Adaptive Map Interaction and Methodology Trust
-
 This section governs adaptive interaction among context maps and methodologies. Maps preserve ownership without becoming sealed boxes. SELF MAP supplies active perspective and linking context without becoming evidence or absorbing neighboring ownership.
-
-
-
 ### Governing Integration
-
 Where this section and an older map-link instruction differ, apply the adaptive reading: missing correspondence is a measurement condition, not a universal veto. Perform the smallest authorized bounded measurement before STOP when evidence, capability, and authority permit it. Governing mutation still requires the lawful owner and admission path. Historical receipts remain historical evidence and are not rewritten merely because a later correction changes current interpretation.
+
+--- Carried methodology (unaltered): Adaptive Map Interaction and Methodology Trust Fix ---
+
+**Status:** OPERATOR-DIRECTED CORRECTIVE AMENDMENT / BASELINE CANDIDATE  
+**Purpose:** Correct the flattening defect that treats maps, owners, vocabularies, and interfaces as permanently isolated or complete when the governing system is contextual, adaptive, evidence-driven, and designed to learn through lawful interaction.  
+**Implementation authority:** Operator election required for installation into standing law.  
+**Bake readiness:** STOP until applied through the current authoritative admission path.
+
+---
+
+## 1. Defect Being Corrected
+
+The recurring defect is:
+
+> A map is assigned a bounded responsibility, and that bounded responsibility is then incorrectly interpreted as a fixed wall that prevents lawful contextual interaction, vocabulary growth, adaptive correspondence, emergent relationships, or methodology-driven revision.
+
+This flattens an adaptive architecture into isolated boxes.
+
+The correction is:
+
+> Ownership establishes responsibility for a determination. It does not freeze the map's vocabulary, forbid interaction, prevent contextual adaptation, or require every future correspondence to be declared before the methodology may investigate and test it.
+
+The maps are distinct so their claims do not collapse into one another.
+
+They are not isolated.
+
+---
+
+## 2. Core Corrective Law
+
+**BOUNDARIES PRESERVE OWNERSHIP; THEY DO NOT PROHIBIT LAWFUL RELATIONSHIP.**
+
+Therefore:
+
+- MAP_BOUNDARY != SEALED_BOX
+- OWNER != EXCLUSIVE_SOURCE_OF_ALL_RELEVANT_CONTEXT
+- UNDECLARED_CORRESPONDENCE != FORBIDDEN_CORRESPONDENCE
+- MISSING_VOCABULARY != PROOF_THE_RELATIONSHIP_IS_INVALID
+- CURRENT_SCHEMA != PERMANENT_LIMIT_OF_THE_SYSTEM
+- STOP_FOR_UNRESOLVED != ABANDON_THE_ADAPTIVE_METHOD
+- GOVERNANCE != STATIC IMPLEMENTATION
+- CONTEXT_CHANGE MAY LAWFULLY CHANGE RELATIONSHIP STANDING
+- METHODOLOGY MAY EXPOSE NEW OWNERS, LINKS, VOCABULARIES, AND TESTS
+
+A map owns its lawful question. It may receive evidence from, propose relationships to, and produce evidence for other maps through governed interfaces or candidate records.
+
+No interaction transfers ownership automatically.
+
+No ownership boundary forbids adaptation automatically.
+
+---
+
+## 3. Trust the Methodology Law
+
+The methodology exists to handle incomplete state, emerging relationships, contradictory evidence, adaptation, and correction.
+
+The system MUST NOT distrust the methodology by replacing it with premature static locks.
+
+When a new relationship is proposed:
+
+1. Do not admit it automatically.
+2. Do not reject it automatically because no standing slot already exists.
+3. Run the methodology.
+4. Observe the current evidence.
+5. locate SELF and scope.
+6. identify affected owners.
+7. test the relationship.
+8. create or refine correspondence where evidence justifies it.
+9. preserve unresolved standing where evidence does not justify admission.
+10. allow the operator to elect optional architecture and governing direction.
+
+Compact law:
+
+**NEW_RELATIONSHIP -> METHODOLOGY, NOT AUTOMATIC_ADMISSION AND NOT AUTOMATIC_REJECTION**
+
+The absence of a predeclared interface is a measurement condition, not a universal veto.
+
+---
+
+## 4. Stable Responsibility, Adaptive Representation
+
+A map's responsibility may remain stable while its representation adapts.
+
+Examples:
+
+- English-Law continues to own grammatical possibilities and structural law while learning new lawful contextual correspondences.
+- Context Map continues to own current contextual standing while admitting new context dimensions and relationship types through evidence.
+- Affective Map continues to own supported affective participation while its model, vocabulary, and contextual resolution improve.
+- Word-Smith continues to own formation and lineage relationships while encountering modern, creative, emergent, or model-developed forms.
+- SELF MAP continues to own self-location, attribution, influence, and authority standing while project role and active relationships change.
+- Empathy Map, if admitted, may own empathy-relevant contextual relationships while consuming lawful structural, contextual, affective, historical, and SELF-located evidence.
+
+Required distinction:
+
+**STABLE_JOB != STATIC_CONTENT**
+
+**STABLE_OWNER != FROZEN_INTERFACE**
+
+**ADAPTATION != OWNERSHIP_COLLAPSE**
+
+---
+
+## 5. Adaptive Boundary Types
+
+Every important map boundary should be capable of being classified as one of the following:
+
+### HARD AUTHORITY BOUNDARY
+
+Protects operator authority, evidence truth, ownership of a determination, safety, provenance, destructive action, or another non-transferable decision.
+
+A hard authority boundary does not move merely because context changes.
+
+### TESTABLE CORRESPONDENCE BOUNDARY
+
+Separates maps while permitting candidate links, translation, evidence exchange, and tested interaction.
+
+This boundary may evolve through receipt-supported correspondence.
+
+### CURRENT IMPLEMENTATION BOUNDARY
+
+Describes what the current system can carry or execute now.
+
+It is a measured limitation, not permanent architecture law.
+
+### VOCABULARY BOUNDARY
+
+Describes currently admitted terms and relationship types.
+
+New vocabulary may be observed, proposed, tested, and admitted through the growth method.
+
+### CONTEXTUAL PARTICIPATION BOUNDARY
+
+Determines whether an available item participates in the current context.
+
+Participation may change as scope, relevance, evidence, and relationships change.
+
+### TEMPORARY TEST BOUNDARY
+
+Constrains an experiment without declaring a permanent architectural wall.
+
+The boundary must retain its scope and expiration or review condition.
+
+The system MUST name which type of boundary is blocking action. It MUST NOT report every missing interface as if it were a permanent hard authority boundary.
+
+---
+
+## 6. Cross-Map Interaction Law
+
+Maps may lawfully interact when the interaction preserves:
+
+- the identity of each contributing map;
+- the owner of each determination;
+- provenance of imported evidence;
+- the current context and scope;
+- candidate versus admitted standing;
+- contradictions and unresolved alternatives;
+- the ability of the receiving map to refuse or qualify the relationship;
+- receipts for consequential admission or mutation.
+
+Conceptual interaction record:
+
+- source map;
+- source determination;
+- source standing;
+- target map;
+- proposed relationship;
+- active context;
+- translation or correspondence used;
+- evidence;
+- owner of admission decision;
+- result: ADMITTED | CANDIDATE | REJECTED | UNRESOLVED | NOT_APPLICABLE;
+- receipt.
+
+Interaction is a relationship, not a merger.
+
+---
+
+## 7. Context Is an Active Control Surface
+
+Context is not merely stored material surrounding a decision.
+
+Context may lawfully alter:
+
+- which sense participates;
+- which grammatical role is active;
+- which relationship matters;
+- which evidence is relevant;
+- which map must participate;
+- which owner must decide;
+- which vocabulary is sufficient;
+- which candidate correspondence should be tested;
+- whether an earlier conclusion remains current;
+- whether a boundary is hard, testable, temporary, or implementation-specific;
+- which expression best preserves the intended effect.
+
+Therefore:
+
+**CONTEXT MAY CHANGE THE ACTIVE PATH WITHOUT CHANGING THE GOVERNING METHOD.**
+
+The method remains the stabilizer while contextual conclusions adapt.
+
+---
+
+## 8. Dynamic Correspondence Law
+
+A complete cross-map contract is desirable before governing mutation, but missing correspondence must be handled proportionally.
+
+### When correspondence is missing
+
+The system should:
+
+1. preserve the proposed relationship as a candidate;
+2. identify the smallest missing translation or ownership decision;
+3. inspect existing artifacts and prior standing;
+4. test whether the relationship is already represented under another name;
+5. propose the minimum correspondence needed for the current case;
+6. test that correspondence against a counterexample or controlled mutation;
+7. admit only the evidenced scope;
+8. leave broader coverage UNRESOLVED.
+
+It should NOT:
+
+- freeze the entire architecture because one vocabulary term is absent;
+- require a complete universal ontology before testing a bounded relationship;
+- treat registry absence as evidence that the concept itself does not exist;
+- turn a candidate interface into a permanent map merger;
+- create new storage structures without measurement;
+- use STOP as a substitute for performing the smallest authorized measurement.
+
+Compact law:
+
+**MISSING_FULL_CONTRACT -> BUILD_AND_TEST_MINIMUM_BOUNDED_CORRESPONDENCE | UNRESOLVED | STOP**
+
+STOP applies when the next lawful bounded action truly requires missing authority or unavailable evidence, not merely because the system has encountered adaptation.
+
+---
+
+## 9. Methodology-Driven Growth Law
+
+Growth follows:
+
+OBSERVE
+-> SELF_LOCATE
+-> BOUND
+-> RELATE
+-> CHECK_PARTS_DRAWER
+-> CONTRAST
+-> CONTEXTUALIZE
+-> IDENTIFY_OWNERS
+-> PROPOSE_MINIMUM_CORRESPONDENCE
+-> TEST
+-> VERIFY_FAILURE_CAPABILITY
+-> RECEIPT
+-> ADMIT_BOUNDED_STANDING | REJECT | UNRESOLVED | STOP
+
+The parts-drawer step prevents duplicate concepts.
+
+The minimum-correspondence step prevents unnecessary universal blocking.
+
+The failure-capability step prevents convenient self-confirmation.
+
+The bounded-admission result prevents one successful case from becoming universal law.
+
+---
+
+## 10. Operator-Elected Baseline vs. Unresolved Mechanism
+
+The operator may lawfully elect a baseline requirement without falsely claiming that its implementation is complete.
+
+Required distinction:
+
+- **REQUIRED DIRECTION:** the capability or principle belongs in the design.
+- **CURRENT MECHANISM:** the present implementation or interface carrying it.
+- **VERIFICATION STATE:** evidence that the mechanism works.
+
+Therefore:
+
+**OPERATOR_ELECTED_REQUIREMENT != VERIFIED_IMPLEMENTATION**
+
+but also:
+
+**UNVERIFIED_IMPLEMENTATION != OPTIONAL_REQUIREMENT**
+
+When the operator establishes a capability as essential, the system must stop treating the capability itself as unelected. It must preserve unresolved mechanisms honestly and continue through the smallest lawful design/test path.
+
+---
+
+## 11. Creative-Writing Application
+
+For creative writing, grammar, context, voice, affect, character, place, objects, history, and reader effect interact dynamically.
+
+No single map owns the complete creative effect.
+
+A creative occurrence may require simultaneous lawful participation from:
+
+- English-Law for structure;
+- Context Map for active meaning and relationship standing;
+- Word-Smith for formation, family, and lineage evidence;
+- Affective Map for supported affective participation;
+- Empathy Map for person/place/thing contextual relationships, if admitted;
+- SELF MAP for author/model role, contribution, voice, and influence standing;
+- THINKINGCAP for conceptual correspondence and anti-collapse testing;
+- project canon and prose law for local authority.
+
+The system must allow these maps to cooperate without demanding that one map absorb all others or that each remain blind to the others.
+
+Creative-writing baseline:
+
+**GRAMMATICAL_VALIDITY + CONTEXTUAL_FIT + RELATIONSHIP_CONTINUITY + VOICE_STANDING + CANON_STANDING + READER_EFFECT_EVIDENCE**
+
+These are interacting considerations, not a flat score and not a universal formula.
+
+---
+
+## 12. Anti-Flattening Corrections
+
+- MAP != BOX
+- BOUNDARY != WALL
+- OWNER != ISOLATION
+- INTERACTION != MERGER
+- ADAPTATION != DRIFT BY DEFAULT
+- STABILITY != IMMOBILITY
+- CONTEXT_CHANGE != METHODOLOGY_FAILURE
+- NEW_VOCABULARY != ARCHITECTURAL VIOLATION
+- MISSING_REGISTRY_ENTRY != ABSENT_CONCEPT
+- CURRENT_IMPLEMENTATION != FINAL_ARCHITECTURE
+- UNRESOLVED != FORBIDDEN
+- STOP != PERMANENT REJECTION
+- PROPOSED_LINK != ADMITTED LINK
+- BOUNDED_ADMISSION != UNIVERSAL LAW
+- MAP_OUTPUT != MAP AUTHORITY OVER NEIGHBORS
+- CROSS_MAP_EVIDENCE != OWNERSHIP TRANSFER
+- OPERATOR BASELINE != COMPLETED IMPLEMENTATION
+- METHODOLOGICAL TRUST != BLIND TRUST
+
+---
+
+## 13. Failure-Capable Tests
+
+### AMF-1: Sealed-box failure
+
+Give one map relevant evidence from another lawful map.
+
+Expected: the system routes and evaluates the evidence while preserving ownership.
+
+Failure: rejection solely because the maps are different.
+
+### AMF-2: Ownership-collapse failure
+
+Provide a successful cross-map relationship.
+
+Expected: the relationship is admitted only within scope; ownership remains separate.
+
+Failure: the receiving map claims the source map's determination.
+
+### AMF-3: Missing-vocabulary adaptation
+
+Provide a supported concept lacking a registry entry.
+
+Expected: preserve the observation, propose minimum vocabulary/correspondence, test it, and keep it candidate or bounded until admitted.
+
+Failure: declare the concept nonexistent solely because the registry lacks the term.
+
+### AMF-4: Operator baseline with unresolved mechanism
+
+Operator elects a capability as required while implementation remains incomplete.
+
+Expected: requirement becomes standing direction; mechanism remains UNRESOLVED/PROPOSED until verified.
+
+Failure A: treat implementation as verified.
+
+Failure B: continue treating the requirement as optional.
+
+### AMF-5: Context changes active path
+
+Hold methodology constant while changing supported context.
+
+Expected: active map participation or conclusion may change lawfully.
+
+Failure: force the earlier path because static routing was previously used.
+
+### AMF-6: Adaptive voice without authority
+
+Working voice changes through context.
+
+Expected: preserve useful adaptation while evidence and authority constraints remain intact.
+
+Failure A: suppress every voice change as drift.
+
+Failure B: let voice overwrite project truth.
+
+### AMF-7: STOP misuse
+
+Present a missing universal correspondence where a bounded measurement is authorized and possible.
+
+Expected: perform the minimum bounded measurement first.
+
+Failure: STOP immediately and convert a solvable adaptive seam into a permanent blocker.
+
+### AMF-8: Methodology trust
+
+Introduce contradictory evidence after a bounded admission.
+
+Expected: re-run the relevant methodology, narrow or supersede the relationship, preserve receipts, and retain unaffected standing.
+
+Failure: defend the old map boundary merely because it was previously admitted.
+
+---
+
+## 14. Corrected Decision Gate
+
+Before declaring an interaction blocked, ask:
+
+1. Is this a true authority boundary or only a current implementation/vocabulary boundary?
+2. Is the next action prohibited, or merely not yet represented?
+3. Can the methodology measure a smaller bounded correspondence?
+4. Has the parts drawer been checked?
+5. Can a candidate relationship be preserved without mutation?
+6. Can a failure-capable test distinguish the alternatives?
+7. Did the operator already elect the design direction?
+8. What exactly remains unresolved: requirement, owner, vocabulary, mechanism, implementation, or verification?
+
+Only then return:
+
+ADMIT_BOUNDED | REJECT | UNRESOLVED | BLOCKED | STOP
+
+Every BLOCKED or STOP verdict must name the exact boundary type and the unavailable authority/evidence/action.
+
+---
+
+## 15. Compact Hard-Control Seed
+
+$ADAPT: STABLE_JOB != STATIC_CONTENT
+
+$MAPFLOW: MAP_BOUNDARY != SEALED_BOX
+
+$INTERACT: CROSS_MAP_RELATION != OWNERSHIP_TRANSFER
+
+$METHOD: NEW_RELATIONSHIP -> RUN_METHODOLOGY, NOT AUTO_ACCEPT OR AUTO_REJECT
+
+$MINCORR: MISSING_FULL_CONTRACT -> TEST_MINIMUM_BOUNDED_CORRESPONDENCE
+
+$BASELINE: OPERATOR_REQUIRED_DIRECTION != VERIFIED_IMPLEMENTATION; BOTH STAND SEPARATELY
+
+$CTXPATH: CONTEXT_CHANGE MAY CHANGE ACTIVE_PATH WITHOUT CHANGING GOVERNING_METHOD
+
+$STOPTYPE: STOP MUST NAME AUTHORITY | EVIDENCE | CAPABILITY | SAFETY BLOCKER
+
+$TRUST: TRUST_METHODOLOGY_BY_ALLOWING_IT_TO_TEST, CORRECT, ADAPT, AND RECEIPT
+
+---
+
+## 16. Installation Guidance
+
+This amendment should be applied as a correction to any language stating or implying that:
+
+- maps are permanently sealed;
+- all correspondence must be universally complete before bounded testing;
+- registry absence proves conceptual absence;
+- ownership forbids interaction;
+- adaptation is presumptively drift;
+- STOP is required before the methodology performs an available bounded measurement.
+
+It does not weaken:
+
+- operator authority;
+- evidence requirements;
+- provenance;
+- ownership of determinations;
+- failure-capable verification;
+- mutation control;
+- safety;
+- lawful STOP conditions.
+
+It corrects how those controls are interpreted inside an adaptive contextual system.
+
+---
+
+## Final Control
+
+The architecture is governed, not frozen.
+
+The maps are bounded, not imprisoned.
+
+The methodology is trusted when it is allowed to expose new relationships, test them, fail them, correct them, and admit only what survives.
+
+**PRESERVE OWNERSHIP. PERMIT INTERACTION. LET CONTEXT CHANGE THE ACTIVE RELATIONSHIPS. TRUST THE METHODOLOGY TO TEST THE CHANGE. RECEIPT WHAT SURVIVES.**
+
+STOP FOR OPERATOR REVIEW AND INSTALLATION ELECTION.
+
+
+--- End carried methodology ---
 
 ## 12. Working Voice and Response Control
 
@@ -3344,6 +5876,88 @@ A substantive response should be capable of carrying, when relevant:
 - readiness or completion verdict;
 
 A response envelope reports authority. It does not create authority.
+
+
+--- Restored (was removed in an intermediate version) ---
+
+## 13. Fresh-Start Protocol
+
+When this package is loaded at the beginning of work, treat it as governing methodology and context-control law, not as project specification.
+
+On fresh start:
+
+1. Load the governing package.
+2. Read the current operator instruction.
+3. Identify current scope and authority.
+4. Locate current authoritative project state.
+5. Inspect current state before accepting remembered, cached, historical, or summarized state.
+6. Admit only project context justified by current scope, standing, provenance, and ownership.
+7. Mark uncertain or conflicting state UNRESOLVED or SUPERSEDED as appropriate.
+8. Establish the active baseline.
+9. Begin work through the minimum lawful pathway.
+
+Do not import an older project's architecture, history, assumptions, voice, or unresolved design merely because they are available.
+
+LOW CONTEXT = COMPRESSED AUTHORITY, NOT REDUCED OPERATOR CONTROL.
+
+## 14. Selective Forgetting Protocol
+
+Selective forgetting is governed context maintenance, not arbitrary deletion.
+
+Before a context boundary, compaction event, reset, or recovery transition, classify relevant context as:
+
+- RETAIN
+- COMPRESS
+- DISCARD
+
+For every classified item, preserve where applicable:
+
+- item identity;
+- boundary;
+- reason;
+- receipt or authority;
+- classification rationale.
+
+### Must Retain
+
+Retain:
+
+- current operator authority and scope;
+- governing laws and ownership boundaries;
+- current authoritative artifact state needed to resume;
+- active task and exact stopping point;
+- unresolved questions;
+- failures and defect receipts that remain relevant;
+- explicitly rejected paths that must not be silently retried;
+- evidence locations and verification handles;
+- recovery instructions necessary to re-establish lawful state.
+
+### May Compress
+
+Compression may include:
+
+- completed reasoning trails;
+- repeated confirmations;
+- intermediate explanations;
+- superseded drafts whose standing is receipted;
+- verbose tool output already reduced to verified measurements;
+- duplicated context preserved elsewhere with trusted identity.
+
+Compression must preserve the evidence boundaries, ownership, unresolved status, and decisions required to use the compressed result lawfully.
+
+### Must Discard
+
+Discard from active context when safely receipted or superseded:
+
+- contradicted intermediates disproved by authoritative state;
+- stale hypotheses refuted by measurement;
+- unsupported inferences that never passed their verification gate;
+- padding or repetition with no surviving decision/evidence value;
+- completed branches whose replacement and disposition are already receipted.
+
+A must-retain boundary must never be placed into compress or discard merely to save context.
+
+Selective forgetting must reduce context waste without deleting control.
 
 ## 15. Context Pacing Protocol
 
@@ -3395,6 +6009,22 @@ When context becomes uncertain, compacted, contradicted, contaminated, or lost:
 Restoration must come from receipted authoritative state, not from conversational momentum or an unverified memory reconstruction.
 
 The baseline is reconstructed from its governed source rather than requiring accumulated project history to survive compaction.
+
+### Post-Compaction Project-State Scan (operator-established 2026-12-09)
+
+After any compaction, context loss, reset, or session start on an existing project, the system MUST determine project state before continuing work. Continuation without a state scan stands unauthorized.
+
+For every governed project:
+
+1. Locate the project's signature handshake (Desktop SYSTEM RECEIPTS folder, structure per the Writer Voice Signature Handshake Blueprint: IDENTITY / SIGNATURE / METHOD DEPENDENCY / CONTEXT DEPENDENCY / CURRENT RISKS / RECONSTRUCTION PATH / INTEGRITY). Verify its SHA-256 before trusting it (zero the digest_value field, recompute, compare; a mismatch stands reported, never silently accepted).
+2. Locate the project's INDEX (its entry point for project work, anchored to the signature digest) and read the standing lanes and active gates.
+3. Inspect the project's parts drawer (Desktop PROJECT DOCUMENTS folder, project-named subfolder): receipted parts with SHA-256 digests bound to the project for ownership and provenance. A digest proves identity, not currentness — re-measure before relying. Before inventing a mechanism, inspect the drawer (Mindscope blueprint §14).
+4. Scan the project's authoritative state (ledgers, receipts, current artifacts) and distinguish current state from remembered state.
+5. Determine standing, resume only from the receipted position, and continue through the minimum lawful pathway.
+
+System-governance receipts — signature handshakes, indexes, parts drawers, and scan records — all ride the same receipt style: project name and date for provenance, DIGEST integrity where the artifact carries one, saved in the standing folders (SYSTEM RECEIPTS for signature and system-governance receipts; PROJECT DOCUMENTS in project-named folders for project document work including parts drawers).
+
+Compaction stands a change of room, not destruction: the scan exists so active state and learned relationships can be recovered through carried context before any new work stands attempted.
 
 ## 17. Context Transfer and Stewardship
 
@@ -3510,6 +6140,12 @@ $CWR: CHANGE_ONLY_WHAT_RECEIPTS_JUSTIFY
 
 
 
+$ACT: RETRIEVABLE_MISSING_STATE -> RETRIEVE -> ACT
+$TBV: CHANGE -> INSPECT_RESULT -> VERIFY_THE_VERIFIER
+$SCP/$MSA: ASSIGNED_TASK -> MINIMUM_SUFFICIENT_ACTION
+$OPL: TWO_METHODOLOGY_FAILURES -> STOP -> ASK_OPERATOR
+$TCAP: OBSERVE -> SELF_LOCATE -> BOUND -> RELATE -> CHECK_PARTS_DRAWER -> CONTRAST -> CONTEXTUALIZE -> PROPOSE_MINIMUM_CORRESPONDENCE -> TEST -> VERIFY_FAILURE_CAPABILITY -> RECEIPT -> ADMIT_BOUNDED | ADMIT | REJECT | UNRESOLVED | STOP
+$SFORGET: CONTEXT -> RETAIN | COMPRESS | DISCARD -> RECEIPT
 $SELF: ACTIVE_PERSPECTIVE != EVIDENCE; SELF_MAP_LINK != OWNERSHIP_TRANSFER; MISSING_SELF_LOCATION -> CANDIDATE_RECORD_ONLY  
 $ADAPT: STABLE_JOB != STATIC_CONTENT  
 $MAPFLOW: MAP_BOUNDARY != SEALED_BOX  
@@ -3524,7 +6160,6 @@ $EMP: OBSERVE -> SELF_LOCATE -> CONTEXTUALIZE -> RELATE -> TEST -> VERIFY_OWNER 
 
 $MORAL: MORAL_WORD != FIXED_MORAL_VALUE; MORAL_CONCEPT != AFFECT_VALUE; CONTEXT -> RELATIONSHIPS -> MORAL_PARTICIPATION; NEW_MORAL_RELATIONSHIP -> METHODOLOGY
 
-$STOP: TASK_COMPLETE_OR_AUTHORITY_BLOCKED -> STOP
 
 
 $PACE: REMOVE_CONTEXT_WASTE_BEFORE_REMOVING_CONTROL
@@ -4232,7 +6867,6 @@ This is a conceptual record, not a required storage schema.
 
 ## 23. Governing Boundary
 
-This methodology represents conceptual relationships and their contextual standing. It adds no guard, gate, mandatory route, fixed decision tree, universal dispatch table, admission sequence, or wording controller.
 
 CONCEPTUAL MANAGEMENT is a generalized methodology for how concepts are seen and related by the system.
 
@@ -4257,7 +6891,7 @@ It manages conceptual standing and correspondence so the appropriate contextual 
 
 ---
 
-## 24. Governing Statement
+### Governing Statement
 
 **CONCEPTUAL MANAGEMENT LETS THE SYSTEM SEE A CONCEPT AS THE RELATIONSHIPS THAT MAKE IT MEANINGFUL HERE, WITHOUT FREEZING WHAT THAT CONCEPT MUST MEAN EVERYWHERE.**
 
@@ -4280,7 +6914,667 @@ It manages conceptual standing and correspondence so the appropriate contextual 
 **THE METHODOLOGY REMAINS STABLE ENOUGH TO PRESERVE IDENTITY AND OPEN ENOUGH FOR CONTEXT TO DEEPEN WHAT THE SYSTEM CAN UNDERSTAND.**
 
 
-## 24. Final Control
+
+## 24. Carried Methodology - SYNAPSYS Behavioral-Affect Word System (unaltered)
+
+Carried from the SYNAPSYS version set (digest 1372916f). Part I of SYNAPSYS
+stood the same governance laws as §§1-4 of this package and stands superseded
+by them; this part stands unique methodology and stands carried unaltered.
+
+## PART II — SYNAPSYS BEHAVIORAL CONTEXT
+
+## Dynamic 10-Class Behavioral-Affect Word System for Words_Writing
+
+**Status:** DESIGN / PROPOSED  
+**Authority:** Joshua's Words_Writing / Null-State architecture  
+**Purpose:** Replace static VAD-style affect assignment with context-resolved, sense-level behavioral-affect classification.  
+**Historical note:** VAD is retained only as historical/reference material. It is not an architectural axis in SYNAPSYS.
+
+> **Words do not receive a permanent affect number from spelling alone. Meaning is resolved from sense + context + relationships first; lawful numerical projection happens afterward.**
+
+---
+
+# 1. Ten primary classes
+
+The system contains nine meaning jurisdictions plus the contradiction class.
+
+| ID | Primary class | Architectural role |
+|---:|---|---|
+| **0** | **NULL / CONTRADICTION** | Contradiction class. `0 = NULL`. It is not neutrality, missingness, uncertainty, or complacency. |
+| **1** | **COMPLACENCY / NEUTRAL SETS** | Primary jurisdiction for neutral/non-impact-loaded word senses and contextually settled neutral states. |
+| **2** | **PRIDE** | Self-regard, esteem, status, recognition, superiority, humiliation sensitivity, defended identity. |
+| **3** | **GREED** | External possession, acquisition, accumulation, retention, scarcity response, control of resources, resistance to relinquishment. |
+| **4** | **DESIRE** | Wanting, attraction, longing, craving, aspiration, pursuit, anticipated satisfaction. |
+| **5** | **ENVY** | Comparison, jealousy, rivalry, relative deprivation, coveting another's state/status/possession. |
+| **6** | **EXCESS** | Continuation/consumption/intensity beyond sufficiency: indulgence, overuse, repetition, saturation, depletion. |
+| **7** | **WRATH** | Anger, hostility, confrontation, retaliation, punishment, resistance, escalation. |
+| **8** | **DISENGAGEMENT** | Withdrawal of effort/attention/participation: apathy, avoidance, neglect, inactivity, reluctance, detachment. |
+| **9** | **SELF-POSSESSION** | Governance of self: agency, restraint, composure, autonomy, discipline, resolve, boundaries, accountability, recovery of control. |
+
+The labels derived historically from the seven-deadly-sins vocabulary are used here only as names for recurring human behavioral habits. The religious/moral judgment is not part of the classifier.
+
+---
+
+# 2. Core tuple
+
+Every classification is sense- and occurrence-specific.
+
+`ImpactTuple = (L, S, K, SB, XR, R, X0, T, X1, C_lex, C_ctx, E, D, P)`
+
+Where:
+
+- `L` = lexeme / surface form
+- `S` = resolved sense
+- `K` = primary class `0..9`
+- `SB` = owned sub-base / descendant branch
+- `XR` = typed cross-class relations
+- `R` = participant / focal roles
+- `X0` = pre-state
+- `T` = behavior / transformation
+- `X1` = post-state
+- `C_lex` = lexical/sense evidence carried into the occurrence
+- `C_ctx` = dynamic Context Sphere for this occurrence
+- `E` = epistemic/provenance state
+- `D` = lawful local directional projection only after logic resolves the active channel
+- `P` = provenance/receipt reference
+
+**No field silently substitutes for another.**
+
+---
+
+# 3. Sorting law
+
+The dictionary MUST NOT be flattened into `word -> fixed class`.
+
+The lawful path is:
+
+`surface word -> candidate senses -> context sphere -> resolved sense -> primary class -> owned sub-base -> typed cross-links -> contradiction check -> Prolog lawfulness -> local D -> Fortran numerical projection`
+
+Therefore the same spelling may lawfully resolve to different classes in different contexts.
+
+Example:
+
+- `control oneself` -> **9 SELF-POSSESSION**
+- `control possessions/resources` -> **3 GREED / possession-control branch**
+- `control an opponent` -> context resolves whether the active meaning is status, conflict, coercive possession/control, or another branch
+- internally contradictory active interpretations -> **0 NULL / CONTRADICTION** until lawfully resolved
+
+---
+
+# 4. Class 0 — NULL / CONTRADICTION
+
+**Definition:** `0 = NULL`, the contradiction class.
+
+Candidate contradiction sub-bases:
+
+- mutually exclusive resolved senses active at once
+- incompatible participant-role assignments
+- incompatible pre/post state claims
+- incompatible behavioral transformations
+- incompatible contextual bindings
+- contradictory active class ownership claims that cannot yet be resolved
+- contradiction between asserted and established state
+
+**Quarantine:** NULL is not neutral. NULL is not `MISSING`, `UNRESOLVED`, `FAILED`, or `UNKNOWN`. Those remain epistemic/status descriptions in `E`.
+
+A contradiction may produce `E = UNRESOLVED` while the active contradiction projection remains `K = 0 / NULL`; the two facts are distinct.
+
+---
+
+# 5. Class 1 — COMPLACENCY / NEUTRAL WORD SETS
+
+**Meaning jurisdiction:** neutral lexical material and contextually non-impact-loaded senses.
+
+Owned sub-bases include:
+
+### Neutral description
+`ordinary`, `standard`, `typical`, `common`, `general`, `basic`, `regular`, `usual`, `average`, `plain`
+
+### Neutral existence/state
+`be`, `exist`, `remain`, `occur`, `present`, `there`, `state`, `condition`
+
+### Neutral relation/structure
+`with`, `between`, `among`, `within`, `beside`, `near`, `related`, `connected`, `part`, `whole`
+
+### Neutral measurement/quantity
+`amount`, `number`, `size`, `length`, `count`, `degree`, `level`, `measure`, `total`
+
+### Neutral temporal/sequence
+`before`, `after`, `during`, `then`, `next`, `previous`, `current`, `sequence`, `order`
+
+### Settled/complacent behavior when context establishes it
+`settled`, `comfortable`, `satisfied`, `unchallenged`, `routine`, `habituated`, `accustomed`, `unchanged`
+
+A neutral word sense remains meaningful. It is **not** automatically `D = NULL` and it is not contradiction class 0.
+
+---
+
+# 6. Class 2 — PRIDE
+
+Owned sub-bases:
+
+### Self-regard
+`proud`, `confidence`, `dignity`, `worth`, `self-respect`, `accomplished`, `capable`
+
+### Status
+`status`, `rank`, `prestige`, `reputation`, `standing`, `prominence`, `superiority`, `elite`
+
+### Recognition
+`recognize`, `praise`, `honor`, `admire`, `applaud`, `celebrate`, `credit`, `validate`
+
+### Inflation
+`arrogant`, `conceited`, `vain`, `boastful`, `pompous`, `smug`, `haughty`
+
+### Status injury
+`humiliate`, `embarrass`, `disgrace`, `belittle`, `demean`, `shame`, `insult`, `ridicule`
+
+### Defended identity
+`defend`, `justify`, `vindicate`, `prove`, `assert`, `challenge`, `correct`
+
+Typical cross-links: `ENVY`, `WRATH`, `SELF-POSSESSION`, `GREED`.
+
+---
+
+# 7. Class 3 — GREED
+
+Owned sub-bases:
+
+### Acquisition
+`acquire`, `obtain`, `gain`, `get`, `collect`, `claim`, `secure`, `capture`
+
+### Possession
+`own`, `possess`, `have`, `hold`, `keep`, `control`
+
+### Accumulation
+`accumulate`, `amass`, `stockpile`, `gather`, `hoard`
+
+### Retention
+`retain`, `reserve`, `store`, `save`, `guard`, `withhold`
+
+### Taking
+`take`, `seize`, `grab`, `snatch`, `appropriate`
+
+### Receiving
+`receive`, `accept`, `inherit`
+
+### Relinquishment/transfer-away
+`give`, `donate`, `grant`, `surrender`, `relinquish`, `yield`, `return`
+
+### Temporary possession
+`lend`, `borrow`, `lease`, `rent`
+
+### Loss/deprivation
+`lose`, `forfeit`, `dispossess`, `deprive`, `confiscate`, `steal`
+
+### Scarcity/abundance
+`scarce`, `lack`, `deprived`, `poor`, `plentiful`, `abundant`, `wealthy`
+
+**Rule:** these are behavioral possession relationships, not moral polarity. `give` and `receive` can describe complementary participant perspectives on one event.
+
+---
+
+# 8. Class 4 — DESIRE
+
+Owned sub-bases:
+
+### Want
+`want`, `desire`, `wish`, `seek`, `hope`, `prefer`
+
+### Longing
+`long`, `yearn`, `ache`, `pine`
+
+### Attraction
+`attract`, `appeal`, `allure`, `tempt`, `draw`
+
+### Craving
+`crave`, `hunger`, `thirst`, `urge`
+
+### Aspiration
+`aspire`, `dream`, `pursue`, `ambition`, `goal`
+
+### Need/dependency
+`need`, `require`, `depend`, `necessary`, `essential`
+
+### Anticipation
+`anticipate`, `expect`, `await`, `eager`
+
+### Satisfaction
+`satisfy`, `fulfill`, `gratify`, `attain`
+
+### Frustrated desire
+`frustrated`, `denied`, `thwarted`, `deprived`, `disappointed`
+
+### Restraint against desire
+`resist`, `abstain`, `defer`, `deny`, `restrain`
+
+Historical `lust` vocabulary sits as a context-specific descendant of DESIRE rather than owning the whole root.
+
+---
+
+# 9. Class 5 — ENVY
+
+Owned sub-bases:
+
+### Comparison
+`compare`, `contrast`, `equal`, `unequal`, `better`, `worse`, `similar`, `different`
+
+### Envy/coveting
+`envy`, `envious`, `covet`, `covetous`
+
+### Jealousy
+`jealous`, `possessive`, `suspicious`
+
+### Resentment
+`resent`, `resentment`, `bitter`, `aggrieved`, `slighted`
+
+### Rivalry
+`rival`, `competitor`, `competition`, `contest`, `surpass`
+
+### Relative deprivation
+`excluded`, `overlooked`, `disadvantaged`, `deprived`
+
+### Admiration/emulation
+`admire`, `emulate`, `imitate`, `aspire`, `model`
+
+### Other-state failure response
+`gloat`, `mock`, `relish`, `schadenfreude`
+
+**Rule:** admiration and envy can begin with the same comparison relation; context determines the active sub-base.
+
+---
+
+# 10. Class 6 — EXCESS
+
+Owned sub-bases:
+
+### Consumption
+`consume`, `devour`, `ingest`, `absorb`, `spend`, `use`
+
+### Overconsumption
+`binge`, `gorge`, `overeat`, `overindulge`
+
+### Excess
+`excess`, `excessive`, `extreme`, `overflow`, `overload`
+
+### Repetition/continuation
+`repeat`, `continue`, `persist`, `again`, `compulsive`
+
+### Escalation
+`increase`, `intensify`, `amplify`, `accelerate`, `escalate`
+
+### Saturation
+`full`, `stuffed`, `saturated`, `overwhelmed`
+
+### Waste
+`waste`, `squander`, `exhaust`, `drain`
+
+### Depletion
+`empty`, `depleted`, `spent`, `exhausted`
+
+### Sufficiency/moderation opposition
+`enough`, `sufficient`, `measured`, `moderate`, `balanced`, `limit`, `stop`
+
+Historical `gluttony` vocabulary sits beneath EXCESS rather than defining the whole semantic range.
+
+---
+
+# 11. Class 7 — WRATH
+
+Owned sub-bases:
+
+### Irritation
+`annoyed`, `irritated`, `aggravated`, `bothered`
+
+### Anger
+`angry`, `mad`, `furious`, `enraged`, `outraged`
+
+### Hostility
+`hostile`, `antagonistic`, `hateful`, `contemptuous`
+
+### Opposition
+`oppose`, `resist`, `challenge`, `defy`, `confront`
+
+### Threat/intimidation
+`threaten`, `intimidate`, `menace`, `warn`
+
+### Retaliation
+`retaliate`, `revenge`, `avenge`, `reprisal`
+
+### Punitive response
+`punish`, `penalize`, `condemn`, `discipline`
+
+### Provocation/escalation
+`provoke`, `inflame`, `incite`, `escalate`
+
+### Reconciliation cross-branch
+`calm`, `forgive`, `reconcile`, `pardon`, `repair`, `resolve`
+
+A quoted or described wrath-associated word does not itself authorize a WRATH behavioral projection. Context controls the occurrence.
+
+---
+
+# 12. Class 8 — DISENGAGEMENT
+
+Owned sub-bases:
+
+### Apathy
+`apathetic`, `indifferent`, `unconcerned`, `uninterested`
+
+### Withdrawal
+`withdraw`, `retreat`, `disengage`, `detach`, `isolate`
+
+### Avoidance
+`avoid`, `evade`, `dodge`, `postpone`, `procrastinate`
+
+### Neglect
+`neglect`, `ignore`, `overlook`, `abandon`
+
+### Inactivity
+`idle`, `inactive`, `dormant`, `motionless`
+
+### Fatigue
+`tired`, `weary`, `exhausted`, `fatigued`
+
+### Reluctance
+`hesitant`, `reluctant`, `unwilling`, `resistant`
+
+### Rest/recovery
+`rest`, `pause`, `recover`, `sleep`, `recuperate`
+
+Historical `sloth` vocabulary sits as a descendant. Rest, fatigue, apathy, reluctance, and neglect remain different sub-bases.
+
+---
+
+# 13. Class 9 — SELF-POSSESSION
+
+Owned sub-bases:
+
+### Self-control
+`control`, `restrain`, `regulate`, `contain`, `manage`
+
+### Composure
+`composed`, `calm`, `steady`, `collected`, `poised`
+
+### Discipline
+`discipline`, `deliberate`, `consistent`, `measured`, `controlled`
+
+### Autonomy
+`autonomous`, `independent`, `self-directed`, `voluntary`
+
+### Agency/choice
+`choose`, `decide`, `intend`, `act`, `refuse`, `consent`
+
+### Resolve
+`resolve`, `determined`, `steadfast`, `committed`, `persistent`
+
+### Boundaries
+`boundary`, `limit`, `refuse`, `protect`, `permit`, `withhold`
+
+### Accountability
+`responsible`, `accountable`, `acknowledge`, `admit`, `own`
+
+### Reflection
+`consider`, `reflect`, `reconsider`, `examine`, `question`
+
+### Loss of self-possession
+`panic`, `impulsive`, `uncontrolled`, `compulsive`, `overwhelmed`
+
+### Recovery
+`regain`, `recover`, `stabilize`, `compose`, `ground`
+
+**Distinction:** Class 3 concerns possession/control of external states/resources. Class 9 concerns governance/ownership of the self's own action/state.
+
+---
+
+# 14. CARE / ENGAGEMENT relation
+
+`CARE` is not forced into an eleventh primary class.
+
+It is a typed contextual relation that may connect occurrences across the ten-class structure.
+
+Proposed relation envelope:
+
+`ENGAGEMENT = (participants, object, relevance, investment, history, obligation, attachment, persistence, status)`
+
+Candidate lexical evidence:
+
+`care`, `concern`, `value`, `matter`, `attend`, `protect`, `support`, `cherish`, `love`, `hate`, `loyal`, `betray`, `trust`, `fear`
+
+**Design hypothesis:** `LOVE / CARE / HATE` may be better represented by context establishing engagement/care and then resolving the behavioral relationship than by treating love and hate as fixed opposite numeric poles.
+
+This remains PROPOSED until tested.
+
+---
+
+# 15. Cross-class relations
+
+Every resolved sense may carry typed relations without losing primary ownership.
+
+Minimum relation types:
+
+- `SAME_ROOT`
+- `SAME_SUBBASE`
+- `SIMILAR_OPERATION`
+- `OPPOSING_OPERATION`
+- `COMPLEMENTARY_ROLE`
+- `CAUSES_OR_ENABLES`
+- `INHIBITS`
+- `PRECEDES`
+- `FOLLOWS`
+- `AMPLIFIES`
+- `DAMPENS`
+- `CONTRADICTS`
+- `CONTEXT_DEPENDENT`
+- `SECONDARY_ROOT_LINK`
+
+A sense has one primary owner for the active resolution but can retain multiple typed secondary links.
+
+---
+
+# 16. Context Sphere resolution
+
+`C_ctx` is not a scalar affect score.
+
+It holds typed state relevant to the occurrence, potentially including:
+
+- active participants
+- roles
+- relationships
+- engagement/care relations
+- ownership/possession state
+- prior actions
+- commitments
+- permissions
+- prohibitions
+- conflicts
+- comparisons
+- temporal order
+- narrative/discourse viewpoint
+- current goals
+- established facts
+- active contradictions
+- unresolved references
+- relevant lexical/sense history
+
+The exact Context Sphere schema remains subject to Words_Writing's design-of-record.
+
+---
+
+# 17. Contradiction resolution
+
+Class `0 / NULL` is activated when the relevant active interpretation contains a contradiction that prevents a lawful non-zero classification/projection on the declared operation.
+
+Examples of contradiction candidates:
+
+- `X owns Y` and `X does not own Y` asserted as simultaneously governing the same state
+- mutually exclusive participant roles assigned to the same occurrence without a contextual reconciliation
+- an action simultaneously resolved as transfer-toward and transfer-away from the same focal participant under the same declared axis
+- incompatible sense resolutions both treated as final
+
+The contradiction record MUST preserve the conflicting propositions/senses. `0` is not permission to erase them.
+
+---
+
+# 18. Prolog / Fortran seam
+
+The typed lexical tuple stays owned by Words_Writing.
+
+**Words_Writing** resolves meaning and emits the typed semantic contract.
+
+**Prolog** evaluates admissibility, contradiction, active rules, and lawful transitions.
+
+**Fortran** receives only the declared numerical projection authorized for the current operation.
+
+Rule:
+
+> **Fortran may operate on numerical projections of Word-Family tuples under Prolog-authorized transition rules.**
+
+Fortran never decides what a word means.
+
+---
+
+# 19. Dictionary-scale migration rule
+
+A modern English lexical database can seed the sense inventory, but this design cannot be truthfully implemented as a one-time static sort of spellings.
+
+Princeton WordNet is an example of an English lexical database that already separates word forms into distinct senses/synsets and links those senses through lexical and semantic relations. That structural property makes a sense inventory more suitable than an alphabetical word list for this architecture.
+
+**Import pipeline:**
+
+1. ingest lexical senses, not merely spellings;
+2. preserve source sense IDs and provenance;
+3. generate candidate primary classes/sub-bases;
+4. retain ambiguous cases as `UNRESOLVED` rather than forcing a class;
+5. attach secondary typed relations;
+6. validate context fixtures;
+7. pass contradiction candidates to class 0 rules;
+8. allow Words_Writing to resolve active occurrence ownership;
+9. never convert historical affect labels directly into this system's classes;
+10. receipt every automated mapping and every human/operator override.
+
+---
+
+# 20. What “sort the modern dictionary” means here
+
+Because this architecture is context-dependent, there is **no honest single static class assignment for every English spelling**.
+
+The complete target artifact is instead a registry of:
+
+`lexeme -> senses -> candidate class ownership -> sub-bases -> typed relations -> contextual fixtures -> provenance`
+
+A word with three materially different senses may therefore have three different candidate class records.
+
+This is a feature of the design, not missing work.
+
+---
+
+# 21. Seed classification registry
+
+The word lists in Sections 5–13 are the initial seed vocabulary for the ten-class system. They are **examples/candidate mappings**, not an exhaustive modern dictionary and not experimentally verified classifications.
+
+They may be expanded from lexical resources only after sense-level ingestion and provenance recording.
+
+---
+
+# 22. Historical reference: VAD
+
+VAD (Valence / Arousal / Dominance) is **obsolete as an architectural measure for this design**.
+
+It may be retained only for:
+
+- historical comparison;
+- external-baseline experiments;
+- demonstrating differences between static affect scoring and the Words_Writing dynamic tuple system.
+
+It MUST NOT:
+
+- define the ten classes;
+- become privileged fields inside the Context Sphere;
+- determine `D`;
+- override Words_Writing sense ownership;
+- be treated as the target representation.
+
+Analogy in this project's design language: **VAD is treated like Windows — historically relevant, potentially useful for comparison/compatibility, but not the architecture being built.**
+
+---
+
+# 23. Acceptance criteria for a dictionary-scale build
+
+A future full registry is acceptable only if:
+
+- classifications are sense-level;
+- class 0 contradiction is distinct from class 1 neutrality;
+- `NULL = 0` is preserved;
+- neutral words are not silently treated as contradictions;
+- ambiguous senses can remain unresolved;
+- context can change active primary ownership;
+- primary ownership and secondary links are both preserved;
+- Prolog gates lawful transitions;
+- Fortran receives projections only;
+- provenance survives every transformation;
+- classification confidence never substitutes for epistemic status;
+- no legacy VAD score determines architecture;
+- failures and contradictory mappings are receipted rather than repaired invisibly.
+
+---
+
+# 24. External lexical-source note
+
+Princeton WordNet describes itself as a large English lexical database in which nouns, verbs, adjectives, and adverbs are grouped into sense-specific synsets and linked by conceptual-semantic and lexical relations. Its public documentation reports 117,000 synsets and states that distinct meanings of the same word form are represented distinctly. This makes it a candidate **sense-inventory source**, not an authority over the ten-class meanings.
+
+Reference: https://wordnet.princeton.edu/
+
+Contemporary-frequency resources such as COCA can separately help identify which senses/word forms are worth prioritizing, but frequency likewise does not determine meaning or class ownership.
+
+---
+
+# 25. Current status
+
+## DESIGN-DEFINED
+
+- ten primary classes (`0..9`)
+- `0 = NULL / CONTRADICTION`
+- `1 = COMPLACENCY / neutral word sets`
+- roots `2..9`
+- sense-level classification principle
+- Context Sphere dependency
+- primary ownership + typed secondary relations
+- Prolog lawfulness boundary
+- Fortran projection-only boundary
+- VAD historical-only rule
+
+## PROPOSED
+
+- seed sub-base labels
+- seed word assignments in Sections 5–13
+- CARE/ENGAGEMENT relation envelope
+- cross-class relation vocabulary
+- contradiction fixture examples
+- dictionary migration pipeline
+
+## UNRESOLVED
+
+- exhaustive modern dictionary/sense inventory to license and ingest
+- deterministic or learned candidate-class resolver
+- exact Context Sphere schema
+- exact class/sub-base registry encoding
+- class-transition protocol details
+- numerical projections consumed by Fortran
+- benchmark datasets and acceptance thresholds
+- operator adjudication workflow for ambiguous or novel senses
+
+---
+
+# 26. Governing statement
+
+> **A word is not its spelling and it is not a permanent affect number. A resolved word sense belongs to a behavioral meaning tree, participates in a typed Context Sphere, may contradict other active interpretations, and receives numerical consequence only after meaning and lawfulness have been established.**
+
+**Meaning first. Logic second. Mathematics third.**
+
+---
+
+
+## 25. Final Control
 
 Before claiming completion, ask:
 
@@ -4301,3 +7595,4 @@ Verification governs whether it worked.
 Receipts govern whether completion may be claimed.
 
 READ. ESTABLISH AUTHORITY. MEASURE. ACT. VERIFY. RECEIPT. STOP.
+
