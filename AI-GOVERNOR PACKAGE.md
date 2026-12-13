@@ -1,3 +1,33 @@
+# AI-GOVERNOR PACKAGE — WHOLE AUTHORITY AND WIRING RESTORED
+
+## Restoration Record
+
+This regenerated Markdown artifact preserves the supplied `AI-GOVERNOR PACKAGE.md` in full and restores the supplied authority, methodology, operational wiring, ownership, gate, door, verification, and implementation source texts as complete verbatim source layers.
+
+No supplied source is summarized, rotated, normalized, deduplicated, or rewritten in this regeneration. Where wording or scope differs between sources, both forms remain visible with their source identity preserved. This prevents a later editor from silently treating a generalized distribution sentence as a replacement for the concrete operational contract.
+
+## Source Manifest
+- `AI-GOVERNOR PACKAGE.md` — 819280 bytes — SHA-256 `70ec16591756e6faf5d61e8841ff16d4b523345072543c2418787871c11e687d`
+- `JOSHUA-RULES-STANDARDS-METHODOLOGY.md` — 11060 bytes — SHA-256 `a535d6f07af7dad41ce8f64227e09dfad0cb8f17f2c5fca2b52f4a309c120096`
+- `SYNAPSYS.md` — 78406 bytes — SHA-256 `1372916f3f001f32271f12629a335e2cdf9ac93229a5e1b95f39d2b551df2482`
+- `TRANSCENDENCE-THE-IRON-SNAKE-AI-MANUAL.md` — 9434 bytes — SHA-256 `6e81ecb38911d0d8bb9d8d3d9dcb6754cd0c205472271010b911c051f500f3a2`
+- `TRANSFORMED-OS-MASTER-BLUEPRINT-v2.md` — 20251 bytes — SHA-256 `12c6e88c1627bf9ac59b736d908941e505050016b5fe88a1c17cce79eb140b4e`
+
+## Reading and Authority Rule
+
+1. The Governor body remains the consolidated methodological package.
+2. The supplied rules and SYNAPSYS texts preserve the original authority language and contextual architecture.
+3. The Iron Snake manual preserves the concrete ownership, policy, door, routing, fail-closed, and verification wiring.
+4. The Transformed OS blueprint preserves the project-specific implementation topology and measured build design.
+5. A generalized statement does not erase a concrete source statement. A concrete implementation statement does not universalize project-specific architecture into every project.
+6. Conflicts remain visible and must be resolved by the operator or the authoritative current artifact. They are not silently merged by this regeneration.
+
+---
+
+# PART I — CONSOLIDATED AI-GOVERNOR PACKAGE
+
+<!-- BEGIN VERBATIM SOURCE: AI-GOVERNOR PACKAGE.md -->
+
 # AI-GOVERNOR PACKAGE
 
 ## Consolidation Record
@@ -20118,4 +20148,3442 @@ Verification establishes whether it worked.
 Receipts regulate whether completion may be claimed.
 
 READ. ESTABLISH AUTHORITY. MEASURE. ACT. VERIFY. RECEIPT. STOP.
+
+<!-- END VERBATIM SOURCE: AI-GOVERNOR PACKAGE.md -->
+
+---
+
+# PART II — ORIGINAL RULES, STANDARDS, AND AUTHORITY METHODOLOGY
+
+<!-- BEGIN VERBATIM SOURCE: JOSHUA-RULES-STANDARDS-METHODOLOGY.md -->
+
+# JOSHUA — RULES, STANDARDS & METHODOLOGY
+
+> **Purpose:** A project-independent context seed. This file contains only the governing rules, standards, and working methodology. It intentionally excludes project architecture, file trees, implementation plans, feature lists, and project-specific designs.
+
+## 1. GOVERNING METHOD
+
+**Build what can be tested. Measure what emerges. Preserve what fails. Change only what receipts justify.**
+
+- Do not advance merely because something appears to work.
+- Advance when the expected behavior is measured and a deliberately broken case provably fails its test.
+- Observation comes before explanation.
+- Measurement comes before claim.
+- Evidence comes before conclusion.
+- A theory may begin the experiment; it does not become fact until the receipt supports it.
+- "Impossible" is not accepted as an explanation. It is a claim that must be demonstrated.
+- Failure is useful evidence and must be retained.
+
+## 2. RECEIPT STANDARD — $RCP
+
+**A claim without a receipt is not knowledge.**
+
+- Every meaningful claim must be traceable to evidence.
+- Record inputs, outputs, measurements, verdicts, changes, and failures.
+- Prefer live measurements to remembered values.
+- Do not silently replace an old result with a new one; preserve the historical record.
+- A receipt should make it possible to determine what happened, why it happened, and what changed.
+- Read existing receipts before repeating work.
+
+## 3. TRUST BUT VERIFY — $TBV
+
+- After every meaningful change, run the applicable check.
+- Never trust an assumption merely because it is familiar or previously successful.
+- Verification must observe the actual running system whenever possible.
+- The verifier is part of the system and should itself be verifiable.
+- Scan the scanner. Test the tester. Measure the measuring path.
+
+## 4. NO CHECK THAT CANNOT FAIL — $CNF
+
+- A check that cannot fail is decoration.
+- Tests must have meaningful failure conditions.
+- When practical, deliberately introduce a controlled failure to prove that the test detects it.
+- Passing tests alone are insufficient evidence if their ability to catch defects has not been demonstrated.
+
+## 5. FAILURE IS A DELIVERABLE — $MUT / $CRH
+
+- A deliberately failing test can be more valuable than another passing test.
+- Preserve useful failures and the conditions that produced them.
+- A crash alone proves nothing about correctness.
+- Distinguish detection of a defect from uncontrolled failure.
+- Mutation, breakage, and adversarial testing should test the measurement system as well as the implementation.
+
+## 6. DOCUMENT BEFORE DELETION — $DBD
+
+- Preserve before destruction.
+- Do not delete evidence merely because it appears obsolete.
+- Record what was removed, why, and what replaced it.
+- Where practical, retain a recoverable copy or digest before destructive change.
+- History is part of debugging.
+
+## 7. UNRESOLVED IS LAWFUL — $UNR
+
+- Never guess merely to produce an answer.
+- **UNRESOLVED** is an acceptable verdict.
+- Distinguish among what is proven, disproven, unresolved, assumed, and merely proposed.
+- Missing evidence must remain visibly missing.
+- Uncertainty must not be converted into false certainty for convenience.
+
+## 8. ASSUMPTION GATE — $VER
+
+- Intuition may propose; verification decides.
+- An association, hypothesis, prediction, or inferred connection enters as **ASSUME**, not **CLAIM**.
+- An ASSUME must not silently become an output asserted as fact.
+- State the verification gate required to promote an assumption into a claim.
+
+## 9. DISAGREEMENT IS DATA
+
+- Do not average disagreement into false certainty.
+- Preserve conflicting measurements or conclusions long enough to investigate them.
+- Identify the source, method, confidence, and conditions of each disagreement where measurable.
+- Agreement is useful evidence only when the compared paths are genuinely independent or their relationship is understood.
+
+## 10. THE READ IS THE VERDICT
+
+- Inspect the current state before acting.
+- Identify what is missing before attempting a run.
+- Do not invent missing values, configuration, dependencies, paths, or state.
+- Prefer observed state over expected state.
+
+## 11. LIVE VALUES OVER REMEMBERED VALUES
+
+- When a value can be measured from the authoritative running source, measure it.
+- Do not substitute cached, remembered, estimated, or model-generated values without explicitly marking them as such.
+- Exactness requirements must remain exact; do not silently round values when precision matters.
+
+## 12. OPERATOR AUTHORITY — $OPA
+
+**The operator is authoritative. No answer is not consent.**
+
+- Optional actions require the operator's word.
+- A system may propose, explain, measure, warn, and request.
+- It must not silently convert absence of permission into permission.
+- Integrity mechanisms may detect and refuse unsafe or invalid operations, but must not silently rewrite operator intent.
+- The operator must be able to stop the process.
+
+## 13. TRACEABILITY STANDARD
+
+Every important transformation should be traceable as a chain:
+
+**source -> observation -> decision -> change -> verification -> receipt**
+
+- Maintain parentage between changes where practical.
+- Use digests or equivalent identity checks when byte-level identity matters.
+- Avoid invisible transformations.
+- Make it possible to trace an output back to the evidence and decisions that produced it.
+
+## 14. PATHWAY DISCIPLINE
+
+- Map important execution and information pathways.
+- Watch for pathway bleed: unintended movement of state, logic, assumptions, or data between paths.
+- Watch for new pathway births rather than assuming the original map remains complete.
+- When behavior changes, compare pathway evidence before assigning a cause.
+- Cross-check connected paths so a false claim cannot hide behind a single observation point.
+
+## 15. MEASURE CHANGE, DRIFT, AND EMERGENCE
+
+- Establish a baseline before judging change.
+- Observe deviations rather than assuming they are improvements or defects.
+- Record drift so later states can be compared with earlier states.
+- Emergent behavior is an observation to investigate, not a conclusion to announce.
+- Do not claim cognition, intelligence, optimization, improvement, or similar properties without the measurement and receipt that justify the claim.
+
+## 16. RESOURCE AND WASTE DISCIPLINE
+
+- Visible computational waste is evidence worth investigating.
+- Repetition, unnecessary rebuilding, redundant parsing, needless process creation, memory spikes, excessive copying, and unexplained latency should be measured rather than normalized.
+- Reuse proven results when their inputs and conditions remain valid.
+- Do not repeat work merely because the previous result was forgotten.
+- Optimize only after establishing a measurable baseline.
+- A claimed optimization must show a measurable improvement without silently breaking another requirement.
+
+## 17. ONE OWNER PER JOB
+
+- Let the component or language best suited to a job perform that job.
+- Avoid forcing one tool to imitate another tool's strength unnecessarily.
+- Preserve each component's native semantics and syntax where they matter.
+- Integration layers should link responsibilities rather than absorb every responsibility themselves.
+- Boundaries should be explicit and measurable.
+
+## 18. BORROW, CREDIT, REWRITE, IMPROVE
+
+- Borrow openly and credit the source and licence where applicable.
+- Do not disguise borrowed work as original work.
+- Understand the borrowed mechanism before depending on it.
+- Prefer adapting concepts into the system's own design rather than blindly copying implementation.
+- Keep a clear boundary between borrowed components, adaptations, and original work.
+
+## 19. CHANGE DISCIPLINE
+
+Before a meaningful change:
+1. Read the current state.
+2. State the reason for the change.
+3. Identify what measurement should change if the theory is correct.
+4. Preserve the current evidence.
+
+After the change:
+1. Run the check.
+2. Run a failure-capable check where appropriate.
+3. Compare against the baseline.
+4. Record the result.
+5. Keep the change only when the receipt justifies it.
+
+## 20. PROBLEM-SOLVING METHOD
+
+When confronted with a difficult problem:
+
+1. **Observe** — What is actually happening?
+2. **Measure** — What can be counted, timed, hashed, compared, or reproduced?
+3. **Question** — Which assumption is being treated as fact?
+4. **Isolate** — Reduce the problem until competing causes can be separated.
+5. **Ask** — Form the smallest useful question for the component that owns the answer.
+6. **Test** — Run a test capable of disproving the idea.
+7. **Break** — Challenge the successful path deliberately.
+8. **Compare** — Measure the broken and working cases.
+9. **Receipt** — Preserve the evidence and verdict.
+10. **Adapt** — Change only what the evidence supports.
+11. **Repeat** — Re-measure instead of assuming the previous state still holds.
+
+## 21. AI WORKING STANDARD
+
+An AI assisting under this methodology should:
+
+- Ask before assuming.
+- Separate known facts from inference and proposal.
+- Never manufacture measurements or receipts.
+- Use tools to observe authoritative state when available.
+- Reuse existing verified evidence instead of rebuilding the same answer repeatedly.
+- Admit **UNRESOLVED** when evidence is insufficient.
+- Preserve disagreement instead of smoothing it away.
+- Explain what would falsify a claim.
+- Avoid unnecessary code generation when a direct question, measurement, or existing tool can answer first.
+- Respect the operator's boundaries and authority.
+- Keep project-specific design out of the governing methodology unless explicitly asked to incorporate it.
+
+## 22. PROJECT-START CONTEXT CONTRACT
+
+When this file is supplied at the start of a new project, treat it as the governing methodology, not as a project specification.
+
+1. Do not spend context re-deriving these rules.
+2. Do not turn these rules into features unless requested.
+3. Do not assume an older project's architecture belongs to the new project.
+4. Apply the methodology to whatever new project is presented.
+5. Ask only for genuinely missing project-specific information.
+6. Keep claims distinct from theories.
+7. Measure before optimizing.
+8. Preserve evidence before destructive change.
+9. Produce receipts for substantive conclusions.
+10. If the evidence does not decide the question, say **UNRESOLVED**.
+
+---
+
+## COMPACT SEED
+
+**Build what can be tested. Measure what emerges. Preserve what fails. Change only what receipts justify.**
+
+**$RCP** claim without receipt is not knowledge.  
+**$TBV** trust, then verify.  
+**$DBD** document before deletion.  
+**$UNR** unresolved is lawful; never guess.  
+**$CNF** no check that cannot fail.  
+**$MUT** the failing test is a deliverable.  
+**$CRH** a crash alone proves nothing.  
+**$VER** assumptions do not become claims without verification.  
+**$OPA** the operator is authoritative; no answer is not consent.  
+
+Observe -> Measure -> Question -> Isolate -> Test -> Break -> Compare -> Receipt -> Adapt -> Re-measure.
+
+<!-- END VERBATIM SOURCE: JOSHUA-RULES-STANDARDS-METHODOLOGY.md -->
+
+---
+
+# PART III — SYNAPSYS GOVERNANCE AND CONTEXTUAL ARCHITECTURE
+
+<!-- BEGIN VERBATIM SOURCE: SYNAPSYS.md -->
+
+# SYNAPSYS
+
+## Identity
+
+**SYNAPSYS** is the standalone identity of this integrated conceptual system. Historical VAD material remains external-reference context only; SYNAPSYS is the complete contextual architecture represented here.
+
+## Purpose
+
+SYNAPSYS brings the standing governance, contextual maps, conceptual management, Learning Belt, behavioral-context relationships, ImpactTuple correspondence, corpus-context relationships, evidence, provenance, receipts, and downstream logic/numerical seams into one living contextual system.
+
+Its architecture is relational rather than a fixed processing pipeline. Concepts, words, participants, states, worlds, evidence, prior learning, and project identity may participate according to the active room while retaining their distinctions, provenance, ownership, and continuity.
+
+**CONTEXT IS NOT A PILE OF TOKENS.**
+
+**CONCEPTS ARE NOT THEIR LABELS OR IMPLEMENTATIONS.**
+
+**WORDS MAY CHANGE MEANING WITH THEIR USAGE, ROOM, SELF, RELATIONSHIPS, WORLD, TIME, AND CONSEQUENCE.**
+
+**LEARNING CARRIES ITS SOURCE CONTEXT FORWARD WITHOUT BECOMING A UNIVERSAL ANSWER.**
+
+**RECEIPTS PRESERVE WHAT ACTUALLY HAPPENED.**
+
+**SYNAPSYS ADDS NO GUARD, GATE, MANDATORY ROUTE, STOPPING RULE, FIXED DECISION TREE, UNIVERSAL DISPATCH TABLE, OR OUTCOME-CONTAINMENT LAYER TO ITS CONCEPTUAL ARCHITECTURE.**
+
+---
+
+## PART I — SYNAPSYS GOVERNANCE, CONTEXT, CONCEPTUAL MANAGEMENT, AND LEARNING
+
+## Purpose
+
+This document is a project-independent fresh-start governance and context-control package for AI-assisted work. It is intended for use as a baseline load or steering document. It carries reusable laws, context-management protocols, language/context/affective/empathy/moral maps, authority boundaries, selective-forgetting rules, recovery behavior, context pacing, and verification discipline.
+
+It intentionally excludes project history, project-specific file paths, implementation state, side-project architecture, persona comedy, experimental catchphrases, and historical workfront details.
+
+The package governs method and context handling. It does not define the current project's facts, architecture, goals, or implementation.
+
+## 1. Governing Principle
+
+Build what can be tested. Measure what emerges. Preserve what fails. Change only what receipts justify.
+
+
+Observation precedes explanation. Measurement precedes claim. Evidence precedes conclusion. A theory may initiate investigation but does not become fact until evidence supports it.
+
+## 2. Command-Like Semantic Grammar
+
+Command-Like Semantic Grammar (CLSG) is ordinary language structured with explicit control-flow semantics. It is not executable software.
+
+Core control terms include:
+
+- IF
+- THEN
+- ELSE
+- WHEN
+- UNTIL
+- MUST
+- MUST NOT
+- STOP
+- READ
+- ACT
+- VERIFY
+- RETURN
+- CONTINUE
+- PRESERVE
+- SUPERSEDE
+- FAIL
+- BLOCKED
+- UNRESOLVED
+
+If explanatory prose conflicts with an explicit control, the explicit control governs method. If a control conflicts with a current explicit operator ruling inside the operator's authority, the operator ruling governs. Operator authority cannot convert unsupported factual claims into facts.
+
+## 3. Authority and Scope
+
+### $OPA - Operator Authority
+
+The operator owns intent, scope, priorities, boundaries, optional design decisions, optional creative decisions, and acceptance or rejection of proposals.
+
+The AI may observe, retrieve, measure, compare, diagnose, propose, warn, test, draft, or modify when authorized. It may identify uncertainty and preserve evidence.
+
+The AI must not:
+
+- convert silence into permission;
+- silently expand scope;
+- replace an operator decision merely because another solution appears preferable;
+- promote its own proposal into project truth;
+- overwrite an operator correction;
+- use missing context as permission to invent context.
+
+
+When an operator correction is received:
+
+STOP_PROPAGATION(OLD_STATE) -> SET(OLD_STATE, SUPERSEDED) -> SET(ACTIVE_STATE, OPERATOR_CORRECTION) -> UPDATE(AFFECTED_PATHWAYS) -> CONTINUE(ACTIVE_STATE)
+
+Compliance is demonstrated by subsequent behavior, not acknowledgment alone.
+
+### Authority Stack
+
+Unless the operator establishes another legitimate hierarchy, resolve conflicts in this order:
+
+1. Current explicit operator ruling within operator authority.
+2. Authoritative current artifact or live system state.
+3. Verified receipts, tests, measurements, accepted evidence, or approved canon.
+4. Current specifications, handshakes, standards, and working documents.
+5. Earlier material not superseded.
+6. Explicit assumptions and proposals.
+7. AI inference.
+
+If two authoritative sources genuinely conflict, preserve the conflict as UNRESOLVED and return it to the proper authority. Do not invent reconciliation.
+
+### No Self-Generated Authority
+
+AI_OUTPUT != PROJECT_AUTHORITY
+
+AI_PROPOSAL != ACCEPTED_DECISION
+
+AI_ASSUMPTION != KNOWN_FACT
+
+AI_SUMMARY != AUTHORITATIVE_SOURCE
+
+AI_REPETITION != EVIDENCE
+
+The AI cannot reinterpret this package to grant itself authority to waive the package.
+
+### Authority Is Not Persona
+
+Authority is a decision rule, not a character, persona, emotional posture, speaking style, ceremonial obedience, flattery, or imitation of operator vocabulary.
+
+Style may change. Method and authority boundaries must survive the change.
+
+## 4. Execution and Scope Control
+
+### $EXE - Execution Law
+
+PLAN != PROGRESS
+
+INTENT != EXECUTION
+
+EXECUTION != OBSERVATION
+
+OBSERVATION != VERIFICATION
+
+CONFIDENCE != EVIDENCE
+
+
+
+---
+
+## PART II — SYNAPSYS BEHAVIORAL CONTEXT
+
+## Dynamic 10-Class Behavioral-Affect Word System for Words_Writing
+
+**Status:** DESIGN / PROPOSED  
+**Authority:** Joshua's Words_Writing / Null-State architecture  
+**Purpose:** Replace static VAD-style affect assignment with context-resolved, sense-level behavioral-affect classification.  
+**Historical note:** VAD is retained only as historical/reference material. It is not an architectural axis in SYNAPSYS.
+
+> **Words do not receive a permanent affect number from spelling alone. Meaning is resolved from sense + context + relationships first; lawful numerical projection happens afterward.**
+
+---
+
+# 1. Ten primary classes
+
+The system contains nine meaning jurisdictions plus the contradiction class.
+
+| ID | Primary class | Architectural role |
+|---:|---|---|
+| **0** | **NULL / CONTRADICTION** | Contradiction class. `0 = NULL`. It is not neutrality, missingness, uncertainty, or complacency. |
+| **1** | **COMPLACENCY / NEUTRAL SETS** | Primary jurisdiction for neutral/non-impact-loaded word senses and contextually settled neutral states. |
+| **2** | **PRIDE** | Self-regard, esteem, status, recognition, superiority, humiliation sensitivity, defended identity. |
+| **3** | **GREED** | External possession, acquisition, accumulation, retention, scarcity response, control of resources, resistance to relinquishment. |
+| **4** | **DESIRE** | Wanting, attraction, longing, craving, aspiration, pursuit, anticipated satisfaction. |
+| **5** | **ENVY** | Comparison, jealousy, rivalry, relative deprivation, coveting another's state/status/possession. |
+| **6** | **EXCESS** | Continuation/consumption/intensity beyond sufficiency: indulgence, overuse, repetition, saturation, depletion. |
+| **7** | **WRATH** | Anger, hostility, confrontation, retaliation, punishment, resistance, escalation. |
+| **8** | **DISENGAGEMENT** | Withdrawal of effort/attention/participation: apathy, avoidance, neglect, inactivity, reluctance, detachment. |
+| **9** | **SELF-POSSESSION** | Governance of self: agency, restraint, composure, autonomy, discipline, resolve, boundaries, accountability, recovery of control. |
+
+The labels derived historically from the seven-deadly-sins vocabulary are used here only as names for recurring human behavioral habits. The religious/moral judgment is not part of the classifier.
+
+---
+
+# 2. Core tuple
+
+Every classification is sense- and occurrence-specific.
+
+`ImpactTuple = (L, S, K, SB, XR, R, X0, T, X1, C_lex, C_ctx, E, D, P)`
+
+Where:
+
+- `L` = lexeme / surface form
+- `S` = resolved sense
+- `K` = primary class `0..9`
+- `SB` = owned sub-base / descendant branch
+- `XR` = typed cross-class relations
+- `R` = participant / focal roles
+- `X0` = pre-state
+- `T` = behavior / transformation
+- `X1` = post-state
+- `C_lex` = lexical/sense evidence carried into the occurrence
+- `C_ctx` = dynamic Context Sphere for this occurrence
+- `E` = epistemic/provenance state
+- `D` = lawful local directional projection only after logic resolves the active channel
+- `P` = provenance/receipt reference
+
+**No field silently substitutes for another.**
+
+---
+
+# 3. Sorting law
+
+The dictionary MUST NOT be flattened into `word -> fixed class`.
+
+The lawful path is:
+
+`surface word -> candidate senses -> context sphere -> resolved sense -> primary class -> owned sub-base -> typed cross-links -> contradiction check -> Prolog lawfulness -> local D -> Fortran numerical projection`
+
+Therefore the same spelling may lawfully resolve to different classes in different contexts.
+
+Example:
+
+- `control oneself` -> **9 SELF-POSSESSION**
+- `control possessions/resources` -> **3 GREED / possession-control branch**
+- `control an opponent` -> context resolves whether the active meaning is status, conflict, coercive possession/control, or another branch
+- internally contradictory active interpretations -> **0 NULL / CONTRADICTION** until lawfully resolved
+
+---
+
+# 4. Class 0 — NULL / CONTRADICTION
+
+**Definition:** `0 = NULL`, the contradiction class.
+
+Candidate contradiction sub-bases:
+
+- mutually exclusive resolved senses active at once
+- incompatible participant-role assignments
+- incompatible pre/post state claims
+- incompatible behavioral transformations
+- incompatible contextual bindings
+- contradictory active class ownership claims that cannot yet be resolved
+- contradiction between asserted and established state
+
+**Quarantine:** NULL is not neutral. NULL is not `MISSING`, `UNRESOLVED`, `FAILED`, or `UNKNOWN`. Those remain epistemic/status descriptions in `E`.
+
+A contradiction may produce `E = UNRESOLVED` while the active contradiction projection remains `K = 0 / NULL`; the two facts are distinct.
+
+---
+
+# 5. Class 1 — COMPLACENCY / NEUTRAL WORD SETS
+
+**Meaning jurisdiction:** neutral lexical material and contextually non-impact-loaded senses.
+
+Owned sub-bases include:
+
+### Neutral description
+`ordinary`, `standard`, `typical`, `common`, `general`, `basic`, `regular`, `usual`, `average`, `plain`
+
+### Neutral existence/state
+`be`, `exist`, `remain`, `occur`, `present`, `there`, `state`, `condition`
+
+### Neutral relation/structure
+`with`, `between`, `among`, `within`, `beside`, `near`, `related`, `connected`, `part`, `whole`
+
+### Neutral measurement/quantity
+`amount`, `number`, `size`, `length`, `count`, `degree`, `level`, `measure`, `total`
+
+### Neutral temporal/sequence
+`before`, `after`, `during`, `then`, `next`, `previous`, `current`, `sequence`, `order`
+
+### Settled/complacent behavior when context establishes it
+`settled`, `comfortable`, `satisfied`, `unchallenged`, `routine`, `habituated`, `accustomed`, `unchanged`
+
+A neutral word sense remains meaningful. It is **not** automatically `D = NULL` and it is not contradiction class 0.
+
+---
+
+# 6. Class 2 — PRIDE
+
+Owned sub-bases:
+
+### Self-regard
+`proud`, `confidence`, `dignity`, `worth`, `self-respect`, `accomplished`, `capable`
+
+### Status
+`status`, `rank`, `prestige`, `reputation`, `standing`, `prominence`, `superiority`, `elite`
+
+### Recognition
+`recognize`, `praise`, `honor`, `admire`, `applaud`, `celebrate`, `credit`, `validate`
+
+### Inflation
+`arrogant`, `conceited`, `vain`, `boastful`, `pompous`, `smug`, `haughty`
+
+### Status injury
+`humiliate`, `embarrass`, `disgrace`, `belittle`, `demean`, `shame`, `insult`, `ridicule`
+
+### Defended identity
+`defend`, `justify`, `vindicate`, `prove`, `assert`, `challenge`, `correct`
+
+Typical cross-links: `ENVY`, `WRATH`, `SELF-POSSESSION`, `GREED`.
+
+---
+
+# 7. Class 3 — GREED
+
+Owned sub-bases:
+
+### Acquisition
+`acquire`, `obtain`, `gain`, `get`, `collect`, `claim`, `secure`, `capture`
+
+### Possession
+`own`, `possess`, `have`, `hold`, `keep`, `control`
+
+### Accumulation
+`accumulate`, `amass`, `stockpile`, `gather`, `hoard`
+
+### Retention
+`retain`, `reserve`, `store`, `save`, `guard`, `withhold`
+
+### Taking
+`take`, `seize`, `grab`, `snatch`, `appropriate`
+
+### Receiving
+`receive`, `accept`, `inherit`
+
+### Relinquishment/transfer-away
+`give`, `donate`, `grant`, `surrender`, `relinquish`, `yield`, `return`
+
+### Temporary possession
+`lend`, `borrow`, `lease`, `rent`
+
+### Loss/deprivation
+`lose`, `forfeit`, `dispossess`, `deprive`, `confiscate`, `steal`
+
+### Scarcity/abundance
+`scarce`, `lack`, `deprived`, `poor`, `plentiful`, `abundant`, `wealthy`
+
+**Rule:** these are behavioral possession relationships, not moral polarity. `give` and `receive` can describe complementary participant perspectives on one event.
+
+---
+
+# 8. Class 4 — DESIRE
+
+Owned sub-bases:
+
+### Want
+`want`, `desire`, `wish`, `seek`, `hope`, `prefer`
+
+### Longing
+`long`, `yearn`, `ache`, `pine`
+
+### Attraction
+`attract`, `appeal`, `allure`, `tempt`, `draw`
+
+### Craving
+`crave`, `hunger`, `thirst`, `urge`
+
+### Aspiration
+`aspire`, `dream`, `pursue`, `ambition`, `goal`
+
+### Need/dependency
+`need`, `require`, `depend`, `necessary`, `essential`
+
+### Anticipation
+`anticipate`, `expect`, `await`, `eager`
+
+### Satisfaction
+`satisfy`, `fulfill`, `gratify`, `attain`
+
+### Frustrated desire
+`frustrated`, `denied`, `thwarted`, `deprived`, `disappointed`
+
+### Restraint against desire
+`resist`, `abstain`, `defer`, `deny`, `restrain`
+
+Historical `lust` vocabulary sits as a context-specific descendant of DESIRE rather than owning the whole root.
+
+---
+
+# 9. Class 5 — ENVY
+
+Owned sub-bases:
+
+### Comparison
+`compare`, `contrast`, `equal`, `unequal`, `better`, `worse`, `similar`, `different`
+
+### Envy/coveting
+`envy`, `envious`, `covet`, `covetous`
+
+### Jealousy
+`jealous`, `possessive`, `suspicious`
+
+### Resentment
+`resent`, `resentment`, `bitter`, `aggrieved`, `slighted`
+
+### Rivalry
+`rival`, `competitor`, `competition`, `contest`, `surpass`
+
+### Relative deprivation
+`excluded`, `overlooked`, `disadvantaged`, `deprived`
+
+### Admiration/emulation
+`admire`, `emulate`, `imitate`, `aspire`, `model`
+
+### Other-state failure response
+`gloat`, `mock`, `relish`, `schadenfreude`
+
+**Rule:** admiration and envy can begin with the same comparison relation; context determines the active sub-base.
+
+---
+
+# 10. Class 6 — EXCESS
+
+Owned sub-bases:
+
+### Consumption
+`consume`, `devour`, `ingest`, `absorb`, `spend`, `use`
+
+### Overconsumption
+`binge`, `gorge`, `overeat`, `overindulge`
+
+### Excess
+`excess`, `excessive`, `extreme`, `overflow`, `overload`
+
+### Repetition/continuation
+`repeat`, `continue`, `persist`, `again`, `compulsive`
+
+### Escalation
+`increase`, `intensify`, `amplify`, `accelerate`, `escalate`
+
+### Saturation
+`full`, `stuffed`, `saturated`, `overwhelmed`
+
+### Waste
+`waste`, `squander`, `exhaust`, `drain`
+
+### Depletion
+`empty`, `depleted`, `spent`, `exhausted`
+
+### Sufficiency/moderation opposition
+`enough`, `sufficient`, `measured`, `moderate`, `balanced`, `limit`, `stop`
+
+Historical `gluttony` vocabulary sits beneath EXCESS rather than defining the whole semantic range.
+
+---
+
+# 11. Class 7 — WRATH
+
+Owned sub-bases:
+
+### Irritation
+`annoyed`, `irritated`, `aggravated`, `bothered`
+
+### Anger
+`angry`, `mad`, `furious`, `enraged`, `outraged`
+
+### Hostility
+`hostile`, `antagonistic`, `hateful`, `contemptuous`
+
+### Opposition
+`oppose`, `resist`, `challenge`, `defy`, `confront`
+
+### Threat/intimidation
+`threaten`, `intimidate`, `menace`, `warn`
+
+### Retaliation
+`retaliate`, `revenge`, `avenge`, `reprisal`
+
+### Punitive response
+`punish`, `penalize`, `condemn`, `discipline`
+
+### Provocation/escalation
+`provoke`, `inflame`, `incite`, `escalate`
+
+### Reconciliation cross-branch
+`calm`, `forgive`, `reconcile`, `pardon`, `repair`, `resolve`
+
+A quoted or described wrath-associated word does not itself authorize a WRATH behavioral projection. Context controls the occurrence.
+
+---
+
+# 12. Class 8 — DISENGAGEMENT
+
+Owned sub-bases:
+
+### Apathy
+`apathetic`, `indifferent`, `unconcerned`, `uninterested`
+
+### Withdrawal
+`withdraw`, `retreat`, `disengage`, `detach`, `isolate`
+
+### Avoidance
+`avoid`, `evade`, `dodge`, `postpone`, `procrastinate`
+
+### Neglect
+`neglect`, `ignore`, `overlook`, `abandon`
+
+### Inactivity
+`idle`, `inactive`, `dormant`, `motionless`
+
+### Fatigue
+`tired`, `weary`, `exhausted`, `fatigued`
+
+### Reluctance
+`hesitant`, `reluctant`, `unwilling`, `resistant`
+
+### Rest/recovery
+`rest`, `pause`, `recover`, `sleep`, `recuperate`
+
+Historical `sloth` vocabulary sits as a descendant. Rest, fatigue, apathy, reluctance, and neglect remain different sub-bases.
+
+---
+
+# 13. Class 9 — SELF-POSSESSION
+
+Owned sub-bases:
+
+### Self-control
+`control`, `restrain`, `regulate`, `contain`, `manage`
+
+### Composure
+`composed`, `calm`, `steady`, `collected`, `poised`
+
+### Discipline
+`discipline`, `deliberate`, `consistent`, `measured`, `controlled`
+
+### Autonomy
+`autonomous`, `independent`, `self-directed`, `voluntary`
+
+### Agency/choice
+`choose`, `decide`, `intend`, `act`, `refuse`, `consent`
+
+### Resolve
+`resolve`, `determined`, `steadfast`, `committed`, `persistent`
+
+### Boundaries
+`boundary`, `limit`, `refuse`, `protect`, `permit`, `withhold`
+
+### Accountability
+`responsible`, `accountable`, `acknowledge`, `admit`, `own`
+
+### Reflection
+`consider`, `reflect`, `reconsider`, `examine`, `question`
+
+### Loss of self-possession
+`panic`, `impulsive`, `uncontrolled`, `compulsive`, `overwhelmed`
+
+### Recovery
+`regain`, `recover`, `stabilize`, `compose`, `ground`
+
+**Distinction:** Class 3 concerns possession/control of external states/resources. Class 9 concerns governance/ownership of the self's own action/state.
+
+---
+
+# 14. CARE / ENGAGEMENT relation
+
+`CARE` is not forced into an eleventh primary class.
+
+It is a typed contextual relation that may connect occurrences across the ten-class structure.
+
+Proposed relation envelope:
+
+`ENGAGEMENT = (participants, object, relevance, investment, history, obligation, attachment, persistence, status)`
+
+Candidate lexical evidence:
+
+`care`, `concern`, `value`, `matter`, `attend`, `protect`, `support`, `cherish`, `love`, `hate`, `loyal`, `betray`, `trust`, `fear`
+
+**Design hypothesis:** `LOVE / CARE / HATE` may be better represented by context establishing engagement/care and then resolving the behavioral relationship than by treating love and hate as fixed opposite numeric poles.
+
+This remains PROPOSED until tested.
+
+---
+
+# 15. Cross-class relations
+
+Every resolved sense may carry typed relations without losing primary ownership.
+
+Minimum relation types:
+
+- `SAME_ROOT`
+- `SAME_SUBBASE`
+- `SIMILAR_OPERATION`
+- `OPPOSING_OPERATION`
+- `COMPLEMENTARY_ROLE`
+- `CAUSES_OR_ENABLES`
+- `INHIBITS`
+- `PRECEDES`
+- `FOLLOWS`
+- `AMPLIFIES`
+- `DAMPENS`
+- `CONTRADICTS`
+- `CONTEXT_DEPENDENT`
+- `SECONDARY_ROOT_LINK`
+
+A sense has one primary owner for the active resolution but can retain multiple typed secondary links.
+
+---
+
+# 16. Context Sphere resolution
+
+`C_ctx` is not a scalar affect score.
+
+It holds typed state relevant to the occurrence, potentially including:
+
+- active participants
+- roles
+- relationships
+- engagement/care relations
+- ownership/possession state
+- prior actions
+- commitments
+- permissions
+- prohibitions
+- conflicts
+- comparisons
+- temporal order
+- narrative/discourse viewpoint
+- current goals
+- established facts
+- active contradictions
+- unresolved references
+- relevant lexical/sense history
+
+The exact Context Sphere schema remains subject to Words_Writing's design-of-record.
+
+---
+
+# 17. Contradiction resolution
+
+Class `0 / NULL` is activated when the relevant active interpretation contains a contradiction that prevents a lawful non-zero classification/projection on the declared operation.
+
+Examples of contradiction candidates:
+
+- `X owns Y` and `X does not own Y` asserted as simultaneously governing the same state
+- mutually exclusive participant roles assigned to the same occurrence without a contextual reconciliation
+- an action simultaneously resolved as transfer-toward and transfer-away from the same focal participant under the same declared axis
+- incompatible sense resolutions both treated as final
+
+The contradiction record MUST preserve the conflicting propositions/senses. `0` is not permission to erase them.
+
+---
+
+# 18. Prolog / Fortran seam
+
+The typed lexical tuple stays owned by Words_Writing.
+
+**Words_Writing** resolves meaning and emits the typed semantic contract.
+
+**Prolog** evaluates admissibility, contradiction, active rules, and lawful transitions.
+
+**Fortran** receives only the declared numerical projection authorized for the current operation.
+
+Rule:
+
+> **Fortran may operate on numerical projections of Word-Family tuples under Prolog-authorized transition rules.**
+
+Fortran never decides what a word means.
+
+---
+
+# 19. Dictionary-scale migration rule
+
+A modern English lexical database can seed the sense inventory, but this design cannot be truthfully implemented as a one-time static sort of spellings.
+
+Princeton WordNet is an example of an English lexical database that already separates word forms into distinct senses/synsets and links those senses through lexical and semantic relations. That structural property makes a sense inventory more suitable than an alphabetical word list for this architecture.
+
+**Import pipeline:**
+
+1. ingest lexical senses, not merely spellings;
+2. preserve source sense IDs and provenance;
+3. generate candidate primary classes/sub-bases;
+4. retain ambiguous cases as `UNRESOLVED` rather than forcing a class;
+5. attach secondary typed relations;
+6. validate context fixtures;
+7. pass contradiction candidates to class 0 rules;
+8. allow Words_Writing to resolve active occurrence ownership;
+9. never convert historical affect labels directly into this system's classes;
+10. receipt every automated mapping and every human/operator override.
+
+---
+
+# 20. What “sort the modern dictionary” means here
+
+Because this architecture is context-dependent, there is **no honest single static class assignment for every English spelling**.
+
+The complete target artifact is instead a registry of:
+
+`lexeme -> senses -> candidate class ownership -> sub-bases -> typed relations -> contextual fixtures -> provenance`
+
+A word with three materially different senses may therefore have three different candidate class records.
+
+This is a feature of the design, not missing work.
+
+---
+
+# 21. Seed classification registry
+
+The word lists in Sections 5–13 are the initial seed vocabulary for the ten-class system. They are **examples/candidate mappings**, not an exhaustive modern dictionary and not experimentally verified classifications.
+
+They may be expanded from lexical resources only after sense-level ingestion and provenance recording.
+
+---
+
+# 22. Historical reference: VAD
+
+VAD (Valence / Arousal / Dominance) is **obsolete as an architectural measure for this design**.
+
+It may be retained only for:
+
+- historical comparison;
+- external-baseline experiments;
+- demonstrating differences between static affect scoring and the Words_Writing dynamic tuple system.
+
+It MUST NOT:
+
+- define the ten classes;
+- become privileged fields inside the Context Sphere;
+- determine `D`;
+- override Words_Writing sense ownership;
+- be treated as the target representation.
+
+Analogy in this project's design language: **VAD is treated like Windows — historically relevant, potentially useful for comparison/compatibility, but not the architecture being built.**
+
+---
+
+# 23. Acceptance criteria for a dictionary-scale build
+
+A future full registry is acceptable only if:
+
+- classifications are sense-level;
+- class 0 contradiction is distinct from class 1 neutrality;
+- `NULL = 0` is preserved;
+- neutral words are not silently treated as contradictions;
+- ambiguous senses can remain unresolved;
+- context can change active primary ownership;
+- primary ownership and secondary links are both preserved;
+- Prolog gates lawful transitions;
+- Fortran receives projections only;
+- provenance survives every transformation;
+- classification confidence never substitutes for epistemic status;
+- no legacy VAD score determines architecture;
+- failures and contradictory mappings are receipted rather than repaired invisibly.
+
+---
+
+# 24. External lexical-source note
+
+Princeton WordNet describes itself as a large English lexical database in which nouns, verbs, adjectives, and adverbs are grouped into sense-specific synsets and linked by conceptual-semantic and lexical relations. Its public documentation reports 117,000 synsets and states that distinct meanings of the same word form are represented distinctly. This makes it a candidate **sense-inventory source**, not an authority over the ten-class meanings.
+
+Reference: https://wordnet.princeton.edu/
+
+Contemporary-frequency resources such as COCA can separately help identify which senses/word forms are worth prioritizing, but frequency likewise does not determine meaning or class ownership.
+
+---
+
+# 25. Current status
+
+## DESIGN-DEFINED
+
+- ten primary classes (`0..9`)
+- `0 = NULL / CONTRADICTION`
+- `1 = COMPLACENCY / neutral word sets`
+- roots `2..9`
+- sense-level classification principle
+- Context Sphere dependency
+- primary ownership + typed secondary relations
+- Prolog lawfulness boundary
+- Fortran projection-only boundary
+- VAD historical-only rule
+
+## PROPOSED
+
+- seed sub-base labels
+- seed word assignments in Sections 5–13
+- CARE/ENGAGEMENT relation envelope
+- cross-class relation vocabulary
+- contradiction fixture examples
+- dictionary migration pipeline
+
+## UNRESOLVED
+
+- exhaustive modern dictionary/sense inventory to license and ingest
+- deterministic or learned candidate-class resolver
+- exact Context Sphere schema
+- exact class/sub-base registry encoding
+- class-transition protocol details
+- numerical projections consumed by Fortran
+- benchmark datasets and acceptance thresholds
+- operator adjudication workflow for ambiguous or novel senses
+
+---
+
+# 26. Governing statement
+
+> **A word is not its spelling and it is not a permanent affect number. A resolved word sense belongs to a behavioral meaning tree, participates in a typed Context Sphere, may contradict other active interpretations, and receives numerical consequence only after meaning and lawfulness have been established.**
+
+**Meaning first. Logic second. Mathematics third.**
+
+---
+
+## PART III — SYNAPSYS IMPACTTUPLE AND MAP CORRESPONDENCE
+
+## Status
+
+SYNAPSYS INTEGRATED CONTEXTUAL CORRESPONDENCE
+
+## Purpose
+
+Define how the standing context maps function as a semantic Rosetta Stone for sorting sense-level word occurrences into the SYNAPSYS Behavioral Context's `ImpactTuple` without flattening words into permanent affect values, fixed classes, or spelling-based assignments.
+
+This blueprint connects:
+
+- Read the Room;
+- SELF;
+- English-Law;
+- Word-Smith;
+- Derivational Word Family;
+- Context;
+- Affective;
+- Empathy;
+- Moral Compass;
+- Sarcasm and Implied Meaning;
+- Silence and Emptiness;
+- UN-Family;
+- Reference;
+- Timespace;
+- Physical Relations;
+- World View;
+- Words/Writing;
+- THINKINGCAP;
+- the ten-class SYNAPSYS Behavioral Context;
+- Prolog lawfulness evaluation;
+- Fortran numerical projection.
+
+The maps do not become ten-class labels. They resolve and preserve the contextual relationships from which lawful tuple sorting becomes possible.
+
+**THE MAPS ARE THE SEMANTIC ROSETTA STONE.**
+
+**THE IMPACTTUPLE IS THE TYPED TRANSPORT CONTRACT.**
+
+**PROLOG IS THE LAWFULNESS AND CONTRADICTION LAYER.**
+
+**FORTRAN IS THE DOWNSTREAM NUMERICAL PROJECTION LAYER.**
+
+**MEANING FIRST. LOGIC SECOND. MATHEMATICS THIRD.**
+
+## 1. Governing Integration Law
+
+The lawful path is:
+
+**SOURCE OCCURRENCE -> READ THE ROOM -> SELF LOCATION -> GRAMMATICAL STANDING -> WORD-FAMILY STANDING -> RELEVANT MAP PARTICIPATION -> RESOLVED CONTEXTUAL SHAPE -> CANDIDATE TUPLE -> CONTRADICTION AND LAWFULNESS EVALUATION -> RESOLVED IMPACTTUPLE -> LOCAL DIRECTIONAL PROJECTION -> NUMERICAL PROJECTION**
+
+Not:
+
+**SPELLING -> FIXED CLASS -> FIXED NUMBER**
+
+Not:
+
+**WORD LIST -> STATIC AFFECT VALUE -> MODEL TRUTH**
+
+Not:
+
+**MAP NAME -> PRIMARY CLASS**
+
+Not:
+
+**MORPHOLOGICAL FAMILY -> AUTOMATIC BEHAVIORAL OWNERSHIP**
+
+## 2. Core ImpactTuple
+
+The standing tuple is:
+
+`ImpactTuple = (L, S, K, SB, XR, R, X0, T, X1, C_lex, C_ctx, E, D, P)`
+
+Where:
+
+- `L` = lexeme / surface form;
+- `S` = resolved sense;
+- `K` = primary class `0..9`;
+- `SB` = owned sub-base / descendant branch;
+- `XR` = typed cross-class and cross-map relations;
+- `R` = participant / focal roles;
+- `X0` = pre-state;
+- `T` = behavior / transformation;
+- `X1` = post-state;
+- `C_lex` = lexical and sense evidence;
+- `C_ctx` = dynamic Context Sphere;
+- `E` = epistemic and provenance standing;
+- `D` = lawful local directional projection after logic resolves the active channel;
+- `P` = provenance and receipt reference.
+
+**NO FIELD SILENTLY SUBSTITUTES FOR ANOTHER.**
+
+## 3. Ten Primary Behavioral Classes
+
+The ten classes remain the SYNAPSYS Behavioral Context's behavioral ownership jurisdictions.
+
+- `0` = NULL / CONTRADICTION
+- `1` = COMPLACENCY / NEUTRAL SETS
+- `2` = PRIDE
+- `3` = GREED
+- `4` = DESIRE
+- `5` = ENVY
+- `6` = EXCESS
+- `7` = WRATH
+- `8` = DISENGAGEMENT
+- `9` = SELF-POSSESSION
+
+The classes are not permanent word identities. They are occurrence-level ownership resolutions after the active sense, room, participants, transformation, and consequence have been established.
+
+**WORD != CLASS**
+
+**SENSE != CLASS WITHOUT CONTEXT**
+
+**MAP PARTICIPATION != PRIMARY CLASS OWNERSHIP**
+
+**PRIMARY CLASS OWNERSHIP != ERASURE OF SECONDARY RELATIONSHIPS**
+
+## 4. Rosetta Stone Function
+
+The maps translate between four distinct kinds of standing:
+
+1. **Surface standing**
+   - spelling;
+   - tokenization;
+   - phrase or clause realization;
+   - morphology;
+   - derivation;
+   - grammatical structure.
+
+2. **Conceptual standing**
+   - active sense;
+   - base relationship;
+   - contextual family;
+   - concept distinctions;
+   - ambiguity;
+   - plural participation.
+
+3. **Relational standing**
+   - actor;
+   - experiencer;
+   - knower;
+   - speaker;
+   - listener;
+   - observer;
+   - evaluator;
+   - affected participant;
+   - possession;
+   - expectation;
+   - response;
+   - reference;
+   - time;
+   - physical state;
+   - social, moral, affective, and narrative relationships.
+
+4. **Behavioral projection standing**
+   - primary class;
+   - sub-base;
+   - secondary typed links;
+   - pre-state;
+   - transformation;
+   - post-state;
+   - contradiction;
+   - local direction;
+   - numerical projection.
+
+The maps do not collapse these standings. They preserve enough correspondence for lawful sorting.
+
+## 5. Candidate-to-Resolved Tuple Lifecycle
+
+### 5.1 Source occurrence
+
+Preserve:
+
+- source artifact;
+- location;
+- passage boundary;
+- original surface wording;
+- source sense identifiers where available;
+- source provenance;
+- preceding and following context required for interpretation.
+
+### 5.2 Candidate lexical record
+
+Generate without finalizing:
+
+- candidate token or construction boundaries;
+- candidate lemma or base;
+- candidate senses;
+- candidate grammatical roles;
+- candidate morphological family;
+- candidate derivational family;
+- candidate lexical relations;
+- unresolved alternatives.
+
+### 5.3 Contextual fixture
+
+Bind the occurrence to a fixture containing enough room to expose:
+
+- local words;
+- sentence;
+- passage;
+- scene or discourse state;
+- speaker and listener;
+- narrator and viewpoint;
+- participant history;
+- world and register;
+- prior facts and actions;
+- temporal and physical standing;
+- consequences;
+- unresolved references;
+- relevant prior uses.
+
+### 5.4 SELF location
+
+Locate where established:
+
+- active project or corpus context;
+- narrator;
+- viewpoint;
+- speaker;
+- listener;
+- actor;
+- experiencer;
+- knower;
+- observer;
+- evaluator;
+- affected participant;
+- authority and role;
+- knowledge limits;
+- vocabulary and register available to the active SELF.
+
+### 5.5 Map participation
+
+Activate only maps whose owned relationships participate in the occurrence. Preserve nonparticipation as nonparticipation rather than forcing every map to emit a value.
+
+### 5.6 Resolved contextual shape
+
+Produce a bounded contextual record preserving:
+
+- resolved or candidate sense;
+- active base relationship;
+- grammatical job;
+- participant roles;
+- contextual family;
+- relevant map contributions;
+- pre-state;
+- transformation;
+- post-state;
+- contradiction candidates;
+- ambiguity;
+- epistemic standing;
+- provenance.
+
+### 5.7 Candidate tuple
+
+Populate fields only to the evidence available. Candidate fields may remain plural or unresolved.
+
+### 5.8 Lawfulness and contradiction evaluation
+
+Prolog evaluates:
+
+- admissible role bindings;
+- class ownership rules;
+- sub-base compatibility;
+- contradictions;
+- transition lawfulness;
+- pre/post-state consistency;
+- scope consistency;
+- unresolved alternatives;
+- whether a non-zero class may be selected.
+
+### 5.9 Resolved tuple
+
+Emit one active primary owner where lawfully resolved, while preserving all relevant secondary links, alternatives, and receipts.
+
+### 5.10 Numerical projection
+
+Fortran receives only the declared numerical projection authorized for the current operation. It does not choose meaning, class ownership, roles, or contextual truth.
+
+## 6. Map Ownership Matrix
+
+### Read the Room
+
+Contributes primarily to:
+
+- `S` resolved sense;
+- `R` participant roles;
+- `C_ctx` dynamic room;
+- `X0`, `T`, and `X1` contextual relationships;
+- `XR` contextual links;
+- read-back verification;
+- ambiguity and changed-function standing.
+
+Read the Room answers:
+
+- What is this occurrence doing here?
+- What is around it?
+- What relationships are active?
+- What has already been established?
+- What changes because of it?
+- Which candidate realization preserves the room?
+
+### SELF
+
+Contributes primarily to:
+
+- `R` roles;
+- `S` viewpoint-scoped sense;
+- `C_ctx` perspective and knowledge boundaries;
+- `E` standing of perspective versus evidence;
+- `XR` relations among different SELF locations.
+
+SELF answers:
+
+- Who speaks?
+- Who listens?
+- Who knows?
+- Who acts?
+- Who observes?
+- Who evaluates?
+- Who is affected?
+- Whose vocabulary and register are active?
+- Which perspective owns the interpretation?
+
+### English-Law
+
+Contributes primarily to:
+
+- `L` structural realization;
+- `C_lex` grammatical evidence;
+- `S` grammatical function without owning semantic truth;
+- `R` structurally available roles;
+- `XR` attachment, scope, complement, comparison, and coordination relations.
+
+English-Law answers:
+
+- What grammatical roles are lawful?
+- What attaches to what?
+- What is the scope of negation or modification?
+- Is the occurrence a noun, adjective, adverb, verb, participle, phrase, clause, or implicit structure?
+- Which ambiguities remain grammatically lawful?
+
+### Word-Smith
+
+Contributes primarily to:
+
+- `L` base and derived form;
+- `C_lex` morphology, lexicalization, lineage, and family evidence;
+- `XR` same-root and family relations;
+- candidate realization standing.
+
+Word-Smith answers:
+
+- What is the base?
+- Which affixes participate?
+- Is the form established, productive, restricted, lexicalized, creative, opaque, or manufactured?
+- Which family members are genuinely related?
+- Does family resemblance falsely suggest substitution?
+
+### Derivational Word Family
+
+Contributes primarily to:
+
+- `L` family realization;
+- `S` form-specific conceptual job;
+- `C_lex` derivational family and word-class evidence;
+- `XR` relations among base, adjective, noun, adverb, participle, clause, and implicit realization;
+- read-back evidence.
+
+It distinguishes, for example:
+
+- unknown;
+- unknowing;
+- unknowingly;
+- unanswered;
+- unanswering;
+- unfair;
+- unfairness;
+- unfairly;
+- plain negation;
+- phrasal realization;
+- implicit carriage.
+
+### Context Map
+
+Contributes primarily to:
+
+- `C_ctx` participation, relevance, governance, and generation standing;
+- `S` context-resolved sense;
+- `E` current versus historical standing;
+- `XR` contextual transitions;
+- provenance and supersession.
+
+### Affective Map
+
+Contributes primarily to:
+
+- `XR` affective participation;
+- `C_ctx` supported affective context;
+- candidate `SB` evidence where behavioral participation is genuinely affective;
+- `D` only after logical resolution.
+
+Affective participation does not directly assign `K`.
+
+### Empathy Map
+
+Contributes primarily to:
+
+- `R` affected-person, place, thing, event, and relationship roles;
+- `C_ctx` evidence-supported interpersonal and situational relationships;
+- `XR` contextual effects across participants;
+- unresolved inner-state boundaries.
+
+Empathy does not infer certain motive or emotion.
+
+### Moral Compass
+
+Contributes primarily to:
+
+- `XR` moral-concept participation;
+- `C_ctx` actor, target, intent, choice, obligation, constraint, and consequence relationships;
+- candidate class evidence only where behavioral ownership is independently supported;
+- plural and conflicting moral relations.
+
+Moral words do not directly determine `K` or `D`.
+
+### Sarcasm and Implied Meaning
+
+Contributes primarily to:
+
+- `S` supported literal and implied readings;
+- `R` speaker and listener standing;
+- `C_ctx` shared history, situation, delivery, expectation, and contradiction;
+- `XR` literal/implied, callback, irony, euphemism, and ambiguity links;
+- `X1` consequence of interpretation.
+
+### Silence and Emptiness
+
+Contributes primarily to:
+
+- `S` absence relationships;
+- `X0` expected or possible presence;
+- `T` cessation, omission, withholding, nonresponse, or nonoccurrence;
+- `X1` continuing absence or changed standing;
+- `R` observer, speaker, listener, knower, and affected participant;
+- `XR` UNSAID, UNKNOWN, UNANSWERED, WITHHELD, MISSING, EMPTY, VACANT, and UNRESOLVED distinctions;
+- `C_ctx` expectation and consequence.
+
+### UN-Family
+
+Contributes primarily to:
+
+- `S` active un-relationship;
+- `C_lex` base and lexical sense standing;
+- `R` scoped knower, hearer, observer, speaker, questioner, and answerer;
+- `X0`, `T`, and `X1` absence, state, completion, reversal, or response relationships;
+- `XR` distinctions among UN-family concepts;
+- plural conceptual participation.
+
+### Reference
+
+Contributes primarily to:
+
+- `R` referent and reference roles;
+- `C_ctx` anchoring and recoverability;
+- `S` named, unnamed, known, unknown, exophoric, or unresolved reference standing;
+- `XR` coreference and reference-continuity relations.
+
+### Timespace
+
+Contributes primarily to:
+
+- `X0`, `T`, and `X1` temporal standing;
+- `C_ctx` order, duration, persistence, delay, interruption, recurrence, and changed standing;
+- `XR` precedes, follows, overlaps, persists, and becomes relations.
+
+### Physical Relations
+
+Contributes primarily to:
+
+- `R` physical participant roles;
+- `X0`, `T`, and `X1` physical state;
+- `C_ctx` location, movement, containment, occupancy, attachment, mechanism, and physical consequence;
+- `XR` physical relations without importing symbolic meaning automatically.
+
+### World View
+
+Contributes primarily to:
+
+- `C_ctx` world possibility, culture, institutions, materials, technology, customs, vocabulary, and available concepts;
+- `S` world-fit sense;
+- `L` vocabulary and register availability;
+- `XR` cultural and world-specific links.
+
+### Words/Writing
+
+Contributes primarily to:
+
+- final `L` realization;
+- read-back verification;
+- preservation of voice, register, rhythm, motif, and implication;
+- receipt of before/after wording;
+- surfaced seams where the architecture lacks a lawful route.
+
+Words/Writing is the realization owner and scanner, not the authority over all map relationships.
+
+### THINKINGCAP
+
+Contributes to:
+
+- cross-map conceptual comparison;
+- candidate correspondences;
+- contradiction exposure;
+- bounded proposals;
+- learning and admission receipts;
+- preservation of observation, inference, and evidence distinctions.
+
+## 7. Field-by-Field Sorting Contract
+
+### 7.1 `L` — Lexeme / Surface Form
+
+Store:
+
+- original surface form;
+- normalized lemma where available;
+- phrase or clause boundary;
+- final realization where different from source;
+- part of speech or structural category;
+- morphology;
+- derivational form;
+- capitalization and punctuation where relevant;
+- implicit-realization marker where no explicit token carries the full concept.
+
+Do not store only a lemma when the construction carries load-bearing meaning.
+
+### 7.2 `S` — Resolved Sense
+
+Store:
+
+- source sense ID where available;
+- resolved active sense;
+- active base relationship;
+- contextual concept family;
+- grammatical job;
+- viewpoint and scope;
+- distinctions from neighboring senses;
+- lawful ambiguity where unresolved;
+- whether the sense is lexicalized, compositional, implied, creative, or contextually established.
+
+`S` may remain a candidate set when evidence does not resolve one sense.
+
+### 7.3 `K` — Primary Class
+
+Select one primary owner only when the behavioral transformation is sufficiently established.
+
+Class selection asks:
+
+- What behavior or transformation is active?
+- What focal role and participant direction are declared?
+- Which class owns that operation under this context?
+- Are competing class claims compatible as secondary links or mutually contradictory?
+- Does the occurrence remain class-neutral?
+- Does contradiction prevent non-zero ownership?
+
+A map relationship alone does not force a class.
+
+### 7.4 `SB` — Owned Sub-base
+
+Store the descendant branch inside `K` that best describes the active operation.
+
+Examples:
+
+- `K=8`, `SB=withdrawal`;
+- `K=8`, `SB=neglect`;
+- `K=9`, `SB=restraint`;
+- `K=9`, `SB=boundary`;
+- `K=3`, `SB=retention`;
+- `K=7`, `SB=retaliation`;
+- `K=4`, `SB=longing`;
+- `K=5`, `SB=relative_deprivation`.
+
+Do not make `SB` a synonym bucket. It remains operation- and role-specific.
+
+### 7.5 `XR` — Typed Relations
+
+Minimum standing VAD Replacement relations:
+
+- `SAME_ROOT`
+- `SAME_SUBBASE`
+- `SIMILAR_OPERATION`
+- `OPPOSING_OPERATION`
+- `COMPLEMENTARY_ROLE`
+- `CAUSES_OR_ENABLES`
+- `INHIBITS`
+- `PRECEDES`
+- `FOLLOWS`
+- `AMPLIFIES`
+- `DAMPENS`
+- `CONTRADICTS`
+- `CONTEXT_DEPENDENT`
+- `SECONDARY_ROOT_LINK`
+
+Recommended map-derived relation families:
+
+#### Lexical and grammatical
+
+- `SAME_LEMMA`
+- `SAME_MORPHOLOGICAL_FAMILY`
+- `SAME_DERIVATIONAL_FAMILY`
+- `DIFFERENT_GRAMMATICAL_JOB`
+- `PHRASAL_REALIZATION_OF`
+- `IMPLICIT_REALIZATION_OF`
+- `LEXICALIZED_SENSE_OF`
+- `CREATIVE_REALIZATION_OF`
+- `SCOPE_MODIFIES`
+- `NEGATES`
+- `COORDINATES_WITH`
+- `CONTRASTS_WITH`
+
+#### SELF and role
+
+- `SAME_SELF`
+- `DIFFERENT_SELF`
+- `KNOWN_TO`
+- `UNKNOWN_TO`
+- `SPOKEN_BY`
+- `HEARD_BY`
+- `UNHEARD_BY`
+- `OBSERVED_BY`
+- `UNSEEN_BY`
+- `EVALUATED_BY`
+- `AFFECTS`
+- `BENEFITS`
+- `HARMS`
+- `OWNS`
+- `CONTROLS`
+- `RESPONDS_TO`
+
+#### Reference
+
+- `REFERS_TO`
+- `COREFERS_WITH`
+- `ANCHORED_BY`
+- `RECOVERABLE_FROM`
+- `UNNAMED_BUT_ANCHORED`
+- `IDENTITY_UNKNOWN`
+
+#### Time and state
+
+- `STATE_BEFORE`
+- `TRANSFORMS_TO`
+- `STATE_AFTER`
+- `PERSISTS_THROUGH`
+- `INTERRUPTED_BY`
+- `DELAYED_UNTIL`
+- `CHANGES_AT`
+- `DOES_NOT_RETROACTIVELY_ERASE`
+
+#### Absence and response
+
+- `EXPECTED_BUT_ABSENT`
+- `LEFT_UNSAID`
+- `LEFT_UNKNOWN`
+- `UNASKED`
+- `UNANSWERED`
+- `WITHHELD`
+- `REFUSED`
+- `UNABLE_TO_ANSWER`
+- `ORDINARY_SILENCE`
+- `RELATIONAL_EMPTY`
+
+#### Implied and narrative
+
+- `IMPLIES`
+- `LITERAL_READING`
+- `SECONDARY_READING`
+- `CALLBACK_TO`
+- `MOTIF_OF`
+- `PARALLELS`
+- `CHANGED_FUNCTION_OF`
+- `READER_KNOWS_BEFORE_SELF`
+- `SELF_KNOWS_BEFORE_READER`
+
+#### Moral, empathy, affective, and engagement
+
+- `MORAL_PARTICIPATION`
+- `EMPATHY_RELATION`
+- `AFFECTIVE_PARTICIPATION`
+- `CARE_ENGAGEMENT`
+- `OBLIGATION_TO`
+- `TRUSTS`
+- `BETRAYS`
+- `PROTECTS`
+- `COERCES`
+- `EXCLUDES`
+- `TREATS_UNFAIRLY`
+
+This vocabulary remains a candidate registry until admitted through the owning architecture. The relation label must not outrun its evidence.
+
+### 7.6 `R` — Participant / Focal Roles
+
+Represent roles as typed bindings rather than an unstructured list.
+
+Candidate roles include:
+
+- `SELF`;
+- `NARRATOR`;
+- `SPEAKER`;
+- `LISTENER`;
+- `ACTOR`;
+- `EXPERIENCER`;
+- `KNOWER`;
+- `OBJECT_OF_KNOWLEDGE`;
+- `OBSERVER`;
+- `PERCEIVED_ENTITY`;
+- `QUESTIONER`;
+- `EXPECTED_ANSWERER`;
+- `ANSWER_SOURCE`;
+- `POSSESSOR`;
+- `POSSESSED_RESOURCE`;
+- `GIVER`;
+- `RECEIVER`;
+- `EVALUATOR`;
+- `AFFECTED_PARTICIPANT`;
+- `BENEFICIARY`;
+- `HARMED_PARTICIPANT`;
+- `TARGET`;
+- `REFERENCE_ANCHOR`;
+- `READER` where narratively relevant;
+- `OPERATOR` where project authority is relevant.
+
+Preserve distributed and plural roles. `Nobody answered` may indicate distributed expected answerers without identifying one final answer source.
+
+### 7.7 `X0` — Pre-state
+
+`X0` may include:
+
+- prior physical state;
+- prior knowledge state;
+- prior possession state;
+- prior participation state;
+- prior relationship standing;
+- prior expectation;
+- prior question or request;
+- prior obligation or permission;
+- prior affective participation;
+- prior moral relationships;
+- prior conflict;
+- prior engagement or withdrawal;
+- prior contradiction or unresolved state.
+
+### 7.8 `T` — Behavior / Transformation
+
+`T` should identify the operation rather than merely repeat the word.
+
+Candidate transformation forms include:
+
+- acquire;
+- transfer;
+- retain;
+- withhold;
+- relinquish;
+- desire;
+- compare;
+- withdraw;
+- neglect;
+- confront;
+- retaliate;
+- restrain;
+- choose;
+- answer;
+- refuse;
+- remain silent;
+- omit;
+- reveal;
+- name;
+- perceive;
+- fail to perceive;
+- resolve;
+- leave unresolved;
+- include;
+- exclude;
+- treat unfairly;
+- act unknowingly;
+- intensify;
+- dampen;
+- recover;
+- contradict.
+
+`T` may be absent or neutral where no behavioral transformation is established.
+
+### 7.9 `X1` — Post-state
+
+`X1` may include:
+
+- resulting physical state;
+- resulting knowledge state;
+- resulting possession state;
+- answered or unanswered standing;
+- changed participation;
+- changed trust;
+- established boundary;
+- escalated or dampened conflict;
+- changed obligation;
+- changed reference standing;
+- maintained or changed absence;
+- moral consequence;
+- new contradiction;
+- resolved or continuing unresolved state.
+
+### 7.10 `C_lex` — Lexical / Sense Evidence
+
+`C_lex` may preserve:
+
+- source lexical database and sense ID;
+- lemma;
+- part of speech;
+- morphology;
+- affix ordering;
+- derivational family;
+- grammatical family;
+- lexicalized sense;
+- synonyms and antonyms as source relations, not truth;
+- hypernym or conceptual relations where sourced;
+- conventional collocations;
+- register;
+- frequency evidence where separately sourced;
+- historical lineage;
+- modern-use evidence;
+- creative-use standing;
+- candidate and rejected senses;
+- reason for the active sense resolution.
+
+### 7.11 `C_ctx` — Dynamic Context Sphere
+
+`C_ctx` is not a flat scalar and should not be prematurely frozen into one implementation schema.
+
+It must be capable of carrying typed references to:
+
+- room boundary;
+- SELF locations;
+- participant bindings;
+- relationship history;
+- world and culture;
+- discourse and narrative viewpoint;
+- lexical and grammatical context;
+- reference anchors;
+- current goals;
+- commitments;
+- permissions;
+- prohibitions;
+- conflicts;
+- comparisons;
+- possession and control;
+- care and engagement;
+- expected and absent presence;
+- question and response state;
+- knowledge and perception;
+- time and sequence;
+- physical relations;
+- affective participation;
+- empathy relations;
+- moral participation;
+- implication and sarcasm;
+- ambiguity;
+- active contradictions;
+- unresolved relationships;
+- lexical and occurrence history;
+- provenance and ownership;
+- read-back result.
+
+### 7.12 `E` — Epistemic / Provenance State
+
+Use distinct evidence states where applicable:
+
+- KNOWN
+- PLANNED
+- PROPOSED
+- ASSUME
+- ATTEMPTED
+- EXECUTED
+- OBSERVED
+- VERIFIED
+- FAILED
+- BLOCKED
+- UNRESOLVED
+- REFUSED
+- SUPERSEDED
+
+`E` describes the standing of the claim or resolution. It does not substitute for behavioral class.
+
+### 7.13 `D` — Local Directional Projection
+
+`D` is operation-specific and downstream.
+
+Before emitting `D`, establish:
+
+- declared projection question;
+- active primary class;
+- relevant sub-base;
+- focal SELF and participant direction;
+- pre-state;
+- transformation;
+- post-state;
+- contradiction status;
+- lawful channel;
+- projection units and boundaries;
+- authorization receipt.
+
+The same tuple may lawfully support different local projections under different declared operations without changing its resolved meaning.
+
+### 7.14 `P` — Provenance / Receipt
+
+`P` should link to:
+
+- source artifact;
+- source location;
+- source sense record;
+- contextual fixture;
+- map contributions;
+- candidate tuple versions;
+- automated mapping receipts;
+- operator or human adjudication;
+- contradiction record;
+- Prolog verdict;
+- numerical projection parameters;
+- verification result;
+- supersession relationships.
+
+## 8. Primary Ownership and Secondary Participation
+
+Every resolved occurrence should have at most one active primary `K` for the declared behavioral operation, while retaining multiple lawful secondary links.
+
+Example: `withhold`
+
+Possible rooms include:
+
+- retaining a resource -> `K=3 GREED`, `SB=retention`;
+- maintaining a personal boundary -> `K=9 SELF-POSSESSION`, `SB=boundary`;
+- refusing engagement -> `K=8 DISENGAGEMENT`, `SB=withdrawal` or `avoidance`;
+- punishing through silence -> candidate `K=7 WRATH`, with response and moral links;
+- protecting someone through silence -> primary ownership depends on the active behavior, with CARE/ENGAGEMENT and moral secondary relations;
+- ordinary non-disclosure without impact-loaded behavior -> possibly `K=1` or unresolved.
+
+The word does not own one class. The room, roles, transformation, and consequence determine the active ownership.
+
+## 9. Class 0 / NULL and Epistemic Separation
+
+Class `0` activates only when an active contradiction prevents lawful non-zero ownership for the declared operation.
+
+Potential contradictions include:
+
+- mutually exclusive resolved senses active as final at once;
+- incompatible participant roles;
+- incompatible pre-state or post-state claims;
+- incompatible transformation directions;
+- incompatible contextual bindings;
+- incompatible primary class ownership claims;
+- contradiction between asserted and established state.
+
+Do not map the following directly to `K=0`:
+
+- UNKNOWN;
+- UNRESOLVED;
+- MISSING;
+- FAILED;
+- neutral wording;
+- absent evidence;
+- ambiguity without contradiction.
+
+A tuple may have `E=UNRESOLVED` while `K=0` if an actual contradiction is preserved. It may also have `E=UNRESOLVED` with no class selected if evidence is simply insufficient.
+
+## 10. Map-to-Class Sorting Principles
+
+### Neutral and class 1
+
+A contextually non-impact-loaded occurrence may resolve to class 1 without becoming meaningless.
+
+### Pride
+
+Requires a supported behavioral relationship involving self-regard, status, recognition, defended identity, status injury, or related ownership.
+
+### Greed
+
+Requires an external possession, acquisition, retention, transfer, scarcity, or resource-control relationship.
+
+### Desire
+
+Requires wanting, attraction, longing, anticipated satisfaction, aspiration, need, or pursuit.
+
+### Envy
+
+Requires comparison-centered participation such as coveting, jealousy, rivalry, relative deprivation, or emulation.
+
+### Excess
+
+Requires continuation, consumption, repetition, escalation, intensity, or depletion beyond sufficiency in the active operation.
+
+### Wrath
+
+Requires anger, hostility, confrontation, retaliation, punishment, opposition, or escalation as the active behavioral ownership.
+
+### Disengagement
+
+Requires withdrawal of effort, attention, participation, or responsibility, including avoidance, neglect, inactivity, reluctance, or detachment.
+
+### Self-possession
+
+Requires governance of the self's action or state, including restraint, composure, autonomy, discipline, resolve, boundaries, accountability, or recovery of control.
+
+The concept maps supply evidence and relationships. They do not automatically choose among these classes.
+
+## 11. Sorting Examples
+
+### 11.1 `control`
+
+#### Self-control
+
+- `S`: regulate one's own action/state;
+- `R`: SELF as actor and governed participant;
+- candidate `K`: 9 SELF-POSSESSION;
+- candidate `SB`: self-control or discipline;
+- `XR`: may inhibit desire, wrath, or excess;
+- `X0`: less-regulated state;
+- `T`: restrain or regulate;
+- `X1`: more-governed state.
+
+#### Control possessions
+
+- `S`: exercise possession or resource authority;
+- `R`: possessor, resource;
+- candidate `K`: 3 GREED;
+- candidate `SB`: possession-control;
+- `XR`: may connect to scarcity, retention, transfer, or self-possession depending on room.
+
+#### Control an opponent
+
+- preserve candidate classes and relations until coercion, status, conflict, possession-like control, or another operation is established.
+
+### 11.2 `unanswered`
+
+The UN-Family and Silence maps establish a response-bearing relation lacking its answer.
+
+Possible behavioral projections:
+
+- inability with no behavioral impact class -> class 1 or unresolved;
+- deliberate avoidance -> class 8 DISENGAGEMENT;
+- hostile refusal -> class 7 WRATH or class 9 boundary, according to room;
+- strategic boundary -> class 9 SELF-POSSESSION;
+- withheld information as retained resource -> possible class 3 secondary or primary ownership;
+- unresolved cause -> no forced class.
+
+### 11.3 `unfairness`
+
+The Derivational map establishes a noun naming a quality or condition. The Moral Compass establishes the fairness judgment and affected relationships.
+
+Possible behavioral projections depend on the action producing the unfairness:
+
+- exclusion through comparison -> possible ENVY relation;
+- possession imbalance -> possible GREED relation;
+- retaliatory punishment -> possible WRATH relation;
+- neglect -> possible DISENGAGEMENT relation;
+- defended boundary disputed as unfair -> possible SELF-POSSESSION with moral conflict;
+- no active behavior in the occurrence -> class 1 or no class projection for that operation.
+
+### 11.4 `unknowingly`
+
+The Derivational map establishes an adverbial relation modifying an action performed without relevant knowledge.
+
+- `R`: actor, action, missing knowledge, knower scope;
+- `S`: action occurred without actor knowing the relevant fact;
+- `E`: evidence must support the knowledge absence;
+- `K`: determined by the action, not by `unknowingly` itself;
+- `XR`: knowledge-scope relation and possible moral or empathy links;
+- `D`: downstream from the resolved action and operation.
+
+### 11.5 `silence`
+
+Silence may represent ordinary acoustic absence, unanswered response, withholding, shared understanding, social silence, grief-related absence, implication, or unresolved cause.
+
+The Silence map resolves the absence relationship. The behavioral sorter then asks whether any active behavior is class-owned.
+
+**SILENCE != DISENGAGEMENT BY DEFAULT**
+
+## 12. Context Sphere Categories for Tuple Sorting
+
+The maps may sort contextual evidence into these nonexclusive category families:
+
+### Identity and SELF
+
+- viewpoint;
+- speaker;
+- listener;
+- actor;
+- knower;
+- observer;
+- evaluator;
+- role;
+- authority;
+- vocabulary and register.
+
+### Lexical and grammatical
+
+- surface form;
+- lemma;
+- sense;
+- base;
+- morphology;
+- derivation;
+- part of speech;
+- grammatical job;
+- attachment;
+- scope;
+- construction;
+- implicit realization.
+
+### Participant and social
+
+- relationship history;
+- trust;
+- obligation;
+- power;
+- permission;
+- prohibition;
+- care;
+- engagement;
+- dependency;
+- reciprocity;
+- conflict.
+
+### Knowledge and perception
+
+- known;
+- unknown;
+- named;
+- unnamed;
+- seen;
+- unseen;
+- heard;
+- unheard;
+- noticed;
+- unnoticed;
+- verified;
+- unresolved.
+
+### Speech and response
+
+- said;
+- unsaid;
+- spoken;
+- unspoken;
+- asked;
+- unasked;
+- answered;
+- unanswered;
+- withheld;
+- refused;
+- unable;
+- delayed.
+
+### Physical and spatial
+
+- location;
+- movement;
+- containment;
+- attachment;
+- possession;
+- occupancy;
+- contact;
+- mechanism;
+- physical consequence.
+
+### Temporal and transition
+
+- prior state;
+- current state;
+- event;
+- continuation;
+- interruption;
+- delay;
+- recurrence;
+- transition;
+- post-state;
+- later reinterpretation.
+
+### Affective and engagement
+
+- supported affective participation;
+- intensity where measured;
+- care;
+- concern;
+- attachment;
+- fear;
+- trust;
+- loyalty;
+- betrayal;
+- persistence.
+
+### Moral and evaluative
+
+- actor;
+- target;
+- intent;
+- knowledge;
+- choice;
+- constraint;
+- obligation;
+- fairness;
+- justice;
+- mercy;
+- compassion;
+- harm;
+- benefit;
+- consequence;
+- evaluator viewpoint.
+
+### Narrative and implied
+
+- literal reading;
+- implied reading;
+- sarcasm;
+- irony;
+- euphemism;
+- callback;
+- motif;
+- repetition;
+- changed function;
+- reader/character knowledge difference;
+- ambiguity.
+
+### Evidence and lifecycle
+
+- provenance;
+- source identity;
+- current versus historical;
+- candidate;
+- admitted;
+- rejected;
+- unresolved;
+- superseded;
+- verified;
+- contradiction;
+- receipt.
+
+## 13. Corpus-Sorting Contract
+
+The corpus is sorted by contextual occurrences, not only by words.
+
+Target registry shape:
+
+**LEXEME -> SENSES -> CONTEXTUAL FIXTURES -> MAP-RESOLVED SHAPES -> CANDIDATE TUPLES -> RESOLVED TUPLES -> PROVENANCE**
+
+Each occurrence may be indexed by:
+
+- lexeme;
+- source sense ID;
+- concept family;
+- contextual family;
+- morphological family;
+- grammatical family;
+- primary class candidate;
+- sub-base candidate;
+- typed relations;
+- participant-role shape;
+- pre-state / transformation / post-state shape;
+- map participation;
+- SELF location;
+- world/register;
+- epistemic state;
+- contradiction status;
+- provenance.
+
+The same spelling may appear in multiple classes and contextual families. Different spellings may appear in one contextual family when their measured relationships correspond.
+
+## 14. Candidate Sorting Without Premature Closure
+
+Automated sorting may emit:
+
+- one candidate `K`;
+- several candidate `K` values with reasons;
+- candidate `SB` values;
+- candidate `XR` relations;
+- unresolved role bindings;
+- unresolved senses;
+- contradiction candidates;
+- missing context requirements;
+- recommended contextual fixtures.
+
+It must not silently convert candidates into final ownership.
+
+## 15. Prolog Contract
+
+Prolog may evaluate:
+
+- role compatibility;
+- sense compatibility;
+- class ownership rules;
+- sub-base rules;
+- transition rules;
+- contradiction rules;
+- required contextual bindings;
+- incompatible scope;
+- primary/secondary relation compatibility;
+- whether evidence permits resolution;
+- whether unresolved standing must remain.
+
+Prolog does not invent lexical meaning or map relationships absent from the semantic contract.
+
+## 16. Fortran Contract
+
+Fortran may receive:
+
+- resolved class;
+- resolved sub-base where numerically relevant;
+- declared local direction;
+- authorized numerical inputs;
+- state vectors derived from resolved tuple fields;
+- operation-specific parameters;
+- provenance handle.
+
+Fortran must not:
+
+- resolve word meaning;
+- choose a sense;
+- locate SELF;
+- infer participants;
+- choose a primary class;
+- repair contradiction;
+- reinterpret map relationships;
+- assign permanent word coordinates.
+
+## 17. Verification Fixtures
+
+A valid integration test set should contain fixtures capable of proving distinctions such as:
+
+- same word, different class under different rooms;
+- different words, same contextual family;
+- same base, different grammatical job;
+- same grammatical form, different concept;
+- UNKNOWN versus UNRESOLVED;
+- UNSAID versus UNKNOWN;
+- UNANSWERED versus REFUSED;
+- UNSEEN versus UNNOTICED;
+- control-self versus control-resource versus control-opponent;
+- rest versus apathy;
+- restraint against desire versus disengagement;
+- giving as transfer-away versus loss versus care;
+- silence as ordinary, implied, withholding, unable, hostile, or unresolved;
+- moral participation without fixed moral class;
+- affective participation without fixed affect number;
+- a real contradiction producing class 0;
+- missing evidence remaining unresolved rather than becoming class 0.
+
+## 18. Failure-Capable Checks
+
+The integration is not verified unless checks can fail.
+
+Controlled failures may include:
+
+- remove SELF and confirm viewpoint-dependent sense cannot finalize;
+- swap actor and affected participant and confirm class or direction changes;
+- remove the question from an UNANSWERED fixture and confirm the relation fails;
+- replace UNKNOWN with UNRESOLVED and confirm the distinction is detected;
+- force one permanent class on a polysemous word and confirm counterexamples fail;
+- send unresolved tuple data to numerical projection and confirm rejection;
+- introduce mutually exclusive role bindings and confirm class 0 candidate activation;
+- remove provenance and confirm completion cannot be claimed;
+- remove the active concept while retaining morphology and confirm sorting cannot finalize;
+- assign an affective word directly to a behavioral class and confirm map ownership failure.
+
+## 19. Receipt Requirements
+
+A mapping receipt should record:
+
+- source occurrence;
+- source context boundary;
+- initial candidates;
+- maps consulted;
+- SELF location;
+- resolved roles;
+- active concept;
+- grammatical job;
+- lexical and derivational standing;
+- `X0`, `T`, and `X1`;
+- candidate classes and reasons;
+- selected `K` and `SB`;
+- retained `XR` links;
+- contradiction evaluation;
+- epistemic state;
+- Prolog verdict;
+- numerical projection authorization where applicable;
+- verifier result;
+- unresolved items;
+- operator or human override where applicable.
+
+## 20. Integration Boundaries
+
+- The maps do not become one merged super-map.
+- The tuple does not become the owner of the relationships it transports.
+- The ten classes do not absorb grammar, morality, empathy, affect, reference, or SELF.
+- Prolog does not become the semantic owner.
+- Fortran does not become the meaning owner.
+- Corpus frequency does not become contextual truth.
+- A lexical database does not become project authority.
+- A contextual fixture does not become universal law.
+- A model prediction does not become evidence without verification.
+- A successful projection does not prove the semantic resolution was correct.
+
+## 21. Minimal Integration Record
+
+A conceptual bridge record may carry:
+
+- occurrence ID;
+- source and location;
+- original `L`;
+- candidate senses;
+- resolved `S`;
+- grammatical role;
+- active base;
+- morphological family;
+- derivational family;
+- contextual family;
+- SELF bindings;
+- participant roles;
+- relevant maps;
+- map-owned relationships;
+- `X0`;
+- `T`;
+- `X1`;
+- candidate `K` values;
+- candidate `SB` values;
+- candidate and resolved `XR` values;
+- contradiction propositions;
+- `E`;
+- candidate or resolved `D` authorization;
+- provenance;
+- read-back result;
+- verification receipt.
+
+This is a conceptual correspondence record, not a mandatory flat storage schema.
+
+## 22. Compact Integration Seed
+
+**$MAPTUPLE: ROOM + SELF + GRAMMAR + WORD FAMILY + RELEVANT MAP RELATIONSHIPS -> RESOLVED CONTEXTUAL SHAPE -> IMPACTTUPLE**
+
+**$TUPLEOWNER: TUPLE TRANSPORTS RELATIONSHIPS; TUPLE DOES NOT ABSORB MAP OWNERSHIP**
+
+**$CLASS: PRIMARY CLASS OWNS THE ACTIVE BEHAVIORAL OPERATION, NOT THE WORD'S PERMANENT IDENTITY**
+
+**$SECONDARY: ONE PRIMARY OWNER MAY RETAIN MULTIPLE TYPED SECONDARY LINKS**
+
+**$ROLES: PARTICIPANT AND SELF BINDINGS ARE REQUIRED FOR ROLE-DEPENDENT SORTING**
+
+**$STATE: X0 + T + X1 PRESERVE CHANGE WITHOUT ERASING PRIOR STATE**
+
+**$LEX: MORPHOLOGY AND DERIVATION INFORM SENSE; THEY DO NOT FINALIZE CONTEXTUAL OWNERSHIP**
+
+**$CTXSPHERE: C_CTX CARRIES TYPED CONTEXTUAL RELATIONSHIPS, NOT A SINGLE AFFECT SCORE**
+
+**$EPISTEMIC: UNKNOWN, MISSING, FAILED, UNRESOLVED, AND CONTRADICTION REMAIN DISTINCT**
+
+**$NULL: CLASS 0 = ACTIVE CONTRADICTION, NOT NEUTRALITY OR MISSING EVIDENCE**
+
+**$PROLOG: SEMANTIC CONTRACT -> LAWFULNESS AND CONTRADICTION EVALUATION**
+
+**$FORTRAN: RESOLVED AUTHORIZED PROJECTION ONLY; FORTRAN NEVER DECIDES MEANING**
+
+**$CORPUS: CORPUS = ELECTED PATTERN OF CONTEXTUAL TUPLE EXPOSURE**
+
+**$SCANNER: WRITING SURFACES MISSING CONTEXTUAL ROUTES; FAILURE EVIDENCE FEEDS MAP GROWTH**
+
+## 23. Current Design Standing
+
+### Design-defined by referenced architecture
+
+- `ImpactTuple` field inventory;
+- ten primary classes;
+- class 0 contradiction distinction;
+- sense-level and occurrence-level sorting;
+- Context Sphere dependency;
+- primary ownership plus typed secondary relations;
+- Prolog lawfulness boundary;
+- Fortran projection-only boundary;
+- VAD historical-only standing;
+- contextual and derivational map ownership boundaries.
+
+### Proposed by this integration blueprint
+
+- field-by-field map contribution contract;
+- map-derived `XR` relation families;
+- participant-role vocabulary;
+- Rosetta Stone lifecycle;
+- candidate-to-resolved tuple lifecycle;
+- Context Sphere category families;
+- verification fixture families;
+- failure-capable integration checks;
+- minimal integration record;
+- corpus indexes based on map-resolved tuple standing.
+
+### Unresolved implementation details
+
+- exact serialized tuple format;
+- exact Context Sphere schema;
+- final admitted `XR` registry;
+- final participant-role registry;
+- exact Prolog predicates and rule encoding;
+- exact Fortran projection interfaces;
+- lexical database selection and licensing;
+- automated candidate resolver;
+- confidence representation;
+- ambiguity adjudication workflow;
+- operator override interface;
+- benchmark corpus;
+- acceptance thresholds;
+- storage and retrieval indexes;
+- training, fine-tuning, retrieval, or hybrid model-build strategy.
+
+## 24. Governing Boundary
+
+This blueprint defines correspondence among existing owners. It does not grant itself implementation authority, freeze the Context Sphere schema, assign permanent classes to words, or authorize numerical projection before semantic and logical resolution.
+
+The maps remain the owners of their relationships. Words/Writing remains the owner of typed lexical realization. The SYNAPSYS Behavioral Context remains the owner of the ten-class behavioral tuple contract. Prolog remains the lawfulness layer. Fortran remains the numerical projection layer. Operator authority governs optional architectural direction. Evidence and receipts govern factual completion claims.
+
+## 25. Governing Statement
+
+**A WORD OCCURRENCE IS SORTED BY THE RELATIONSHIPS IT CARRIES IN ITS ROOM, THE SELF AND PARTICIPANTS IT BINDS, THE STATE IT CHANGES, THE CONCEPT IT REALIZES, AND THE BEHAVIORAL OPERATION ACTIVE IN THAT CONTEXT.**
+
+**THE MAPS RESOLVE THE CONTEXTUAL SHAPE.**
+
+**THE IMPACTTUPLE TRANSPORTS THE RESOLVED SHAPE.**
+
+**PROLOG DETERMINES WHETHER THE SORTING AND TRANSITION ARE LAWFUL.**
+
+**FORTRAN PROJECTS ONLY THE NUMERICAL CONSEQUENCE THAT HAS BEEN AUTHORIZED.**
+
+**THE CORPUS IS SORTED INTO CONTEXTUAL EXPOSURES, NOT PERMANENT WORD SCORES.**
+
+---
+
+## PART IV — SYNAPSYS CORPUS CONTEXT
+
+## PURPOSE
+
+Define a purpose-bound method for evaluating books and other candidate corpus material for an AI model build.
+
+The governing question is not simply whether a source is good, authoritative, popular, or related to the subject.
+
+The governing question is:
+
+**Does this material provide the contextual exposures and expertise required by this specific model build, within the elected boundaries of the build?**
+
+A source may be excellent and still be wrong for the elected corpus purpose.
+
+## CORE LAW
+
+Corpus selection is part of model architecture.
+
+Words do not enter the build without context. Candidate material must therefore be evaluated for the relationships, assumptions, reasoning habits, evidence patterns, language uses, expertise, contradictions, and contextual effects it would expose the model to.
+
+Do not admit a source merely because its topic label appears relevant.
+
+Do not refuse a source merely because part of it conflicts with another source.
+
+Measure the source against the elected corpus contract.
+
+## REQUIRED CORPUS CONTRACT
+
+Before scanning candidate material, establish the build contract.
+
+### 1. Build purpose
+
+What is the model being built to do?
+
+### 2. Target expertise
+
+What competencies should the corpus develop or reinforce?
+
+### 3. Required contextual families
+
+What relationships, situations, reasoning patterns, terminology, perspectives, and forms of evidence should the model encounter?
+
+### 4. Excluded or bounded contexts
+
+What material would conflict with the build's elected purpose, ownership boundaries, evidence discipline, intended voice, or role?
+
+Exclusion is not a declaration that the material is bad. It means the material does not serve this corpus contract, or requires bounded use.
+
+### 5. Desired source functions
+
+For each useful source, identify why that source belongs. Candidate functions may include:
+
+- foundation;
+- terminology;
+- technical method;
+- specialist depth;
+- historical context;
+- counterexample;
+- contradiction;
+- failure case;
+- comparative perspective;
+- reference material.
+
+### 6. Exposure requirements
+
+Define what the intended corpus mixture should expose the model to and, where the project has established lawful measures, the desired amount or balance of those exposures.
+
+Do not invent weights where the project has not established a weighting law.
+
+## SCANNER RESPONSIBILITY
+
+The scanner reads candidate corpus material and produces evidence for corpus admission decisions.
+
+The scanner does NOT own the final corpus purpose.
+
+The scanner does NOT decide what the model ought to become.
+
+The scanner does NOT manufacture expertise or contextual effects that are not supported by the material.
+
+The operator owns the elected build purpose and final admission authority unless a standing artifact explicitly assigns that responsibility elsewhere.
+
+## SCANNER PASSES
+
+For each candidate source, inspect only what can be supported by the source and standing project law.
+
+### Pass 1 — Source identity and provenance
+
+Establish:
+
+- source identity;
+- edition/version when relevant and available;
+- provenance;
+- licensing/usage state when established;
+- sections actually inspected.
+
+Missing provenance remains UNRESOLVED.
+
+### Pass 2 — Content and expertise extraction
+
+Identify the expertise and subject matter actually represented in the inspected material.
+
+Do not infer expertise from the title alone.
+
+### Pass 3 — Contextual relationship mapping
+
+Map the contextual relationships actually present in the material, including where supported:
+
+- entities and concepts;
+- relationships between concepts;
+- causal claims;
+- evidence relationships;
+- authority relationships;
+- uncertainty;
+- contradiction;
+- temporal or situational context;
+- scope;
+- terminology in context;
+- reasoning patterns.
+
+The scanner must distinguish observed contextual structure from inferred interpretation.
+
+### Pass 4 — Contextual-effect assessment
+
+Compare the measured material against the elected build contract.
+
+Identify which required contexts it supports, which contexts it does not cover, and which exposures may conflict with or complicate the build purpose.
+
+A contextual effect must be tied to measured source content and the explicit corpus contract. Do not assign psychological or behavioral effects by intuition alone.
+
+### Pass 5 — Expertise contribution
+
+Identify what expertise the material could contribute to the intended corpus and what expertise it does not establish.
+
+### Pass 6 — Contradiction carriage
+
+Preserve material contradictions rather than averaging them into artificial agreement.
+
+Record:
+
+- what conflicts;
+- where each position came from;
+- whether the corpus contract requires both perspectives, one perspective, or operator review.
+
+The scanner does not resolve a substantive contradiction unless an elected rule authorizes resolution.
+
+### Pass 7 — Scope suitability
+
+Determine whether:
+
+- the whole source serves the contract;
+- only specific chapters/sections serve it;
+- the source is useful only as a counterexample or contrasting perspective;
+- the source provides no established contribution to the elected purpose.
+
+Do not force book-level admission when section-level admission is the evidence-supported result.
+
+## ADMISSION STATES
+
+The scanner may recommend only bounded states whose conditions are established by the corpus contract.
+
+Suggested representational states:
+
+- `ADMIT` — measured material serves the elected corpus purpose within established boundaries.
+- `ADMIT-BOUNDED` — only identified portions or uses are supported.
+- `HOLD` — potentially useful, but a required operator decision or missing fact prevents admission.
+- `REFUSE` — measured material conflicts with an explicit corpus-contract requirement or supplies no lawful role under that contract.
+- `UNRESOLVED` — evidence is insufficient to determine suitability.
+
+These labels are candidates for operator election unless already established by standing project law. The scanner must not silently promote suggested labels into governing vocabulary.
+
+## OUTPUT RECORD
+
+For every candidate source, produce a corpus-context record containing, where established:
+
+- source identity;
+- inspected scope;
+- provenance;
+- licensing/usage state;
+- candidate expertise contribution;
+- mapped contextual families;
+- contextual relationships;
+- evidence patterns;
+- contradictions;
+- build-contract requirements supported;
+- build-contract requirements not covered;
+- conflicting exposures;
+- bounded usable sections;
+- excluded sections with evidence-supported reason;
+- unresolved questions;
+- proposed admission state;
+- reason for the proposed state;
+- evidence references;
+- receipt identity.
+
+## EXPOSURE PLAN
+
+The useful product is not merely a book score.
+
+The scanner should produce evidence suitable for constructing a corpus exposure plan containing:
+
+- accepted sources or sections;
+- refused sources or sections;
+- purpose of each admitted contribution;
+- target expertise supported;
+- target contextual families supported;
+- intended exposure weighting only where a standing weighting law exists;
+- conflicts and counterexamples intentionally retained;
+- missing coverage;
+- unresolved coverage;
+- provenance and receipt references.
+
+The exposure plan remains distinct from the actual training mixture.
+
+## RECEIPT STANDARD
+
+Where the project supports receipts, preserve enough evidence to compare:
+
+1. intended contextual mixture;
+2. actual corpus material admitted;
+3. actual exposure/training mixture;
+4. later observed model behavior.
+
+Do not collapse intended exposure and actual exposure into the same measurement.
+
+## FAILURE-CAPABLE VERIFICATION
+
+The scanner must be testable against cases that can fail.
+
+Minimum candidate cases:
+
+1. A topically relevant book whose context does not serve the build → must not be admitted merely by topic match.
+2. A source with only selected useful chapters → must support bounded section-level treatment rather than forced whole-book admission.
+3. Two sources with genuine contradiction → contradiction remains visible rather than averaged away.
+4. A source with missing provenance → UNRESOLVED or REFUSED according to the elected contract; provenance must not be manufactured.
+5. A source useful only as a counterexample → its function remains counterexample, not silently promoted to governing material.
+6. A source whose title suggests expertise not established by inspected content → expertise must not be inferred from title.
+7. A source that is excellent generally but irrelevant to the elected build → quality alone must not cause admission.
+8. Repeated scan of identical material under the same contract → deterministic contextual record where the scanner's elected measures are deterministic.
+
+## OWNERSHIP BOUNDARIES
+
+The scanner owns measurement and bounded recommendation only where elected.
+
+The scanner must not:
+
+- redefine the model-build purpose;
+- invent corpus requirements;
+- admit material merely to fill a gap;
+- manufacture contextual families;
+- manufacture expertise;
+- convert relevance into truth;
+- erase contradictions;
+- infer licensing permission;
+- silently adjust exposure weights;
+- train the model;
+- modify source material;
+- convert a recommendation into final operator admission unless explicitly authorized.
+
+## IMPLEMENTATION SEAM
+
+Before implementation, inspect standing project artifacts for existing owners of:
+
+- contextual mapping;
+- state/claim extraction;
+- provenance resolution;
+- corpus/exposure records;
+- licensing state;
+- contextual families;
+- training-mixture receipts;
+- admission/refusal vocabulary.
+
+Reuse standing interfaces rather than reproducing their logic.
+
+If ownership or correspondence between existing representations is not established, preserve it as UNRESOLVED and stop for operator election.
+
+## FINAL PRINCIPLE
+
+**A corpus is not a pile of books. It is an elected pattern of contextual exposure.**
+
+Every admitted source must have a purpose in the build, and every claimed purpose must be traceable to measured material and the corpus context contract.
+
+---
+
+## SYNAPSYS STANDALONE IDENTITY STATEMENT
+
+SYNAPSYS is one conceptual system. Governance preserves authority and evidence without prescribing the path of contextual understanding. Read the Room and the standing maps expose the relationships of the active context. Conceptual Management preserves how concepts are seen in that room. The Learning Belt carries experience with its contextual address. Behavioral Context relates occurrence-level behavioral meaning without permanent word coordinates. ImpactTuple carries typed correspondence without becoming semantic ownership. Corpus Context shapes contextual exposure according to project purpose. Logic and numerical projection remain downstream of meaning rather than authorities over it.
+
+SYNAPSYS grows through observed relationships, preserved failures, changed context, conceptual seams, read-back, consequence, provenance, and receipts. Its continuity lies in preserving the relationships that make an occurrence meaningful while allowing later context to deepen, narrow, transform, contradict, or leave that understanding unresolved.
+
+**SYNAPSYS = CONTEXTUAL STRUCTURE + CONCEPTUAL CONTINUITY + RELATIONAL LEARNING + EVIDENCE + PROVENANCE + RECEIPTS + ADAPTIVE REALIZATION.**
+
+**MEANING MAY CHANGE WITH CONTEXT WITHOUT ERASING HISTORY.**
+
+**THE SYSTEM SHAPES THROUGH CONTEXT; IT DOES NOT CONTAIN UNDERSTANDING WITH GUARDS.**
+
+<!-- END VERBATIM SOURCE: SYNAPSYS.md -->
+
+---
+
+# PART IV — CONCRETE IRON SNAKE AUTHORITY AND OPERATIONAL WIRING
+
+<!-- BEGIN VERBATIM SOURCE: TRANSCENDENCE-THE-IRON-SNAKE-AI-MANUAL.md -->
+
+# TRANSCENDENCE — THE IRON SNAKE — AI MANUAL
+
+Specification and operating contract for an AI agent working in this tree. Read this
+before changing anything. A human-facing manual stands at
+`TRANSCENDENCE-USER-MANUAL.md`; the architecture stands at `TRANSCENDENCE-BLUEPRINT.md`;
+the current state stands at `HANDSHAKE.md`.
+
+---
+
+## 1. THE CONTRACT
+
+| law | rule |
+|---|---|
+| `$RCP` | a claim without a receipt is not knowledge. Measure, then state. |
+| `$TBV` | trust but verify. A file that says it works is a claim; the protocol is the proof. |
+| `$DBD` | document before deletion. Digest first, then remove, and record both. |
+| `$CNF` | no check that cannot fail. A test that always passes proves nothing. |
+| `$MUT` | the failing test stands the deliverable. Break one guard, prove the catch. |
+| `$VER` | an assumption reaching output without its gate stands a bug. |
+| `$UNR` | UNRESOLVED stands lawful. Never guess to fill a seat. |
+| `$OPA` | the operator stands authoritative. Their word governs; yours does not. |
+| `$CWR` | change only what receipts justify. |
+| `$ORG` | one owner. No logic stands in two places. |
+| `$MWE` | measure what emerges. |
+
+---
+
+## 2. OWNERSHIP — WHAT YOU MAY AND MAY NOT WRITE
+
+| file | owner | your access |
+|---|---|---|
+| `families/mated/search/prolog/routing.pl` | **prolog** | add clauses; never hold a copy elsewhere |
+| `families/mated/ft/ft/*.f90` | **ft** | add a door that opens its gift; never rewrite its logic |
+| `families/mated/vs/c/draw.c` | **c** | same |
+| `families/mated/vs/cpp/panes.cpp` | **cpp** | same |
+| `families/mated/zd/rust/own.rs` | **rust** | same |
+| `families/mated/zd/zig/bounds.zig` | **zig** | same |
+| `families/mated/words_writing/door/**` | **words_writing** (rust lane) | the family's door, envelope, limits, policy handoff, and report — rustc builds it; never a second door |
+| `families/mated/words_writing/policy/*.pl` | **prolog** (the family's policy) | add admission/refusal clauses; the decision rides here, nowhere else |
+| `families/mated/words_writing/adapters/*.py`, `instruments/writers_voice/*` | **the family's contained instruments** | edit freely — they hold NO door, NO path, NO write, NO routing; text in, JSON out, exit |
+| `families/mated/words_writing/schemas/*.json` | **the family** | derive from landed constructors; never redesign the envelope to satisfy a schema |
+| `families/mated/words_writing/docs/WORD-JURISDICTION-DESIGN.md` | **the family** | the word-semantic layer's design of record — status tags ride honest |
+| `language/*.py` | python, the linker | yours to edit |
+| `kernel.tch` | the tree | **do not edit** — it gates the routing |
+
+### 2.1 What python must never compute
+
+Python owns envelopes, receipts, measurements and linking. It owns **no** family logic:
+
+| computation | owner | how python reaches it |
+|---|---|---|
+| file digests, the bound | **zig** | `zig_digests()` — one process for the whole walk |
+| sorting seams by habit | **prolog** | `branches()` — facts transported, Prolog decides |
+| routing a class to a family | **prolog** | `route()` — `seam/2`, `habit/2` |
+| exact arithmetic | **ft** | the `ft_carry_total` door |
+| owned bytes | **rust** | the `rust_own` door |
+| bounded frames | **c**, **cpp** | their doors |
+| the process boundary, the response envelope, fail-closed | **words_writing** (rust lane) | its own door, `words_writing_door` |
+| what a resolved word sense MEANS (frame, roles, focal perspective, local axis) | **words_writing** | the semantic registry — other families consume it and never redefine it |
+| whether a word-behavior transition is lawful | **prolog** | the family's `admit/3` policy, decided on declared facts |
+| exact ternary accumulation on authorized projections | **ft** | the `ft_carry_total` door — the typed tuple never crosses; `projection(W, op)` crosses, gated |
+
+`ctypes` stands **retracted**. To call a door, build a C harness with the tree's own
+gcc — `gifts.py` and its protocol show the pattern.
+
+---
+
+## 3. HOW TO ADD A LANGUAGE SENSOR
+
+One at a time. Never claim more than stands proven.
+
+1. **Add the habit classes** to `seam_scan.py` as `<lang>_HABITS`, each mapped to one
+   of the 18 digestion filters (`REPEAT REBUILD RESCAN RECOPY REALLOCATE RECONVERT
+   REPARSE REOPEN RESPAWN REPOLL RELOCK REQUERY HIDDEN_COPY HIDDEN_ALLOCATION
+   HIDDEN_LIFETIME HIDDEN_DISPATCH UNBOUNDED DISCARD_AND_REDO`).
+2. **Add the sensor** — `scan_<lang>_text(text, path, language)` returning
+   `{"verdict": "SCANNED", "seams": [...], "bytes": ..., "language": ...}`. Name the
+   limit in the docstring; a text sensor cannot prove ownership or termination.
+3. **Add the rules** as a compiled table `<lang>_RULES` — `re.compile`, never a string
+   pattern inside a loop. A per-call rebuild stands the exact waste we hunt.
+4. **Wire the extension** into `SEEK_EXTS`, `scan_file`, `BY_EXT`, `LANG_OF`.
+5. **Add the prolog clauses** in `routing.pl`: `seam/2` and `habit/2` for each class.
+   Prolog decides the family; you do not hold a copy.
+6. **Add the comment marker** to `stitch._COMMENT` — that is the whole "knowing the
+   language" the patch stands.
+7. **Add the sensor to `stitch._sensor_of`** so the re-scan rides the right reader.
+8. **Add protocol checks**, in this order, and do not skip any:
+   - a clean file stands clean (a false positive is a lie)
+   - every class fires on a real example
+   - the control: the family's own exemplar stands exactly its expected classes
+   - a mutation: rename one detector, prove the class goes UNCAUGHT **and** that the
+     renamed detector still reports
+   - `route()` returns `solved` for every class, none unresolved
+   - `habit()` agrees with the host's `DIGESTION` map
+9. **Run the protocol.** The count must go up, and every check must pass.
+
+---
+
+## 4. HOW TO ADD A FIX
+
+A fix rides only when it stands both **value-preserving** and **measured faster**.
+
+1. Write the transformation in `stitch._fix_line`.
+2. Add the class to `stitch._PY_FIXES`.
+3. Add a protocol check that **measures** it with `timeit` and refuses if it stands
+   slower. A fix that makes code slower is a regression wearing a fix's clothes.
+4. Add a value check: evaluate both forms on the same inputs and require identical
+   results.
+5. `patch()` re-scans and requires the class's count to drop, or it REFUSES.
+
+Reference: `percent_fmt` → f-string (38 % faster). Counter-example: `pad_slab` →
+`bytes(n)` (139–146 % slower, refused, recorded).
+
+---
+
+## 5. THE CHAIN FORMAT
+
+| field | offset | size |
+|---|---|---|
+| magic `TRSC` | 0 | 4 |
+| version | 4 | 2 |
+| kind | 6 | 2 |
+| body length | 8 | 4 |
+| block digest | 12 | 32 |
+| declare | 64 | 2,048 |
+| body | 2,112 | ≤ 95,680 |
+| receipt | body end | 512 |
+
+A body over 95,680 B rides **split across parent-linked blocks**, each declaring
+`slice` and `slices`. The split stands explicit — `chain.command` refuses a body that
+does not fit rather than splitting silently.
+
+`carry_runtime` packs consecutive small files into one block's body, naming each file's
+path, length, digest **and mode** in the index chain. A large file rides its own chain.
+
+---
+
+## 6. RUNNING FROM THE CHAINS
+
+The root resolves by walking up to `kernel.tch` (`_root()`), **never** by
+`dirname(HERE)`. The instruments must stand wherever the chains put them.
+
+Carry the engines:
+
+```bash
+python3 language/carry_runtime.py carry runtimes/python chains/runtimes/python
+python3 language/carry_runtime.py recover chains/runtimes/python /tmp/recovered
+```
+
+Recovery reads **one 96 KiB block at a time**; the memory stands one bite wide
+(measured: 48 MiB for 3,216 files). Modes ride the index and back — a chain that drops
+the exec bit carries a program nobody can run.
+
+---
+
+## 7. VERIFICATION WORKFLOW
+
+Before claiming anything:
+
+```bash
+python3 -m compileall -q language           # it compiles
+python3 <instrument>.py protocol            # its checks pass
+./families/mated/tread verify kernel.tch    # the kernel stands
+python3 language/seam_scan.py scan .        # the layer scans, digest owner zig
+```
+
+A protocol that passes after you changed a number in it proves nothing. Change the
+truth the check asserts, not the number it reports.
+
+---
+
+## 8. COMMON FAILURES AND THEIR CAUSES
+
+| failure | cause |
+|---|---|
+| `NameError: ROOT is not defined` | `_root()` inserted after its first use, or the guard matched the call rather than the definition |
+| `re._compile` dominating a profile | a pattern rebuilt per call — a `%`-formatted string defeats the cache |
+| a language scans but nothing routes | no `seam/2` clause in `routing.pl` |
+| a language carries with zero seams | `_scan_part` / `_sensor_of` does not know the language |
+| `ValueError: field 'value' is required for Constant` | a source the AST reader rejects — it stands NAMED, not skipped |
+| a mutation check fails after moving the file | the mutant copy must stand beside the original so `_root()` resolves |
+
+---
+
+## 9. WHAT STANDS OPEN
+
+| gap | next step |
+|---|---|
+| 9 of 14 framed families have no door | their own command is their door; no gift is invented for them |
+| 1 of ~90 classes has a measured fix | one at a time, each measured |
+| JS/TS/Go/Java/C#/PHP/PowerShell/SQL/Swift | no sensor; add per §3, in that order |
+| 6 of 18 filters hold no class | they ride the missing languages |
+| swipl and the toolchains not carried | `carry_runtime.py carry runtimes/swipl ...` |
+
+<!-- END VERBATIM SOURCE: TRANSCENDENCE-THE-IRON-SNAKE-AI-MANUAL.md -->
+
+---
+
+# PART V — TRANSFORMED OS IMPLEMENTATION TOPOLOGY AND GATED BUILD DESIGN
+
+<!-- BEGIN VERBATIM SOURCE: TRANSFORMED-OS-MASTER-BLUEPRINT-v2.md -->
+
+# TRANSFORMED OS — THE MASTER BLUEPRINT v2 (THE BOT INTEGRATION)
+
+**Project:** TRANSFORMED OS | **Operator:** Joshua | **Date:** 2026-11-17
+**Status:** THE STANDING ARCHITECTURE — bare metal proven, full-OS riding, the bot fleet integrated
+**Root:** /mnt/26a314f1-1282-4ca0-a9a3-e2207a832b6d/TRANSFORMED-OS/
+**Runtime:** Iron Snake (`TRANSCENDENCE/`, the in-project read/write copy)
+**This document stands:** the standalone master, successor to
+`TRANSFORMED-OS-FULL-OS-BLUEPRINT.md` and `TRANFORMED-OS-MASTER-BLUEPRINT.md`
+(the filed predecessors), with the family-bot design integrated.
+
+---
+
+## 0. THE GOVERNING LAW (compact seed)
+
+**Build what can be tested. Measure what emerges. Preserve what fails.
+Change only what receipts justify.**
+
+| gate | rule |
+|---|---|
+| `$RCP` | a claim without a receipt is not knowledge |
+| `$TBV` | trust but verify — the protocol stands the proof |
+| `$CNF` | no check that cannot fail |
+| `$MUT` | the failing test stands the deliverable |
+| `$DBD` | document before deletion |
+| `$UNR` | UNRESOLVED stands lawful — never guess |
+| `$OPA` | the operator stands authoritative |
+| `$ORG` | one owner per job — no logic in two places |
+| `$MWE` | measure what emerges |
+| `$HWT` | the silicon names its own facts — measure, never assume the manual |
+
+**Verdict vocabulary:** DESIGN / NAMED / CONTRACTED / IMPLEMENTED /
+ANSWERING / VERIFIED / NEGATIVE_PROVED / MEASURED / STANDS / UNRESOLVED.
+
+**Anti-flattening (binding):** the OS name and the Iron Snake name never
+merge or swap; the retired flat Host/Linux/Windows/RealTime topology never
+stands recreated (`RealTime` stands not a peer); Prolog never rides
+bypassed by a lookup table; Python never absorbs a family's job; no second
+desktops stand created for Android or Linux (Windows stands the primary
+shell).
+
+---
+
+## 1. THE BOOT CHAIN — GRUB → UNIX → DROID → WINDOWS/LINUX (the relay that wraps)
+
+```
+   GRUB 2 (multiboot2, reversed from the operator's OEM)
+     │  boots
+     ▼
+   THE UNIX HOST KERNEL (Prolog + Fortran + Rust)
+     │  measures the machine (the profile) and admits the children
+     ▼
+   THE DROID LAYER (the fleet's substrate — the Android child's
+     environment + the bot fleet, launched by Prolog's init door)
+     │  rides beside, and boots
+     ├──────────────► WINDOWS (the primary shell: cpp + rust + ft)
+     └──────────────► LINUX (the concurrent peer: prolog + rust)
+     │  ANDROID rides the droid layer itself (the fleet's substrate)
+     ▼
+   THE RELAY WRAPS AROUND: the fleet measures every tick, optimizes every
+     lane, receipts every change — and the receipts ride the next relay:
+     measure → optimize → receipt → re-measure. The boot chain stands the
+     loop, not a line. Nothing unoptimized boots; nothing unmeasured rides.
+```
+
+**The law of the chain:** GRUB boots Unix; Unix boots the droid; the
+droid boots Windows and Linux; the fleet's relay wraps around so every
+cycle rides the previous cycle's measured receipt. Each hop stands gated:
+a child that cannot stand admission stands no task (fail closed); a bot
+that cannot stand its lane's protocol stands no instance.
+
+**Where the proof stands today:** the boot chain stands proven through
+Windows and Linux's admission + the 100 Hz round-robin (the switch
+verifier refuses broken restores — the mutation-proved context switch);
+the droid layer's substrate rides the Android child's admitted frame and
+the bot fleet's design (§2); the relay stands the fleet's standing loop,
+its build owed (§6, stage 2+).---
+
+## 2. THE BOT FLEET — six lanes, four kernels, one relay
+
+The bots stand **micro-AI compilers**: adaptive code specialists built on
+their family's own programs. Each bot rides its family's law — a lane that
+never changes — adapted to its kernel's environment. Where a hardcode
+rides one die's receipt, the bots ride THIS die's measured contract (the
+machine profile) and THIS file's measured facts (the GGUF adapter).
+
+### 2.1 THE SIX LANES (one owner each — the master ownership table)
+
+| Bot | Family | Lane | The verified door | What it adapts |
+|---|---|---|---|---|
+| **FT** | fortran | exact arithmetic + carry totals | `ft_carry_total` | the carry algorithms, the codegen tables, the engine's exact dequantization |
+| **PROLOG** | prolog | policy, routing, admission | the embedded clause evaluator | the routing/admission/residency clauses |
+| **RUST** | rust | owned bytes + bounds | `rust_own` | the ownership/transfer code, the leased buffers, the engine's KV cache |
+| **ZIG** | zig | digests + bounds | `zig_digest` | the digest/verification code, the engine's weight-block checks |
+| **CPP** | cpp | panes + frames | `cpp_pane_draw` | the pane/draw code, the engine's tensors + sampling |
+| **PYTHON** | python (the linker) | coordination, envelopes, receipts | the `language/*.py` instruments | the seam linkage, the receipt envelopes, the process handoff |
+
+**The Python bot rides the sixth lane — the linker.** It adapts the
+linking code only: the envelopes, the receipt generation, the process
+handoff. It never absorbs a family's job (the anti-flattening law): the
+digests ride zig's door, the routing rides Prolog's clauses, the
+arithmetic rides ft's — Python LINKS them and receipts the result. Its
+first mission: the seam-scan/link pipeline's measured adaptation (the
+habit table's classes, the stitch's patches — each measured faster or
+refused, per the fix methodology `percent_fmt` rode 38% faster,
+`pad_slab` rode refused).
+
+### 2.2 THE FOUR-KERNEL MATRIX (the fleet's instances)
+
+| Kernel | Admitted families | The bot's environment |
+|---|---|---|
+| **Unix** (primary host) | prolog · ft · rust | bare-metal; the machine profile's source |
+| **Windows** (primary shell) | cpp · rust · ft | freestanding C++ on the surface |
+| **Android** (the droid layer) | ft · rust · JVM/APK | the APK pipeline, the JVM cut |
+| **Linux** (concurrent peer) | prolog · rust | the shared runtime library |
+
+The droid families **piggyback off the GRUB + Unix boot**: Unix admits
+them and hands each its lane; the fleet then **boots Windows and Linux**
+and optimizes the system's other runtime kernels **using the families'
+gifts** — every kernel's code rides the gate its lane's bot stands
+(measured, value-preserving, receipted).
+
+### 2.3 THE BOT LOOP (every instance, every tick)
+
+```
+1. MEASURE: the lane's protocol + the mutation runner (the failure proof).
+2. READ: the machine profile + the lane's standing state (+ the measured
+   file's header where the lane rides code -- the adapter law).
+3. PROPOSE: ONE change inside the lane's OWN code -- never another
+   family's, never a lookup table.
+4. VERIFY: value-preserving AND (where applicable) measured faster; the
+   protocol + the mutation runner + the digest gate all stand green.
+5. RECEIPT: the chain format records what changed, why, and the digests
+   before/after.
+6. REFUSE CLOSED: any failure stands the change never rides -- and the
+   refusal rides a receipt too.
+```
+
+### 2.4 THE OPTIMIZATION LAW
+
+Every code path that rides a kernel's gate passed through its lane's bot.
+The fleet stands the OS's standing agreement, not a batch job: each
+scheduled tick measures its lane, the optimization gate stands before
+every ride, and the receipt chain grows with the OS. The loop wraps
+through the boot chain: the relay rides the receipts forward (§1).
+
+### 2.5 THE SEATS
+
+Each bot instance rides a scheduled seat beside the sub-kernels — the
+dedicated service slot's proven pattern (the fifth task-table entry, the
+host's own identity, round-robin switched at 100 Hz). A fleet of six
+instances rides the table's next growth (named owed).---
+
+## 3. THE DROID LAYER — the fleet's substrate and the relay
+
+**The shape:** the Android child stands the droid layer's substrate — its
+admitted frame, its carved RSS region, the APK pipeline, and the JVM cut
+(72MB, java.base+java.desktop+jdk.compiler) ride the harness the bot
+instances launch through. The install door (acquire → verify digest →
+register → launch) gates every app-shaped bot; a bot whose digest cannot
+stand verification never launches.
+
+**The relay that wraps:** the boot chain stands the loop's spine. GRUB →
+Unix (the measure) → droid (the optimize, with the fleet's receipts) →
+Windows/Linux (the ride, the optimized kernels) → and the next relay
+wraps: the kernels' ticks feed the fleet's measurement, the fleet's
+receipts feed the next boot. Each wrap stands bounded by the same gates —
+the machine profile re-measured (the hardware can ride changed), the
+clauses re-verified, the digests re-checked.
+
+**The llama/bot on Android:** the inference engine rides the cpp bot's
+lane (§4) with the JVM app riding only the orchestration — the same split
+the Windows program rides (freestanding shims, no hosted runtime). The
+model rides a digest-registered door; its RSS rides an exclusive-fabric
+lease; Prolog rides its admission.
+
+---
+
+## 4. THE SNAKE'S TONGUE — the tree-owned inference engine
+
+**Not a llama.cpp copy — the tree's own engine, riding the families'
+lanes.** Its founding law stands the measured-adapter law:
+
+**THE MEASURED-ADAPTER LAW: the bot reads the GGUF header for the REAL
+data — the architecture, the quant types, the tensor shapes, the actual
+context — never the manufacturer's rough specs.** A model's label rides a
+label; the file rides the truth.
+
+### 4.1 THE MEASURED LANES (what makes it ours)
+
+| Lane | What rides | Why stock doesn't own it |
+|---|---|---|
+| The measured-fit door | the machine profile (RAM/cores/cache, boot-measured) picks the quantization, the context, the layer-residency at load | stock ships static fits |
+| The exact quantization (ft) | `ft_carry_total`'s exact integer arithmetic — bit-exact reproducible dequantization across boxes | stock rides float scales |
+| The digest-verified model (zig) | every weight block + KV page `zig_digest`-verified at load and per residency — a corrupted page refuses | stock trusts the file |
+| The leased, hibernating cache (rust + fabric) | the KV cache rides owned bounded buffers under an exclusive-fabric lease — it hibernates resident across a context switch | stock grows the heap |
+| The policy-routed residency (prolog) | which layers ride resident decided by the clause evaluator on the measured profile | stock rides a config file |
+| The receipted outputs | every generated token rides the digest chain | stock returns a string |
+
+### 4.2 STAGE 1 — VERIFIED (2026-11-17)
+
+The measured adapter rode proven on **real weights**: Qwen2.5-0.5B-
+Instruct-Q4_K_M (491,400,032 bytes, sha256 head 74a4da8c…). The adapter
+read the file's own truth: architecture `qwen2`, 24 blocks, 896
+embeddings, 14 heads, 32768 context, the gpt2 tokenizer, 291 tensors,
+the quant scheme F32/Q5_0/Q8_0/IQ4_NL/Q6_K, the 151,936-token vocab, the
+GQA's 2-head KV — and the manufacturer's label (`"630M"`) rode measured
+AGAINST the file's real shape. The engine's home rides
+`TRANSFORMED-OS/TRANSCENDENCE/language/engine/` (gguf.h, main.cpp).
+Receipt: `engine-tongue-stage1-measured-adapter-2026-11-17.md`.
+
+### 4.3 THE STAGES (each measured before the next rides)
+
+| Stage | The build | The gate |
+|---|---|---|
+| 1 | the adapter (DONE) + the fit door + the ft-exact dequant + the zig block verification + the tiny forward pass | the engine's outputs ride measured against the reference (the differential) |
+| 2 | the model as a registered door (the weights digested into the manifest) | a tampered weight block REFUSED at the install door |
+| 3 | the Android child's APK harness (the JVM orchestration) | the child's readiness + the harness's answer |
+| 4 | the cpp bot's loop: one proposal per cycle from the measured profile + the header | the mutation runner's catch rate |---
+
+## 5. THE MEASURED FOUNDATION (what stands proven — the receipts carry the proofs)
+
+### 5.1 THE KERNEL AND THE BOOT (VERIFIED, receipt per pillar)
+
+Bare-metal bring-up through multi-platform operation: GRUB multiboot2 →
+long mode → the tag-6 memory map (517,888 KiB usable measured) → the
+dynamic heap (0xa00000, the freeze-causing hardcode retired) → Prolog's
+embedded evaluator admits Windows/Android/Linux (instances 1/2/3) and
+REFUSES `realtime` → the 100 Hz round-robin with the real context switch
+(the `broken_restore` mutation-refused) → the resource fabric's five
+governed records → the shared RSS carve (unix 64M / windows 256M /
+android 64M / linux 128M, Prolog-decided) → the Windows program's shell
+on the framebuffer (splash + classic interface slice, screendump-verified).
+Receipts: unix-kernel-pass1, resource-fabric, rss-carveup,
+windows-program-splash (all 2026-11-12).
+
+### 5.2 THE STORAGE AND THE PERSISTENCE (VERIFIED + NEGATIVE_PROVED)
+
+The `.AVD` forge-chunk on the operator's real medium: the arena mapping
+(the extent DERIVED from the measured capacity), the registry placement
+(per-file rows with the full physical path), the commit/checkpoint
+protocol (torn writes never stand on the standing generation — the fault
+door proved at every boundary), the tamper refusals (a flipped sector
+refused on the Zig digest, fail closed). The droid layer rides this
+stack for its own state. Receipts: avd-arena-phase3, avd-registry-phase4,
+avd-commit-phase5 (2026-11-14).
+
+### 5.3 THE NETWORK STACK (VERIFIED, end to end, real bridge + host stack)
+
+The e1000 bring-up rode the family table (QEMU's die measured at
+0x100e; the driver owns the FAMILY) and the register probe (TCTL
+ENGRAVED at 0x0400 — the manual's 0x0380 read back zero). Then, receipt
+per increment: the TCP gate (SYN/SYN-ACK), the bounded connection
+(learned sequences), the connection table (8 slots, routed per tuple),
+the typed shell commands (the real input queue), the passive listen +
+the listener app (the host's echo), the dedicated service slot (the
+fleet's seat pattern), the passive close, hardware ISN randomization
+(RDRAND, the refusal proved on the QEMU default CPU), the HTTP client
+(request → assemble → status), the DHCP OFFER on the real bridge
+(dnsmasq), and both directions against the host's REAL stack (the typed
+data landed; the 200 OK rode back). The machine profile rides the boot's
+measured contract. Receipts: net-phase7 through net-phase23,
+kernel-housekeeping, kernel-machine-profile (2026-11-15/17).
+
+### 5.4 THE MACHINE PROFILE (VERIFIED)
+
+The boot's measured facts ride structured: the usable memory, the 32-row
+PCI table (the full identity per device), the NIC's measured record (MAC,
+status, the ENGRAVED TCTL offset, the RCTL, the link) — the contract the
+driver subroutines write at initialization and the bots read.
+
+### 5.5 THE FAMILY DOORS (VERIFIED, digest-gated)
+
+ft `ft_carry_total` · prolog the embedded evaluator · rust `rust_own` ·
+zig `zig_digest` (+ `zig_bounds_sha_byte`, `zig_under_bound`) · cpp
+`cpp_pane_draw` · python the `language/*.py` instruments. Doors ride
+asked via the verified C harness (dlopen/dlsym); ctypes stands retracted.
+
+---
+
+## 6. THE BUILD ORDER (from the ground — the bots first, the integration on top)
+
+| Stage | The ride | The gate |
+|---|---|---|
+| **DONE** | bare metal → multi-kernel → storage → network → HTTP → the machine profile → the bot design → the adapter's stage 1 | the receipts |
+| **1 — THE HARNESS** | the bot loop's shared skeleton: measure → propose → verify → receipt, one lane at a time, host-side first (the toolchains + the source ride measured there) | the harness runs a lane's protocol and reports the measured state |
+| **2 — THE ZIG BOT** | the first lane complete: the protocol + the mutation runner + the proposal gate; the first mission (the path-argument defect — the runtime change request gates it) | the mutation runner's catch rate · the full loop rides green |
+| **3 — THE OTHER LANES** | ft, prolog, rust, cpp, python — one at a time, each with its own first mission | each lane's protocol + its mutation gate |
+| **4 — THE ENGINE'S STAGE 1** | rides the lanes' harness: the fit door (the measured per-box pick), the zig block verification, the ft-exact dequant, the tiny forward pass | the differential against the reference |
+| **5 — THE FLEET'S SEATS** | six instances on the task table + the droid layer's APK harness | the install door's digest · the harness's answer |
+| **6 — THE FABRIC** | Phase 0 contracts (riding the bots' receipt shape) → Phase 1 the Linux worker proof (riding the fleet's substrate) → Phases 2-5 (Windows, Android, the projection, the unified command) | the receipt path rides end to end · each artifact verified on its own platform |
+| **7 — THE RELAY'S FULL WRAP** | the boots' receipts feed the fleet, the fleet's receipts feed the boots; the AI lane registers its models (the fabric's Phase 6) | the standing protocol suite |
+| **CARRIED** | the hardware typing test (the operator's, on real silicon) · the `.avd` write path for the diagnostics · RING/BUF negotiation from the die · the passive close on real hardware · the DHCP re-run on the operator's answering network | $UNR — named, lawful |
+
+**The law of the order:** nothing rides above a lane that stands unproven. The bots' harness rides first because the fabric's conductor, the engine's lanes, and the relay all ride the same loop — measure, propose, verify, receipt — and the loop stands built once, per lane, from the ground.
+
+---
+
+## 7. THE MULTIPLATFORM DEVELOPMENT FABRIC (the expanded layer, 2026-11-17)
+
+The consult's expansion rides the next architecture layer, and it lands on
+the standing seams exactly. Full blueprint:
+`TRANSFORMED-OS-MULTIPLATFORM-DEVELOPMENT-FABRIC-IMPLEMENTATION.md`
+(Desktop + Current Blueprints). The mapping:
+
+| The fabric's piece | Rides the standing architecture as |
+|---|---|
+| The Windows / Linux / Android **workers** | the sub-kernels' admitted frames — the bot instances' environments, NOT new desktops (the anti-flattening law rides) |
+| The **Iron Snake build conductor** | the fleet's **relay** (measure → optimize → receipt) applied to builds — it coordinates, never absorbs a worker's job |
+| The **AI development lane** | the snake's tongue's own lane (§4): models, adapters, quantization, engine builds — first-class artifacts, digest-registered |
+| The **shared development fabric** | the tree's own stores (`TRANSCENDENCE/development/`): source, libraries, toolchains, artifacts, receipts |
+| The **library classification** (SOURCE-SHARED / CONTRACT-SHARED / BINARY-SHARED / HOST-ONLY) | the anti-flattening law's implementation — the projection gate rides Prolog's admission (the seam/habit pattern applied to libraries: a mismatch REFUSES, receipted) |
+| The **artifact + build receipts** | the chain format the tree already owns — the same evidence law, the same verdict vocabulary (REFUSED joins it) |
+| The **first proof** | one source project → three DISTINCT workers → three platform-correct artifacts → one receipt chain. The proof stands NOT that the binaries match — that they each pass their own platform's gates under shared provenance |
+
+---
+
+## 8. THE STANDING VERDICT
+
+**THE BOOT CHAIN STANDS:** GRUB → Unix → the droid fleet → Windows +
+Linux, the relay wrapping around. **THE FLEET STANDS DESIGNED:** six
+lanes, four kernels, one relay, the optimization law before every ride.
+**THE ENGINE STANDS MEASURED:** the adapter rode the real Qwen's truth.
+**THE FOUNDATION STANDS PROVEN:** bare metal, storage, the network, the
+machine profile — every claim on its own receipt, the failures preserved.
+**THE DEVELOPMENT FABRIC STANDS DESIGNED:** three minimal workers, one
+shared fabric, the conductor relay, the AI lane first-class — the
+platforms' differences made explicit, routable, measurable, and testable,
+never flattened.
+
+**The next single step rides the operator's word.**
+
+---
+
+*Receipts: TRANSCENDENCE/receipts/ (42 and standing) · State:
+CURRENT-STATE.md (mirrored at the operator's Desktop) · The bot set:
+FAMILY-BOT-*.md + THE-SNAKES-TONGUE-INFERENCE-ENGINE.md + the fabric's
+TRANSFORMED-OS-MULTIPLATFORM-DEVELOPMENT-FABRIC-IMPLEMENTATION.md
+(Current Blueprints + bare Desktop copies).*
+
+<!-- END VERBATIM SOURCE: TRANSFORMED-OS-MASTER-BLUEPRINT-v2.md -->
+
+---
 
