@@ -15520,6 +15520,10 @@ CURRENT ROOM
 -> CONTEXTHIVE
 
 
+### Landing document
+
+Found concepts are written to and read from `~/Documents/Governor/CONTEXTHIVE.md` — the landing document for this map: FOUND CONCEPT RECORD template at its head, OPERATOR: PENDING until operator approval above, lineage fields per Map 34. This map is the law; that file is its store. The Governor reads it at post-compaction scan and on later contact.
+
 ##### Map 32 - MINDMAP / INNER THINKING CONTEXT MAP
 
 **Status:** OPERATOR-DIRECTED CONTEXT RELATIONSHIP MAP
@@ -22774,10 +22778,15 @@ For every governed project:
 3. Inspect the project's parts drawer (the configured PROJECT DOCUMENTS location, project-named subfolder): receipted parts with SHA-256 digests bound to the project for ownership and provenance. A digest proves identity, not currentness — re-measure before relying. Before inventing a mechanism, inspect the drawer (Mindscope blueprint §14).
 4. Scan the project's authoritative state (ledgers, receipts, current artifacts) and distinguish current state from remembered state.
 5. Determine standing, resume only from the receipted position, and continue through the minimum lawful pathway.
+6. Load the project's PROJECT-VOICE.md handshake (project map and voice, digest verified) and read the CONTEXTHIVE landing document for found concepts awaiting later contact; resume only after both loads verify.
 
 System-control receipts — signature handshakes, indexes, parts drawers, and scan records — all carry the same receipt style: project name and date for provenance, DIGEST integrity where the artifact carries one, saved in the status folders (SYSTEM RECEIPTS for signature and system-determination receipts; PROJECT DOCUMENTS in project-named folders for project document work including parts drawers).
 
 Compaction stands a change of room, not destruction: the scan exists so active state and learned relationships can be recovered through carried context before any new work stands attempted.
+
+### Project Voice handshake (operator-established 2026-12-14)
+
+On reload from compaction, load the project's voice before resuming work on it. Each project carries a PROJECT-VOICE.md handshake in its project directory (structure per the Writer Voice Signature Handshake Blueprint: IDENTITY / SIGNATURE / METHOD DEPENDENCY / CONTEXT DEPENDENCY / CURRENT RISKS / RECONSTRUCTION PATH / INTEGRITY), with its digest verified as in scan step 1 above. The handshake loads the project's map — series, book, structure, and active map set — and its voice — narrator and character voice signatures, register, and forbidden carriers — as one verified unit. Work on a project resumes only from the map and voice the handshake loads; a missing or mismatched handshake is reported, never improvised around.
 
 ## 17. Context Transfer and Stewardship
 
@@ -24905,7 +24914,7 @@ The family design may require language-specific build capabilities and runtime r
 
 ### 17. Runtime-shape law
 
-Build-time and runtime identities remain distinct. A family may compile to a bounded artifact or depend on an admitted runtime according to its implementation contract. Distribution preserves the distinction, digest/receipt requirement, rebuild provenance, and ownership boundaries without publishing private executable names, local runtime inventory, compiler-removal state, or machine-specific linkage details. Changes re-enter through the same authorized build, integrity, admission, and receipt relationships.
+Build-time and runtime identities remain distinct. A family may compile to a bounded artifact or depend on an admitted runtime according to its implementation contract. Distribution preserves the distinction, digest/receipt requirement, rebuild provenance, and ownership boundaries without publishing private executable names, local runtime inventory, compiler-removal state, or machine-specific linkage details. Changes re-enter through the same authorized build, integrity, admission, and receipt relationships. Approved found concepts recorded in the CONTEXTHIVE landing document enter those same relationships at the next compile; until then they carry as context, not as compiled registry entries.
 
 **BUILD TOOL != RUNTIME OWNER**  
 **COMPILED ARTIFACT != SEMANTIC AUTHORITY**  
